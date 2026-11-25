@@ -1,0 +1,1033 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ঢাকা বাস ভাড়া · যেকোনো দুই স্টপের সরকারি ভাড়া</title>
+<meta name="description" content="ঢাকার ১১১টা সরকারি বাস রুটের যেকোনো দুই স্টপের ভাড়া, ছাত্র ভাড়া, দূরত্ব আর কোন বাস যায় এক ক্লিকে দেখুন। বিআরটিএ ২২ সেপ্টেম্বর ২০২৬ চার্ট অনুযায়ী।">
+<meta property="og:title" content="ঢাকা বাস ভাড়া">
+<meta property="og:description" content="কোথা থেকে কোথায় যাবেন লিখুন, সরকারি ভাড়া, ছাত্র ভাড়া আর দূরত্ব সাথে সাথে দেখুন।">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0b0c10" media="(prefers-color-scheme: dark)">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2040%2040'%3E%3Crect%20width='40'%20height='40'%20rx='11'%20fill='%230b0c10'/%3E%3Crect%20x='9'%20y='7'%20width='22'%20height='23'%20rx='6'%20fill='white'/%3E%3Crect%20x='12'%20y='11'%20width='16'%20height='8'%20rx='2.5'%20fill='%230b0c10'/%3E%3Ccircle%20cx='15'%20cy='25'%20r='2'%20fill='%2316b364'/%3E%3Ccircle%20cx='25'%20cy='25'%20r='2'%20fill='%2316b364'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Bengali:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+--bg:#ffffff;--bg2:#f4f5f7;--card:#ffffff;--field:#f1f2f5;--field2:#e8eaef;--tx:#0b0c10;--tx2:#3d4250;--mut:#6b7182;--bd:#e6e8ee;--bd2:#d6d9e1;
+--ink:#0b0c10;--on-ink:#ffffff;--acc:#16b364;--acc-d:#0e8f4e;--acc2:#e7f8ef;--stu:#ea6a12;--stu2:#fff1e6;--warn:#b54708;--warn2:#fff6e5;
+--map:#eef0f3;--road:#ffffff;--road2:#dfe3ea;--water:#cfe3f7;--park:#d7efdd;--blk:#e4e7ec;
+--sh1:0 1px 2px rgba(16,18,27,.06),0 2px 8px rgba(16,18,27,.05);--sh2:0 2px 6px rgba(16,18,27,.06),0 18px 48px rgba(16,18,27,.14);--r:20px}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+--bg:#0b0c10;--bg2:#0f1116;--card:#15171d;--field:#1d2028;--field2:#252934;--tx:#f5f6f8;--tx2:#c9ccd5;--mut:#8b90a0;--bd:#23262f;--bd2:#2e323d;
+--ink:#ffffff;--on-ink:#0b0c10;--acc:#2fd07f;--acc-d:#22b56b;--acc2:#11261b;--stu:#ff9a4d;--stu2:#2a1b10;--warn:#ffb547;--warn2:#2a2110;
+--map:#14171d;--road:#1f232c;--road2:#191c23;--water:#132235;--park:#13241a;--blk:#181b22;
+--sh1:0 1px 2px rgba(0,0,0,.5);--sh2:0 2px 6px rgba(0,0,0,.4),0 18px 48px rgba(0,0,0,.55)}}
+:root[data-theme="dark"]{
+--bg:#0b0c10;--bg2:#0f1116;--card:#15171d;--field:#1d2028;--field2:#252934;--tx:#f5f6f8;--tx2:#c9ccd5;--mut:#8b90a0;--bd:#23262f;--bd2:#2e323d;
+--ink:#ffffff;--on-ink:#0b0c10;--acc:#2fd07f;--acc-d:#22b56b;--acc2:#11261b;--stu:#ff9a4d;--stu2:#2a1b10;--warn:#ffb547;--warn2:#2a2110;
+--map:#14171d;--road:#1f232c;--road2:#191c23;--water:#132235;--park:#13241a;--blk:#181b22;
+--sh1:0 1px 2px rgba(0,0,0,.5);--sh2:0 2px 6px rgba(0,0,0,.4),0 18px 48px rgba(0,0,0,.55)}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--tx);font-family:"Noto Sans Bengali",system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.55;-webkit-font-smoothing:antialiased;padding-bottom:calc(78px + env(safe-area-inset-bottom,0px))}
+button{cursor:pointer;-webkit-tap-highlight-color:transparent;font:inherit;color:inherit}
+a{color:inherit}
+svg{display:block}
+[hidden]{display:none!important}
+.ic{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+
+/* ---------- top bar ---------- */
+.top{position:sticky;top:0;z-index:30;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:saturate(1.8) blur(16px);-webkit-backdrop-filter:saturate(1.8) blur(16px);border-bottom:1px solid var(--bd);padding-top:env(safe-area-inset-top,0px)}
+.top .in{display:flex;align-items:center;gap:14px;height:60px;padding:0 16px;max-width:1440px;margin:0 auto}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--tx);font-weight:800;font-size:17px;letter-spacing:-.2px;margin-right:auto}
+.logo i{width:36px;height:36px;border-radius:11px;background:var(--ink);display:grid;place-items:center;flex:none}
+.logo i svg{width:24px;height:24px}
+.logo small{display:block;font-size:11px;font-weight:600;color:var(--mut);letter-spacing:0;margin-top:-3px}
+.dnav{display:none;gap:4px;background:var(--field);padding:4px;border-radius:99px}
+.dnav button{border:0;background:none;padding:7px 16px;border-radius:99px;font-weight:700;font-size:14px;color:var(--tx2);display:flex;align-items:center;gap:7px}
+.dnav button .ic{width:17px;height:17px}
+.dnav button.on{background:var(--card);color:var(--tx);box-shadow:var(--sh1)}
+.ask{display:none;align-items:center;gap:8px;border:0;background:var(--ink);color:var(--on-ink);font-weight:700;font-size:14px;padding:9px 16px;border-radius:99px}
+.ask .ic{width:18px;height:18px}
+.ib{width:40px;height:40px;border-radius:50%;border:1px solid var(--bd);background:var(--card);display:grid;place-items:center;flex:none}
+.ib .ic{width:19px;height:19px}
+.ib .sun{display:none}
+[data-dark="1"] .ib .sun{display:block}[data-dark="1"] .ib .moon{display:none}
+
+/* ---------- layout ---------- */
+.stage{max-width:1440px;margin:0 auto}
+.panel{min-width:0}
+.pg{display:none}
+body[data-tab="fare"] .pg-fare,body[data-tab="routes"] .pg-routes,body[data-tab="stops"] .pg-stops,body[data-tab="buses"] .pg-buses{display:block;animation:fade .25s ease}
+@keyframes fade{from{opacity:0;transform:translateY(6px)}}
+.pad{padding:0 16px}
+
+/* ---------- map ---------- */
+.mapwrap{position:relative;overflow:hidden;background:var(--map)}
+.mapwrap>svg.base{position:absolute;inset:0;width:100%;height:100%}
+.hero{height:232px;position:relative}
+.hero .shade{position:absolute;inset:0;background:linear-gradient(180deg,color-mix(in srgb,var(--bg) 0%,transparent) 30%,color-mix(in srgb,var(--bg) 70%,transparent) 100%)}
+.hero .htx{position:absolute;left:16px;right:16px;top:18px}
+.pill{display:inline-flex;align-items:center;gap:7px;font-size:12px;font-weight:700;background:var(--card);color:var(--tx);border-radius:99px;padding:5px 11px 5px 9px;box-shadow:var(--sh1)}
+.pill b{width:8px;height:8px;border-radius:50%;background:var(--acc);box-shadow:0 0 0 0 color-mix(in srgb,var(--acc) 60%,transparent);animation:pl 2s infinite}
+@keyframes pl{70%{box-shadow:0 0 0 7px transparent}}
+h1{font-size:30px;line-height:1.2;font-weight:800;letter-spacing:-.6px;margin:12px 0 0;text-shadow:0 1px 0 var(--bg),0 0 18px var(--bg)}
+.hero .me{position:absolute;right:28%;bottom:74px;width:18px;height:18px;border-radius:50%;background:var(--ink);border:4px solid var(--card);box-shadow:0 0 0 10px color-mix(in srgb,var(--ink) 14%,transparent),var(--sh2)}
+.busdot{position:absolute;width:34px;height:34px;border-radius:10px;background:var(--card);box-shadow:var(--sh2);display:grid;place-items:center;color:var(--tx)}
+.busdot .ic{width:18px;height:18px}
+.busdot.b1{left:14%;bottom:92px}.busdot.b2{right:9%;top:40px}
+
+/* ---------- search sheet ---------- */
+.sheet{position:relative;z-index:2;margin:-58px 12px 0;background:var(--card);border-radius:24px;padding:16px;box-shadow:var(--sh2);border:1px solid var(--bd)}
+.sheet h2{font-size:19px;font-weight:800;margin:0 0 12px;letter-spacing:-.3px}
+.ft{position:relative;background:var(--field);border-radius:16px;padding:4px 0}
+.ft:before{content:"";position:absolute;left:21px;top:30px;bottom:30px;width:2px;background:repeating-linear-gradient(var(--mut) 0 3px,transparent 3px 6px);opacity:.6}
+.fld{position:relative;display:flex;align-items:center;gap:14px;padding:6px 60px 6px 16px;min-height:56px}
+.fld+.fld{border-top:1px solid var(--bd2);margin-left:44px;padding-left:0}
+.fld+.fld .dot{position:absolute;left:-29px}
+.dot{width:12px;height:12px;border-radius:50%;flex:none;background:var(--card);border:3.5px solid var(--tx);z-index:1}
+.dot.to{border-radius:3px;background:var(--tx);border:0;width:11px;height:11px}
+.fld>div{flex:1;min-width:0}
+label{font-size:11.5px;font-weight:700;color:var(--mut);display:block;letter-spacing:.1px;line-height:1.2}
+.fld input{width:100%;padding:3px 0 2px;font:inherit;font-size:17px;font-weight:700;border:0;background:transparent;color:var(--tx);outline:none;text-overflow:ellipsis}
+.fld input::placeholder{color:var(--mut);font-weight:600;opacity:.75}
+.ft:focus-within{box-shadow:0 0 0 2px var(--tx)}
+.swap{position:absolute;right:12px;top:50%;transform:translateY(-50%);width:40px;height:40px;border-radius:50%;border:1px solid var(--bd2);background:var(--card);display:grid;place-items:center;box-shadow:var(--sh1);transition:transform .35s;z-index:3}
+.swap .ic{width:19px;height:19px}
+.swap.spin{transform:translateY(-50%) rotate(180deg)}
+.go{width:100%;margin-top:12px;font-weight:800;font-size:16.5px;border:0;border-radius:14px;padding:14px;background:var(--ink);color:var(--on-ink);display:flex;align-items:center;justify-content:center;gap:9px;transition:transform .12s,opacity .15s}
+.go:active{transform:scale(.985)}
+.go .ic{width:19px;height:19px}
+
+/* suggestions */
+.sg{position:absolute;left:-8px;right:0;top:calc(100% + 6px);z-index:40;background:var(--card);border:1px solid var(--bd);border-radius:16px;box-shadow:var(--sh2);padding:6px;max-height:330px;overflow:auto}
+.fld+.fld .sg{left:-52px;right:0}
+.sgh{margin:4px 10px 4px;font-size:12px;font-weight:700;color:var(--stu)}
+.sg button{display:flex;width:100%;align-items:center;gap:12px;text-align:left;border:0;background:none;padding:9px 10px;border-radius:12px}
+.sg button:before{content:"";width:32px;height:32px;border-radius:50%;flex:none;background:var(--field) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%236b7182' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z'/%3E%3Ccircle cx='12' cy='9.5' r='2.5'/%3E%3C/svg%3E") center/16px no-repeat}
+.sg button b{font-weight:700;font-size:15px;flex:1;min-width:0}
+.sg button small{color:var(--mut);font-size:12px;white-space:nowrap}
+.sg button:hover,.sg button.on{background:var(--field)}
+
+/* section heads */
+.sec{margin:22px 0 10px;display:flex;align-items:baseline;justify-content:space-between;gap:10px}
+.sec h3{font-size:16px;font-weight:800;margin:0;letter-spacing:-.2px}
+.sec small{color:var(--mut);font-size:12.5px;font-weight:600}
+
+/* popular trips */
+.chips{display:flex;flex-direction:column}
+.chips button{display:flex;align-items:center;gap:14px;border:0;background:none;text-align:left;padding:10px 2px;font-weight:700;font-size:15px;border-bottom:1px solid var(--bd)}
+.chips button:last-child{border-bottom:0}
+.chips button:before{content:"";width:40px;height:40px;border-radius:50%;flex:none;background:var(--field) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%236b7182' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='12' cy='12' r='9'/%3E%3Cpath d='M12 7v5l3 2'/%3E%3C/svg%3E") center/19px no-repeat}
+.chips button:after{content:"›";margin-left:auto;font-size:22px;line-height:1;color:var(--mut);font-weight:400}
+.chips button:hover{color:var(--acc-d)}
+
+/* trust strip */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.stats div{background:var(--bg2);border:1px solid var(--bd);border-radius:16px;padding:10px 4px;text-align:center}
+.stats strong{display:block;font-size:19px;font-weight:800;line-height:1.2;letter-spacing:-.3px}
+.stats small{font-size:11.5px;color:var(--mut);font-weight:600}
+.promo{display:flex;align-items:center;gap:14px;border-radius:20px;padding:16px;background:linear-gradient(120deg,var(--stu2),color-mix(in srgb,var(--stu2) 40%,var(--card)));border:1px solid color-mix(in srgb,var(--stu) 22%,var(--bd))}
+.promo .pi{width:46px;height:46px;border-radius:14px;background:var(--stu);color:#fff;display:grid;place-items:center;flex:none}
+.promo b{display:block;font-size:15.5px}
+.promo p{margin:2px 0 0;font-size:13px;color:var(--tx2)}
+.promo .fx{display:flex;gap:6px;margin-top:8px;flex-wrap:wrap}
+.promo .fx span{font-size:12.5px;font-weight:800;background:var(--card);color:var(--stu);border-radius:99px;padding:3px 10px}
+.promo .fx span small{color:var(--mut);font-weight:600;margin-left:3px}
+
+/* ---------- results ---------- */
+#res{margin-top:4px}
+#res:empty{display:none}
+.sum{border-radius:16px;padding:12px 14px;font-size:14.5px;margin:14px 0 10px;background:var(--acc2);color:var(--tx);border:1px solid color-mix(in srgb,var(--acc) 25%,transparent)}
+.sum b{color:var(--acc-d)}
+[data-dark="1"] .sum b{color:var(--acc)}
+.sum.near{background:var(--warn2);border-color:color-mix(in srgb,var(--warn) 25%,transparent)}.sum.near b{color:var(--warn)}
+.emp{color:var(--tx2);font-size:14px;text-align:center;padding:16px;background:var(--bg2);border:1px dashed var(--bd2);border-radius:16px;margin:14px 0 0}
+.rc{border:1.5px solid var(--bd);border-radius:20px;padding:14px;margin-top:10px;background:var(--card);animation:in .3s ease}
+#res .rc:first-of-type{border-color:var(--tx);box-shadow:var(--sh1)}
+@keyframes in{from{opacity:0;transform:translateY(8px)}}
+.rtop{display:flex;align-items:center;gap:12px}
+.rbus{width:52px;height:52px;border-radius:16px;background:var(--field);display:grid;place-items:center;flex:none;position:relative}
+.rbus svg{width:38px;height:38px}
+.rmain{flex:1;min-width:0}
+.rtag{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.no{flex:none;font-weight:800;font-size:12.5px;background:var(--ink);color:var(--on-ink);padding:2px 9px;border-radius:7px;letter-spacing:.2px}
+.tg2{font-size:11.5px;font-weight:700;color:var(--acc-d);background:var(--acc2);padding:2px 8px;border-radius:99px}
+[data-dark="1"] .tg2{color:var(--acc)}
+.tg2.w{color:var(--warn);background:var(--warn2)}
+.rt{font-weight:700;font-size:14.5px;line-height:1.4;display:block;margin-top:3px}
+.rfare{text-align:right;flex:none}
+.rfare b{display:block;font-size:26px;font-weight:800;line-height:1.05;letter-spacing:-.5px}
+.rfare small{font-size:11.5px;color:var(--mut);font-weight:600}
+.rmeta{display:flex;gap:8px;margin-top:12px;flex-wrap:wrap}
+.rmeta span{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:700;background:var(--bg2);border:1px solid var(--bd);border-radius:99px;padding:5px 11px}
+.rmeta span .ic{width:15px;height:15px}
+.rmeta .st{background:var(--stu2);border-color:transparent;color:var(--stu)}
+.rx{font-size:13px;color:var(--tx2);margin:10px 0 0;display:flex;gap:7px;align-items:flex-start}
+.rx .ic{width:16px;height:16px;margin-top:2px;color:var(--mut)}
+.rx.wn{color:var(--warn)}
+.stp{margin-top:10px;border-top:1px solid var(--bd);padding-top:4px}
+.stp summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;font-size:13.5px;font-weight:700;padding:6px 0;color:var(--tx2)}
+.stp summary::-webkit-details-marker{display:none}
+.stp summary:after{content:"";width:8px;height:8px;border-right:2px solid var(--mut);border-bottom:2px solid var(--mut);transform:rotate(45deg);margin-right:4px;transition:transform .2s}
+.stp[open] summary:after{transform:rotate(-135deg)}
+.lk{font-size:13.5px;font-weight:700;color:var(--tx);background:var(--field);border:0;border-radius:99px;padding:7px 14px;margin-top:10px}
+.lk:hover{background:var(--field2)}
+.tr .rbus{background:var(--stu2)}
+.bl1{margin:12px 2px 0;font-size:14px;line-height:1.65;color:var(--tx2)}.bl1 b{color:var(--tx)}
+.more1{margin:10px 2px 0;font-size:13px;color:var(--mut)}
+.nl{margin:12px 0 -4px;font-size:13.5px;font-weight:700}
+.busbox{margin-top:12px;border:1px solid var(--bd);border-radius:16px;padding:12px 14px;background:var(--bg2)}
+.busbox.top{margin:10px 0}
+.busbox b{font-size:14px}.busbox small{display:block;color:var(--mut);font-size:11.5px;margin-top:6px}
+.busbox div{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.busbox button{font-size:13px;font-weight:700;border:1px solid var(--bd);background:var(--card);border-radius:99px;padding:5px 11px}
+.busbox ul{list-style:none;margin:8px 0 0;padding:0;display:flex;flex-direction:column;gap:6px}
+.busbox li{display:flex;flex-wrap:wrap;align-items:center;gap:4px 8px;font-size:13px;color:var(--mut)}
+.shr{width:100%;margin-top:12px;font-weight:700;font-size:15px;border:1px solid var(--bd2);border-radius:14px;padding:12px;background:var(--card);display:flex;align-items:center;justify-content:center;gap:8px}
+.shr .ic{width:18px;height:18px}
+.shr:hover{background:var(--field)}
+
+/* timeline (stops) */
+.line{position:relative;margin:6px 0 4px 6px;padding-left:22px}
+.line:before{content:"";position:absolute;left:5px;top:14px;bottom:14px;width:2px;background:var(--bd2)}
+.line div{position:relative;padding:7px 0;font-size:14.5px;font-weight:600;display:flex;justify-content:space-between;gap:10px;border-bottom:1px solid var(--bd)}
+.line div:last-child{border-bottom:0}
+.line div:before{content:"";position:absolute;left:-22px;top:14px;width:8px;height:8px;border-radius:50%;background:var(--card);border:2px solid var(--mut)}
+.line div:first-child:before{background:var(--card);border:3px solid var(--tx);width:8px;height:8px;left:-23px}
+.line div:last-child:before{background:var(--tx);border:0;border-radius:2px;width:10px;height:10px;left:-22px}
+.line span{color:var(--mut);font-size:12.5px;font-weight:500;white-space:nowrap}
+.line div.cur{color:var(--acc-d)}.line div.cur span{color:var(--acc-d);font-weight:700}
+.line div.cur:before{border-color:var(--acc);background:var(--acc)}
+
+/* ---------- list pages ---------- */
+.ph{padding:22px 0 6px}
+.ph h2{font-size:26px;font-weight:800;letter-spacing:-.5px;margin:0;display:flex;align-items:center;gap:10px}
+.ph h2 .cn{font-size:14px;color:var(--mut);font-weight:700;background:var(--field);padding:2px 10px;border-radius:99px;letter-spacing:0}
+.ph p{color:var(--mut);font-size:13.5px;margin:4px 0 0}
+.srch{position:sticky;top:68px;z-index:5;display:flex;align-items:center;gap:10px;background:var(--field);border-radius:14px;padding:0 14px;margin:12px 0 8px;box-shadow:0 0 0 6px var(--bg)}
+.srch:focus-within{box-shadow:0 0 0 6px var(--bg),0 0 0 8px var(--tx)}
+.srch .ic{color:var(--mut)}
+.srch input{flex:1;min-width:0;padding:13px 0;font:inherit;font-size:16px;font-weight:600;border:0;background:transparent;color:var(--tx);outline:none}
+#rc,.cnt{font-size:12.5px;color:var(--mut);margin:2px 0 8px 4px;font-weight:600}
+.ro{border:1px solid var(--bd);border-radius:18px;margin-top:8px;background:var(--card);transition:border-color .15s,box-shadow .15s}
+.ro:hover{border-color:var(--bd2)}
+.ro[open]{box-shadow:var(--sh1);border-color:var(--bd2)}
+.ro summary{list-style:none;cursor:pointer;padding:12px 40px 12px 14px;display:grid;grid-template-columns:auto 1fr;gap:2px 12px;align-items:center;position:relative}
+.ro summary::-webkit-details-marker{display:none}
+.ro summary:after{content:"";position:absolute;right:18px;top:50%;width:8px;height:8px;margin-top:-6px;border-right:2px solid var(--mut);border-bottom:2px solid var(--mut);transform:rotate(45deg);transition:transform .2s}
+.ro[open] summary:after{transform:rotate(-135deg);margin-top:-2px}
+.ro summary .no{grid-row:span 2;min-width:52px;text-align:center;padding:7px 8px;border-radius:12px;font-size:13px}
+.ro.so summary .no,.ro.bo summary .no{background:var(--field);color:var(--tx);font-size:17px;padding:6px 8px}
+.ro summary .rt{margin:0}
+.ro summary small{grid-column:2;color:var(--mut);font-size:12.5px}
+.ro[open] summary{border-bottom:1px solid var(--bd)}
+.ro .line{margin:12px 14px 4px 20px}
+.ro .rx{margin:0 14px 14px}
+.from{display:flex;align-items:center;gap:10px;margin:12px 14px 0;font-size:13px;font-weight:700;color:var(--mut)}
+.from select{flex:1;min-width:0;font:inherit;font-size:14.5px;font-weight:600;padding:9px 12px;border-radius:12px;border:0;background:var(--field);color:var(--tx)}
+.sbody{padding:4px 14px 14px}
+.sh{font-size:12px;font-weight:800;color:var(--mut);margin:12px 0 6px;letter-spacing:.2px}
+.sr{display:flex;flex-direction:column;gap:6px}
+.sr button{font-size:13.5px;text-align:left;border:1px solid var(--bd);background:var(--bg2);border-radius:12px;padding:9px 12px;margin:0}
+.sr button b{margin-right:4px}
+.sr .lk{border-radius:12px}
+.bst{display:flex;flex-wrap:wrap;align-items:center;gap:5px 3px;padding:14px}
+.bst span{font-size:13px;background:var(--bg2);border:1px solid var(--bd);border-radius:8px;padding:2px 8px}
+.bst span.ok{background:var(--acc2);border-color:transparent;color:var(--acc-d);font-weight:700}
+[data-dark="1"] .bst span.ok{color:var(--acc)}
+.bst i{color:var(--mut);font-style:normal;font-size:12px}
+.src{font-size:11.5px!important}
+.more{width:100%;margin-top:12px}
+.tg{display:inline-block;font-size:12px;font-weight:700;padding:2px 9px;border-radius:99px;margin-left:6px}
+.tg.u{background:var(--acc2);color:var(--acc-d)}.tg.d{background:var(--stu2);color:var(--stu)}.tg.q{background:var(--field);color:var(--mut)}
+.note{background:var(--warn2);border-radius:16px;padding:12px 14px;font-size:13.5px;margin-top:14px;color:var(--tx2)}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:20px;padding:16px;margin-top:14px}
+.card h4{margin:0 0 6px;font-size:16px;font-weight:800}
+.sbig{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:10px 0 12px}
+.sbig div{background:var(--stu2);color:var(--stu);border-radius:14px;text-align:center;padding:10px 4px}
+.sbig strong{display:block;font-size:24px;font-weight:800;line-height:1.1}
+.sbig small{font-size:12px;font-weight:700}
+.card ul{margin:6px 0 0;padding-left:20px;font-size:14px;color:var(--tx2)}
+.card li{margin:3px 0}
+details.card summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:10px;font-weight:800;font-size:15px}
+details.card summary::-webkit-details-marker{display:none}
+details.card summary:after{content:"";margin-left:auto;width:8px;height:8px;border-right:2px solid var(--mut);border-bottom:2px solid var(--mut);transform:rotate(45deg)}
+details.card[open] summary:after{transform:rotate(-135deg)}
+details.card .line{margin-top:12px}
+.good{color:var(--acc-d);font-weight:700}.bad{color:var(--stu);font-weight:700}
+
+/* ---------- footer ---------- */
+footer{font-size:12px;color:var(--mut);text-align:center;padding:26px 16px 22px;border-top:1px solid var(--bd);margin-top:28px}
+footer p{margin:4px 0}
+.credit{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:8px;margin-top:12px!important;font-size:12.5px;color:var(--tx2)}
+.cr{display:inline-flex;align-items:center;gap:6px;text-decoration:none;font-weight:700;color:var(--tx);background:var(--field);border-radius:99px;padding:4px 11px 4px 5px}
+.cr i{width:20px;height:20px;border-radius:50%;display:grid;place-items:center;font-style:normal;font-size:11px;font-weight:800;color:#fff}
+.cr .in{background:#0a66c2}.cr .bx{background:var(--ink);color:var(--on-ink)}
+.cr:hover{background:var(--field2)}
+
+/* ---------- bottom tab bar (phone) ---------- */
+.tabbar{position:fixed;left:0;right:0;bottom:0;z-index:50;background:color-mix(in srgb,var(--card) 92%,transparent);backdrop-filter:saturate(1.8) blur(16px);-webkit-backdrop-filter:saturate(1.8) blur(16px);border-top:1px solid var(--bd);display:grid;grid-template-columns:repeat(5,1fr);padding:6px 4px calc(6px + env(safe-area-inset-bottom,0px))}
+.tabbar button{border:0;background:none;display:flex;flex-direction:column;align-items:center;gap:2px;font-size:11.5px;font-weight:700;color:var(--mut);padding:4px 0}
+.tabbar button .ic{width:23px;height:23px}
+.tabbar button.on{color:var(--tx)}
+.tabbar button.on .ic{stroke-width:2.4}
+.tabbar .tb-ask .bub{width:46px;height:46px;margin-top:-20px;border-radius:50%;background:var(--ink);color:var(--on-ink);display:grid;place-items:center;box-shadow:var(--sh2);border:4px solid var(--bg)}
+.tabbar .tb-ask .bub .ic{width:22px;height:22px}
+.tabbar .tb-ask{color:var(--tx)}
+
+/* ---------- bot ---------- */
+.fab{display:none}
+.scrim{position:fixed;inset:0;z-index:69;background:rgba(5,7,12,.5);backdrop-filter:blur(3px);-webkit-backdrop-filter:blur(3px)}
+#bot{position:fixed;left:0;right:0;bottom:0;z-index:70;height:86dvh;max-height:86vh;background:var(--card);border-radius:26px 26px 0 0;display:none;flex-direction:column;overflow:hidden;box-shadow:0 -10px 40px rgba(0,0,0,.25);padding-bottom:env(safe-area-inset-bottom,0)}
+#bot.open{display:flex;animation:up .28s cubic-bezier(.2,.9,.3,1)}
+@keyframes up{from{transform:translateY(60px);opacity:.3}}
+.grab{position:absolute;left:50%;top:7px;width:40px;height:5px;margin-left:-20px;border-radius:9px;background:var(--bd2)}
+.chh{display:flex;align-items:center;gap:12px;padding:20px 16px 12px;border-bottom:1px solid var(--bd)}
+.av{width:44px;height:44px;border-radius:50%;background:var(--ink);display:grid;place-items:center;flex:none;color:var(--on-ink)}
+.av .ic{width:22px;height:22px}
+.chh b{display:block;font-size:17px;font-weight:800;letter-spacing:-.2px}
+.chh small{color:var(--mut);font-size:12px;display:flex;align-items:center}
+.chh .on{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--acc);margin-right:6px}
+.cx{margin-left:auto;flex:none;width:36px;height:36px;border-radius:50%;border:0;background:var(--field);display:grid;place-items:center}
+.cx .ic{width:18px;height:18px}
+.cm{flex:1 1 auto;min-height:0;overflow-y:auto;display:flex;flex-direction:column;gap:8px;padding:16px;background:var(--bg2)}
+.b{padding:10px 14px;border-radius:18px;max-width:86%;font-size:15px;line-height:1.65;animation:in .25s ease;white-space:pre-line}
+.bu{align-self:flex-end;background:var(--ink);color:var(--on-ink);border-bottom-right-radius:6px}
+.bb{align-self:flex-start;background:var(--card);border:1px solid var(--bd);border-bottom-left-radius:6px}
+.chips.cq{flex-direction:row;flex-wrap:nowrap;overflow-x:auto;gap:6px;padding:10px 12px 4px;scrollbar-width:none;background:var(--card)}
+.chips.cq::-webkit-scrollbar{display:none}
+.chips.cq button{white-space:nowrap;flex:none;font-size:13px;font-weight:700;border:1px solid var(--bd2);background:var(--card);padding:6px 13px;border-radius:99px}
+.chips.cq button:before,.chips.cq button:after{display:none}
+.cin{display:flex;gap:8px;padding:8px 12px 12px;background:var(--card)}
+.cin input{flex:1;min-width:0;padding:13px 16px;font:inherit;font-size:16px;border-radius:99px;border:0;background:var(--field);color:var(--tx);outline:none}
+.cin input:focus{box-shadow:0 0 0 2px var(--tx)}
+#cs{font-weight:800;border:0;border-radius:99px;padding:0 20px;background:var(--ink);color:var(--on-ink)}
+.mic{flex:none;width:48px;border-radius:50%;border:0;background:var(--field);font-size:18px}
+.mic.rec{background:var(--stu2);animation:pl 1.2s infinite}
+.dots i{display:inline-block;width:7px;height:7px;margin:0 2px;border-radius:50%;background:var(--mut);animation:bl 1s infinite}
+.dots i:nth-child(2){animation-delay:.2s}.dots i:nth-child(3){animation-delay:.4s}
+@keyframes bl{0%,80%,100%{opacity:.2}40%{opacity:1}}
+
+/* desktop map (hidden on phone) */
+.bigmap{display:none}
+
+/* ---------- desktop ---------- */
+@media (min-width:980px){
+body{padding-bottom:0;background:var(--bg)}
+.tabbar{display:none}
+.dnav,.ask{display:flex}
+.top .in{padding:0 24px}
+.logo{margin-right:0;min-width:220px}
+.top .rt2{margin-left:auto;display:flex;gap:10px;align-items:center}
+.stage{display:grid;grid-template-columns:480px 1fr;height:calc(100vh - 61px);max-width:none}
+.panel{overflow-y:auto;border-right:1px solid var(--bd);scrollbar-width:thin;scroll-padding-top:12px}
+.pad{padding:0 24px}
+.hero{display:none}
+.sheet{margin:20px 24px 0;box-shadow:none;border:0;padding:4px 0 0;border-radius:0}
+.sheet h2{font-size:28px;letter-spacing:-.6px;margin:8px 0 16px}
+.srch{top:0}
+.bigmap{display:block;position:relative;height:100%;overflow:hidden;background:var(--map)}
+.bigmap>svg.base{position:absolute;inset:0;width:100%;height:100%}
+#rsvg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.mcard{position:absolute;left:24px;top:24px;width:min(380px,calc(100% - 48px));background:var(--card);border-radius:20px;box-shadow:var(--sh2);padding:16px;border:1px solid var(--bd)}
+.mcard .ml{font-size:12px;font-weight:700;color:var(--mut);letter-spacing:.2px}
+.mcard .mt{font-size:18px;font-weight:800;letter-spacing:-.3px;margin:2px 0 0;line-height:1.35}
+.mcard .mf{display:flex;gap:8px;margin-top:12px}
+.mcard .mf div{flex:1;background:var(--bg2);border-radius:14px;padding:8px 10px}
+.mcard .mf b{display:block;font-size:20px;font-weight:800;line-height:1.2}
+.mcard .mf small{font-size:11.5px;color:var(--mut);font-weight:600}
+.mcard .mf .s b{color:var(--stu)}
+.mempty{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);text-align:center;background:var(--card);padding:18px 24px;border-radius:20px;box-shadow:var(--sh2);border:1px solid var(--bd);max-width:340px}
+.mempty b{display:block;font-size:17px}
+.mempty p{margin:4px 0 0;color:var(--mut);font-size:13.5px}
+.mzoom{position:absolute;right:20px;bottom:24px;display:flex;flex-direction:column;background:var(--card);border-radius:14px;box-shadow:var(--sh2);overflow:hidden;border:1px solid var(--bd)}
+.mzoom span{width:42px;height:42px;display:grid;place-items:center;font-size:20px;font-weight:600;color:var(--tx2)}
+.mzoom span+span{border-top:1px solid var(--bd)}
+.mnote{position:absolute;left:24px;bottom:22px;font-size:11.5px;color:var(--mut);background:color-mix(in srgb,var(--card) 85%,transparent);padding:4px 10px;border-radius:99px}
+.fab{display:flex;position:fixed;right:24px;bottom:24px;z-index:60;align-items:center;gap:10px;border:0;border-radius:99px;padding:8px 18px 8px 8px;background:var(--ink);color:var(--on-ink);font-weight:800;font-size:15px;box-shadow:var(--sh2);transition:transform .15s,opacity .2s}
+.fab:hover{transform:translateY(-2px)}
+.fab .fi{width:40px;height:40px;border-radius:50%;background:color-mix(in srgb,var(--on-ink) 14%,transparent);display:grid;place-items:center;position:relative}
+.fab .fi .ic{width:21px;height:21px}
+.fab .dt{position:absolute;right:0;bottom:1px;width:11px;height:11px;border-radius:50%;background:var(--acc);border:2px solid var(--ink)}
+.fab.x{opacity:0;pointer-events:none;transform:scale(.85)}
+#bot{left:auto;right:24px;bottom:24px;top:auto;width:410px;height:min(660px,calc(100vh - 110px));max-height:none;border-radius:24px;border:1px solid var(--bd)}
+.grab{display:none}
+.chh{padding:16px}
+footer{text-align:left;padding:24px}
+.credit{justify-content:flex-start}
+}
+@media (min-width:1280px){.stage{grid-template-columns:520px 1fr}}
+@media (max-width:370px){h1{font-size:26px}.rfare b{font-size:23px}.stats strong{font-size:16px}.tabbar button{font-size:10.5px}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body data-tab="fare">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></symbol>
+<symbol id="i-swap" viewBox="0 0 24 24"><path d="M7 4v16M7 20l-3-3M7 20l3-3M17 20V4M17 4l-3 3M17 4l3 3"/></symbol>
+<symbol id="i-moon" viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></symbol>
+<symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+<symbol id="i-ticket" viewBox="0 0 24 24"><path d="M3 8a2 2 0 0 0 2-2h14a2 2 0 0 0 2 2v2a2 2 0 0 0 0 4v2a2 2 0 0 0-2 2H5a2 2 0 0 0-2-2v-2a2 2 0 0 0 0-4z"/><path d="M10 6v2M10 11v2M10 16v2"/></symbol>
+<symbol id="i-route" viewBox="0 0 24 24"><circle cx="6" cy="19" r="2"/><circle cx="18" cy="5" r="2"/><path d="M8 19h8.5a3.5 3.5 0 0 0 0-7h-9a3.5 3.5 0 0 1 0-7H16"/></symbol>
+<symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></symbol>
+<symbol id="i-bus" viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="15" rx="3"/><path d="M5 11h14M8 21v-3M16 21v-3"/><path d="M8.5 14.5h.01M15.5 14.5h.01"/></symbol>
+<symbol id="i-chat" viewBox="0 0 24 24"><path d="M4 5h16a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1h-9l-5 4v-4H4a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1z"/><path d="M8 11h.01M12 11h.01M16 11h.01"/></symbol>
+<symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+<symbol id="i-share" viewBox="0 0 24 24"><path d="M12 3v12M7 8l5-5 5 5"/><path d="M5 13v6a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-6"/></symbol>
+<symbol id="i-grad" viewBox="0 0 24 24"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c3 2 9 2 12 0v-5"/></symbol>
+<symbol id="i-ruler" viewBox="0 0 24 24"><path d="M4 17 17 4l3 3L7 20z"/><path d="M8 13l2 2M11 10l2 2M14 7l2 2"/></symbol>
+<symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+<symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 8h.01M11 12h1v5h1"/></symbol>
+</svg>
+
+<header class="top">
+<div class="in">
+<a class="logo" href="./" aria-label="ঢাকা বাস ভাড়া"><i><svg viewBox="0 0 40 40" aria-hidden="true"><rect x="9" y="6" width="22" height="24" rx="6" fill="#fff"/><rect x="12" y="10" width="16" height="9" rx="2.5" fill="#0b0c10"/><circle cx="15" cy="25" r="2" fill="#16b364"/><circle cx="25" cy="25" r="2" fill="#16b364"/><rect x="11" y="30" width="4" height="4" rx="1.2" fill="#fff"/><rect x="25" y="30" width="4" height="4" rx="1.2" fill="#fff"/></svg></i><span>ঢাকা বাস ভাড়া<small>বিআরটিএ সরকারি চার্ট ২০২৬</small></span></a>
+<nav class="dnav" aria-label="পাতা">
+<button data-go="fare" class="on"><svg class="ic"><use href="#i-ticket"/></svg>ভাড়া</button>
+<button data-go="routes"><svg class="ic"><use href="#i-route"/></svg>সব রুট</button>
+<button data-go="stops"><svg class="ic"><use href="#i-pin"/></svg>স্টপ</button>
+<button data-go="buses"><svg class="ic"><use href="#i-bus"/></svg>কোন বাস কোথায়</button>
+</nav>
+<div class="rt2">
+<button class="ask" data-ask><svg class="ic"><use href="#i-chat"/></svg>প্রশ্ন করুন</button>
+<button class="ib" id="fs" hidden aria-label="লেখা বড় করুন">অ+</button>
+<button class="ib" id="th" aria-label="থিম বদলান"><svg class="ic moon"><use href="#i-moon"/></svg><svg class="ic sun"><use href="#i-sun"/></svg></button>
+</div>
+</div>
+</header>
+
+<div class="stage">
+<main class="panel" id="panel">
+
+<!-- ===== ভাড়া ===== -->
+<div class="pg pg-fare">
+<div class="hero mapwrap" id="hero">
+<div class="shade"></div>
+<div class="htx"><span class="pill"><b></b>বিআরটিএ চার্ট · ২২ সেপ্টেম্বর ২০২৬</span><h1>কোথায় যাবেন?</h1></div>
+<span class="me"></span>
+<span class="busdot b1"><svg class="ic"><use href="#i-bus"/></svg></span>
+<span class="busdot b2"><svg class="ic"><use href="#i-bus"/></svg></span>
+</div>
+
+<section class="sheet" id="fare">
+<h2>বাস ভাড়া খুঁজুন</h2>
+<div class="ft">
+<div class="fld"><span class="dot"></span><div><label for="fa">কোথা থেকে উঠবেন</label><input id="fa" placeholder="যেমন: মিরপুর-১০" autocomplete="off" enterkeyhint="next"></div></div>
+<div class="fld"><span class="dot to"></span><div><label for="fb">কোথায় নামবেন</label><input id="fb" placeholder="যেমন: মতিঝিল" autocomplete="off" enterkeyhint="search"></div></div>
+<button class="swap" id="sw" aria-label="উল্টে দিন"><svg class="ic"><use href="#i-swap"/></svg></button>
+</div>
+<button class="go" id="go"><svg class="ic"><use href="#i-search"/></svg>ভাড়া দেখুন</button>
+<div id="res"></div>
+<button class="shr" id="sh" hidden><svg class="ic"><use href="#i-share"/></svg>শেয়ার করুন</button>
+</section>
+
+<div class="pad">
+<div class="sec"><h3>জনপ্রিয় যাত্রা</h3><small>চাপ দিলেই ভাড়া</small></div>
+<div class="chips" id="chips"></div>
+
+<div class="sec"><h3>ছাত্রদের জন্য</h3></div>
+<div class="promo"><span class="pi"><svg class="ic"><use href="#i-grad"/></svg></span><div><b>ছাত্র ভাড়া সর্বোচ্চ ৩০ টাকা</b><p>সারা বছর, ছুটির দিনেও। আইডি কার্ড বা ইউনিফর্ম সাথে রাখুন।</p><div class="fx"><span>১০৳<small>কাছে</small></span><span>২০৳<small>মাঝারি</small></span><span>৩০৳<small>দূরে</small></span></div></div></div>
+
+<div class="sec"><h3>এক নজরে</h3></div>
+<div class="stats"><div><strong id="nr">–</strong><small>রুট</small></div><div><strong id="ns">–</strong><small>স্টপ</small></div><div><strong id="nb">–</strong><small>বাস কোম্পানি</small></div><div><strong>২.৭০৳</strong><small>প্রতি কিমি</small></div></div>
+</div>
+</div>
+
+<!-- ===== সব রুট ===== -->
+<div class="pg pg-routes pad" id="routes">
+<div class="ph"><h2>সব রুট</h2><p>রুট নম্বর বা স্টপের নাম লিখুন। চাপ দিলে সব স্টপ, দূরত্ব আর ভাড়া দেখাবে।</p></div>
+<div class="srch"><svg class="ic"><use href="#i-search"/></svg><input id="rq" placeholder="যেমন: ২০৭, সাভার, mirpur" autocomplete="off"></div>
+<p id="rc"></p>
+<div id="rl"></div>
+
+<div class="card" id="student"><h4>ছাত্রদের ভাড়া</h4>
+<div class="sbig"><div><strong>১০৳</strong><small>কাছের পথ</small></div><div><strong>২০৳</strong><small>মাঝারি পথ</small></div><div><strong>৩০৳</strong><small>সর্বোচ্চ</small></div></div>
+<ul><li>ঢাকার ভিতরে ছাত্র ভাড়া ৩০ টাকার বেশি না।</li><li>ইউনিফর্ম বা আইডি কার্ড সাথে রাখুন।</li><li>কন্ডাক্টর বেশি চাইলে চার্ট দেখান: ভাড়ার সাথে আর কোনো টাকা যোগ করা যাবে না।</li><li>সর্বনিম্ন ভাড়া ১০ টাকা ধরে চার্ট বানানো।</li></ul>
+</div>
+<details class="card"><summary>গাজীপুর → রামপুরা (যমুনার দিক)</summary><div class="line" id="l1"></div></details>
+<details class="card"><summary>গাজীপুর → মহাখালী (বনানীর দিক)</summary><div class="line" id="l2"></div>
+<div class="note">এই দুই পথের অনেক স্টপ চার্টে নেই। দূরত্ব ধরে ভাড়া: প্রায় ১৫ কিমি পর্যন্ত ছাত্র ১০, ২৭ কিমি পর্যন্ত ২০, তার বেশি ৩০; সাধারণ ভাড়া কিমি প্রতি ২.৭০ টাকা। কিমিগুলো আন্দাজ, ম্যাপে মাপা নয়।</div></details>
+</div>
+
+<!-- ===== সব স্টপ ===== -->
+<div class="pg pg-stops pad" id="allstops">
+<div class="ph"><h2>সব স্টপ <span class="cn" id="sn"></span></h2><p>বাংলা, বাংলিশ বা ছোট করে লিখুন (যেমন gul, mtj, frmg)। চাপ দিলে দেখাবে কোন রুট আর কোন কোম্পানির বাস সেখানে যায়।</p></div>
+<div class="srch"><svg class="ic"><use href="#i-search"/></svg><input id="sq" placeholder="যেমন: মিরপুর, gazipur, jatrabari" autocomplete="off"></div>
+<p id="scn" class="cnt"></p>
+<div id="sl"></div>
+<button class="shr more" id="sall">সব স্টপ দেখুন</button>
+</div>
+
+<!-- ===== কোন বাস কোথায় ===== -->
+<div class="pg pg-buses pad" id="buses">
+<div class="ph"><h2>কোন বাস কোথায় যায়</h2><p>বাসের নাম বা স্টপের নাম লিখুন। সবুজ স্টপগুলো সরকারি ভাড়ার চার্টে আছে।</p></div>
+<div class="srch"><svg class="ic"><use href="#i-search"/></svg><input id="bq" placeholder="যেমন: গাজীপুর পরিবহন, anabil, মহাখালী" autocomplete="off"></div>
+<p id="bc" class="cnt"></p>
+<div id="bl"></div>
+<div class="note">বাস কোম্পানির পথ আপনার দেওয়া তথ্য আর অনলাইন বাস ডিরেক্টরি (dhakabusservice.com, busvara.talukdaracademy.com.bd, deshamar.com) থেকে নেওয়া, সরকারি চার্টের সাথে মেলানো নয়। কোন কোম্পানির বাস কোন সরকারি রুট নম্বরে চলে তা চার্টে লেখা থাকে না। পথ বদলে যেতে পারে, উঠার আগে জিজ্ঞেস করে নিন।</div>
+</div>
+
+<footer>
+<p>তথ্য: বিআরটিএ ঢাকা বিভাগীয় অফিসের ২২ সেপ্টেম্বর ২০২৬ ভাড়ার চার্ট (প্রজ্ঞাপন নং ৩৫.০০.০০০০.০২০.২৬.০০৫.১৬-৫৪০)। প্রতি কিমি ২.৭০ টাকা, সর্বনিম্ন ১০ টাকা।</p>
+<p>গ্যাস চালিত বাসে এই হার প্রযোজ্য নয়। ছাত্র ভাড়া ঢাকার ভেতরের নিয়ম ধরে দেখানো।</p>
+<p class="credit">Designed &amp; developed by <a class="cr" href="https://www.linkedin.com/in/abid-islam-a926ab2b5/" target="_blank" rel="noopener"><i class="in">in</i>Abid Islam</a> <a class="cr" href="https://boostnixmedia.com" target="_blank" rel="noopener"><i class="bx">B</i>Boostnix Media</a></p>
+</footer>
+</main>
+
+<aside class="bigmap mapwrap" id="bigmap" aria-hidden="true">
+<svg id="rsvg" viewBox="0 0 1000 700" preserveAspectRatio="xMidYMid slice"></svg>
+<div class="mcard" id="mcard" hidden></div>
+<div class="mempty" id="mempty"><b>পথ এখানে দেখাবে</b><p>ভাড়া খুঁজুন, বা কোনো রুট বা বাস খুলুন। তার স্টপগুলো ক্রমে এই মানচিত্রে দেখাবে।</p></div>
+<span class="mnote">নকশা মানচিত্র · স্টপের ক্রম আসল, জায়গা আনুমানিক</span>
+</aside>
+</div>
+
+<nav class="tabbar" aria-label="পাতা">
+<button data-go="fare" class="on"><svg class="ic"><use href="#i-ticket"/></svg>ভাড়া</button>
+<button data-go="routes"><svg class="ic"><use href="#i-route"/></svg>রুট</button>
+<button class="tb-ask" data-ask><span class="bub"><svg class="ic"><use href="#i-chat"/></svg></span>সহকারী</button>
+<button data-go="stops"><svg class="ic"><use href="#i-pin"/></svg>স্টপ</button>
+<button data-go="buses"><svg class="ic"><use href="#i-bus"/></svg>বাস</button>
+</nav>
+
+<div class="scrim" id="scrim" hidden></div>
+<button class="fab" id="fab" aria-label="সহকারী খুলুন" aria-expanded="false"><span class="fi"><svg class="ic"><use href="#i-chat"/></svg><i class="dt"></i></span><span class="ft2">প্রশ্ন করুন</span></button>
+<section class="chat" id="bot" aria-label="বাস ভাড়া সহকারী">
+<div class="grab"></div>
+<div class="chh"><div class="av"><svg class="ic"><use href="#i-chat"/></svg></div><div><b>বাস ভাড়া সহকারী</b><small><span class="on"></span>বাংলা বা বাংলিশে লিখুন</small></div><button class="cx" id="cx" aria-label="বন্ধ করুন"><svg class="ic"><use href="#i-x"/></svg></button></div>
+<div id="cm" class="cm"></div>
+<div class="chips cq" id="cc"></div>
+<div class="cin"><input id="ci" placeholder="যেমন: গাজীপুর থেকে মহাখালী কত?" autocomplete="off"><button id="mic" class="mic" type="button" aria-label="মুখে বলুন" hidden>🎤</button><button id="cs">পাঠাও</button></div>
+</section>
+<script>
+var RT=[["এ-১০১","কালশী (মিরপুর-১২)","কাঁচপুর ব্রীজ",["কালশী","মিরপুর-১২","মিরপুর-১০","কাজীপাড়া","শেওড়াপাড়া","ফার্মগেট","শাহবাগ","পল্টন","গুলিস্তান","টিকাটুলি","সায়দাবাদ","যাত্রাবাড়ী","সাইনবোর্ড","কাঁচপুর ব্রীজ"],[0.0,2.2,4.7,6.1,6.8,11.4,13.7,15.6,16.6,17.8,18.9,19.9,24.8,28.8]],["এ-১০২","পল্লবী","সদরঘাট",["পল্লবী (মিরপুর-১২)","মিরপুর-সাড়ে ১১","বৈকালী হোটেল","মিরপুর-১১","মিরপুর-১০","কাজীপাড়া","ফার্মগেট","প্রেসক্লাব","টিএন্ডটি","রায়সাহেব বাজার","ভিক্টোরিয়া পার্ক"],[0.0,0.8,0.9,1.8,2.3,3.7,9.0,13.2,14.7,15.7,16.9]],["এ-১০৫","পল্লবী (দুয়ারীপাড়া)","ঢাকেশ্বরী",["দুয়ারীপাড়া","মিরপুর-১২","মিরপুর সাড়ে ১১","বৈকালী হোটেল","মিরপুর-১১","মিরপুর-১০","কাজীপাড়া","শেওড়াপাড়া","আগারগাঁও","ধানমন্ডি","শুক্রাবাদ","ঢাকেশ্বরী মন্দির"],[0.0,0.9,1.3,1.8,2.3,3.2,4.6,5.3,7.0,10.6,11.1,15.1]],["এ-১১০","দুয়ারীপাড়া","ঢাকেশ্বরী",["দুয়ারীপাড়া","প্রশিকা","মিরপুর থানা","মিরপুর-১","আনসার ক্যাম্প","টেকনিক্যাল","আসাদগেট","সায়েন্সল্যাব","বুয়েট","গুলিস্তান"],[0.0,2.0,2.8,3.7,4.6,5.5,9.1,11.8,14.9,16.7]],["এ-১১১","পল্লবী (সিরামিক)","দিলকুশা (সোনালী ব্যাংক)",["পল্লবী (সিরামিক)","মিরপুর-সাড়ে ১১","বৈকালী হোটেল","মিরপুর-১১","মিরপুর-১০","কাজীপাড়া","ফার্মগেট","পল্টন","স্টেডিয়াম","নটরডেম কলেজ"],[0.0,0.7,1.1,1.5,2.6,3.7,9.0,13.5,13.8,17.0]],["এ-১১৪","মিরপুর (চিড়িয়াখানা)","সায়েদাবাদ",["চিড়িয়াখানা","মিরপুর-১","আনসার ক্যাম্প","দারুসসালাম","কল্যাণপুর","শ্যামলী","কলেজগেট","আসাদগেট","ফার্মগেট","কাওরান বাজার","শাহবাগ","প্রেসক্লাব","স্টেডিয়াম","ইত্তেফাক","সায়েদাবাদ"],[0.0,1.8,2.7,3.8,5.0,5.8,6.3,7.2,9.0,10.0,11.4,13.1,14.1,17.2,18.3]],["এ-১১৫","মিরপুর-১ (বৈশাখী সুপার মার্কেট)","যাত্রাবাড়ী",["মিরপুর-১","আনসার ক্যাম্প","টেকনিক্যাল","কল্যাণপুর","শ্যামলী","কলেজগেট","শুক্রাবাদ","কলাবাগান","সায়েন্সল্যাব","কাটাবন","শাহবাগ","প্রেসক্লাব","গুলিস্তান মোড়","বাংলাদেশ ব্যাংক","যাত্রাবাড়ী"],[0.0,1.0,2.2,3.2,3.9,4.6,6.8,7.4,8.8,9.3,9.7,11.5,12.5,13.8,17.6]],["এ-১১৯","দুয়ারীপাড়া","ভিক্টোরিয়া পার্ক",["দুয়ারীপাড়া","পল্লবী (মিরপুর-১২)","মিরপুর-সাড়ে ১১","বৈকালী হোটেল","মিরপুর-১১","মিরপুর-১০","কাজীপাড়া","ফার্মগেট","প্রেসক্লাব","টিএন্ডটি","রায়সাহেব বাজার","ভিক্টোরিয়া পার্ক"],[0.0,1.4,1.8,2.1,2.8,3.7,5.1,10.4,14.6,16.1,18.1,18.3]],["এ-১২২","মিরপুর-১২ (ইসিবি চত্বর)","আজিমপুর",["মিরপুর-১২","ইসিবি মোড়","মিরপুর-১০","কাজীপাড়া","শেওড়াপাড়া","আগারগাঁও","শিশুমেলা","কলেজগেট","মানিক মিয়া এভিনিউ","আজিমপুর"],[0.0,4.4,8.9,10.3,11.0,12.7,14.0,14.5,15.9,22.0]],["এ-১২৭","মিরপুর মাজার রোড","আজিমপুর",["মিরপুর মাজার রোড","মিরপুর-১","শ্যামলী","আসাদগেট","রাসেল স্কয়ার","কলাবাগান","সায়েন্সল্যাব","নিউমার্কেট","নীলক্ষেত","আজিমপুর"],[0.0,1.0,4.6,6.6,8.6,9.0,10.0,10.6,10.8,12.0]],["এ-১২৯","মিরপুর-১৪","খিলগাঁও তালতলা",["মিরপুর-১৪","মিরপুর-১০","মিরপুর-১","বাংলা কলেজ","শ্যামলী","আসাদগেট","শুক্রাবাদ","কলাবাগান","সায়েন্সল্যাব","শাহবাগ","প্রেসক্লাব","শাপলা চত্বর","কমলাপুর","বাসাবো","খিলগাঁও রেলগেট","খিলগাঁও তালতলা"],[0.0,2.1,3.6,5.3,7.4,8.9,9.8,10.1,11.9,13.1,14.7,17.1,18.1,20.9,23.3,25.7]],["এ-১৩১","মিরপুর চিড়িয়াখানা","সদরঘাট",["চিড়িয়াখানা","মিরপুর-১","দারুসসালাম","শ্যামলী","আসাদগেট","ফার্মগেট","প্রেসক্লাব","গুলিস্তান","ভিক্টোরিয়া পার্ক"],[0.0,1.8,3.8,5.4,7.2,9.0,12.6,13.7,16.0]],["এ-১৩২","বাইপাইল","কেরানীগঞ্জ (নতুন জেলখানা)",["বাইপাইল","কামারপাড়া","আব্দুল্লাহপুর","আজমপুর","এয়ারপোর্ট","খিলক্ষেত","বিশ্বরোড","স্টাফ রোড","কাকলী","মহাখালী","ফার্মগেট","শাহবাগ","প্রেসক্লাব","ফুলবাড়িয়া","বাবুবাজার ব্রীজ","কেরানীগঞ্জ (নতুন জেলখানা)"],[0.0,15.5,17.7,18.8,20.7,23.5,24.4,26.8,28.4,30.2,33.1,35.5,37.3,38.8,40.2,47.5]],["এ-১৩৭","বালুঘাট","সায়েদাবাদ",["সায়েদাবাদ","বাংলাদেশ ব্যাংক","ইউবিএল","প্রেসক্লাব","শাহবাগ","ফার্মগেট","বালুঘাট"],[0.0,2.3,3.8,4.0,5.2,7.5,14.6]],["এ-১৩৮","উত্তরা (রানীগঞ্জ)","সদরঘাট",["উত্তরা (রানীগঞ্জ)","নতুন বাজার","রামপুরা টিভি সেন্টার","মালিবাগ","কাকরাইল","বঙ্গবন্ধু এভিনিউ","ভিক্টোরিয়া পার্ক"],[0.0,11.8,15.2,18.5,19.3,21.0,23.3]],["এ-১৪১","বনশ্রী","মোহাম্মদপুর শিয়া মসজিদ",["বনশ্রী","রামপুরা","গুলশান-১","মহাখালী","আগারগাঁও","শ্যামলী রিং রোড","মোহাম্মদপুর শিয়া মসজিদ"],[0.0,2.5,7.8,10.2,14.1,16.7,18.2]],["এ-১৪২","পীরজঙ্গী মাজার","নতুন বাজার (গুলশান হয়ে)",["পীরজঙ্গী মাজার","কমলাপুর স্টেশন","বাংলাদেশ ব্যাংক","স্টেডিয়াম","পল্টন","কাকরাইল","মালিবাগ","মগবাজার","বাংলামোটর","ফার্মগেট","মহাখালী","গুলশান-১","গুলশান-২","নতুন বাজার"],[0.0,0.5,1.5,2.8,3.5,5.0,5.9,7.2,8.2,9.7,12.6,14.5,16.1,16.7]],["এ-১৪৩","পীরজঙ্গী মাজার","নতুন বাজার (সাতরাস্তা হয়ে)",["পীরজঙ্গী মাজার","কমলাপুর স্টেশন","বাংলাদেশ ব্যাংক","স্টেডিয়াম","পল্টন","কাকরাইল","মালিবাগ","মগবাজার","সাতরাস্তা","নাবিস্কো","মহাখালী","তিতুমীর কলেজ","গুলশান-১","নতুন বাজার"],[0.0,0.5,1.5,2.8,3.5,5.0,5.9,7.2,8.2,9.5,10.3,11.1,12.2,15.0]],["এ-১৫৭","বনশ্রী","মোহাম্মদপুর",["বনশ্রী","মৌচাক","কাকরাইল","শাহবাগ","সায়েন্সল্যাব","জিগাতলা","মোহাম্মদপুর (আসাদ এভিনিউ)"],[0.0,5.8,6.7,8.8,10.0,11.1,14.0]],["এ-১৬০","মোহাম্মদপুর (জাপান গার্ডেন সিটি)","পোস্তগোলা",["মোহাম্মদপুর (জাপান গার্ডেন সিটি)","শ্যামলী","আসাদগেট","সায়েন্সল্যাব","শাহবাগ","কাকরাইল","ফকিরাপুল","বাংলাদেশ ব্যাংক","দয়াগঞ্জ রোড","পোস্তগোলা"],[0.0,2.8,4.4,7.1,8.6,10.1,11.3,12.4,13.9,16.2]],["এ-১৬১","ঘাটারচর","ধোলাইখাল (ধুপখোলা)",["ঘাটারচর","মোহাম্মদপুর","শংকর","ধানমন্ডি-১৫","জিগাতলা","ঢাকা সিটি কলেজ","সায়েন্সল্যাব","ঢাকা কলেজ","নিউমার্কেট","আজিমপুর","নীলক্ষেত","ধুপখোলা"],[0.0,6.0,6.9,7.7,8.4,9.2,9.6,9.8,10.2,10.9,11.9,20.5]],["এ-১৬৬","মোহাম্মদপুর (বাস স্ট্যান্ড)","উত্তরা হাউজ বিল্ডিং",["মোহাম্মদপুর","টাউন হল","আসাদগেট","ফার্মগেট","মহাখালী","তিতুমীর কলেজ","গুলশান-১","মধ্য বাড্ডা","উত্তর বাড্ডা","নতুন বাজার","বসুন্ধরা","নর্দা","কুড়িল বিশ্বরোড","খিলক্ষেত","নিউ এয়ারপোর্ট","রাজলক্ষ্মী","হাউজ বিল্ডিং"],[0.0,1.4,2.4,3.9,7.0,7.8,8.8,9.7,10.9,11.1,13.0,13.6,14.1,14.6,17.2,18.7,20.5]],["এ-১৮২","মিরপুর-১৪","চন্দ্রা",["মিরপুর-১৪","মিরপুর-১০","মিরপুর-১","প্রিয়াঙ্গন গেট","ইস্টার্ন হাউজিং","ধউর","জিরাব","ফ্যান্টাসী","বাইপাইল","ইপিজেড","জিরানী","নন্দন পার্ক","চন্দ্রা"],[0.0,2.3,4.2,4.8,9.0,17.5,23.0,27.2,29.5,31.0,36.0,40.0,42.5]],["এ-১৯০","সাভার ইপিজেড","নারায়ণগঞ্জ লিংক রোড (সায়েদাবাদ হয়ে)",["ইপিজেড","গাবতলী","কল্যাণপুর","কলেজগেট","ফার্মগেট","বাংলাদেশ ব্যাংক","সায়েদাবাদ","লিংক রোড"],[0.0,25.9,28.3,29.6,32.4,38.0,40.0,46.2]],["এ-১৯২","সাভার ইপিজেড","নারায়ণগঞ্জ লিংক রোড (মালিবাগ হয়ে)",["ইপিজেড","সাভার","গাবতলী","কল্যাণপুর","কলেজগেট","ফার্মগেট","বাংলামোটর","মগবাজার","মালিবাগ","বাসাবো","জনপথ","যাত্রাবাড়ী","নারায়ণগঞ্জ লিংক রোড"],[0.0,12.8,25.9,28.3,29.6,32.4,34.0,35.0,36.3,38.7,41.7,42.3,47.5]],["এ-২০২","সাভার","আমুলিয়া স্টাফ কোয়ার্টার",["সাভার","গাবতলী","মিরপুর-১","মিরপুর-১০","মহাখালী","গুলশান-১","রামপুরা","মেরাদিয়া বাজার","আমুলিয়া স্টাফ কোয়ার্টার"],[0.0,13.8,16.9,18.8,26.3,28.7,34.0,39.4,43.0]],["এ-২১৯","ফুলবাড়িয়া","কাপাসিয়া",["ফুলবাড়িয়া","মগবাজার","নাবিস্কো","মহাখালী","বনানী","এয়ারপোর্ট","টঙ্গী","গাজীপুর চৌরাস্তা","রাজেন্দ্রপুর","রাজেন্দ্রপুর বাজার","রাজাবাড়ী","কাপাসিয়া"],[0.0,4.2,8.4,9.4,11.1,19.8,25.0,36.5,48.6,54.0,58.8,66.0]],["এ-২২০","ফুলবাড়িয়া","শ্রীপুর বর্মী",["ফুলবাড়িয়া","মগবাজার","নাবিস্কো","মহাখালী","বনানী","এয়ারপোর্ট","টঙ্গী","গাজীপুর চৌরাস্তা","রাজেন্দ্রপুর চৌরাস্তা","হোতাপাড়া","বাঘের বাজার","মাওনা চৌরাস্তা","শ্রীপুর","বর্মী"],[0.0,4.2,8.4,9.4,11.1,19.8,25.0,36.5,48.6,52.3,57.3,60.0,70.6,77.5]],["এ-২২১","ফুলবাড়িয়া","কালিয়াকৈর",["ফুলবাড়িয়া","মগবাজার","মহাখালী","বনানী","এয়ারপোর্ট","টঙ্গী","জয়দেবপুর চৌরাস্তা","কোনাবাড়ী","সফিপুর","চন্দ্রা","কালিয়াকৈর"],[0.0,4.2,9.4,11.1,19.8,25.0,36.5,43.8,48.6,53.1,57.8]],["এ-২২২","ফুলবাড়িয়া","গাজীপুর",["ফুলবাড়িয়া","কাকরাইল","মগবাজার","মহাখালী","কাকলী","এয়ারপোর্ট","টঙ্গী","গাজীপুর চৌরাস্তা","গাজীপুর"],[0.0,2.0,4.2,9.4,11.1,19.8,25.0,36.5,41.5]],["এ-২২৪","ফুলবাড়িয়া","পাটুরিয়া",["ফুলবাড়িয়া","হাইকোর্ট","মৎস্য ভবন","শাহবাগ","সায়েন্সল্যাব","কলাবাগান","আসাদগেট","টেকনিক্যাল","গাবতলী","মানিকগঞ্জ","পাটুরিয়া"],[0.0,0.7,1.2,3.4,4.9,6.7,8.3,11.3,12.3,65.0,92.3]],["এ-২২৫","সায়েদাবাদ","গাজীপুর",["সায়েদাবাদ","মালিবাগ","সাতরাস্তা","মহাখালী","এয়ারপোর্ট","টঙ্গী বাজার","চেরাগআলী","বোর্ড বাজার","চৌরাস্তা","গাজীপুর"],[0.0,4.0,8.0,12.0,20.0,24.0,27.0,31.0,37.0,42.0]],["এ-২২৮","সায়েদাবাদ","নারায়ণগঞ্জ",["সায়েদাবাদ","যাত্রাবাড়ী","জুরাইন","পোস্তগোলা","নারায়ণগঞ্জ"],[0.0,1.0,3.0,3.5,15.8]],["এ-২৩৪","মদনগঞ্জ","আজিমপুর",["মদনগঞ্জ","সায়েদাবাদ","গুলিস্তান","প্রেসক্লাব","শাহবাগ","নীলক্ষেত","আজিমপুর"],[0.0,25.9,27.9,28.9,30.6,32.5,33.1]],["এ-২৩৬","সায়েদাবাদ","নারায়ণগঞ্জ (লিংক রোড হয়ে)",["সায়েদাবাদ","যাত্রাবাড়ী","শনির আখড়া","রায়েরবাগ","লিংক রোড","নারায়ণগঞ্জ"],[0.0,0.8,2.6,3.5,6.0,16.2]],["এ-২৪০","কাঁচপুর","টঙ্গী বাস্তুহারা",["কাঁচপুর","সায়েদাবাদ","মালিবাগ","নতুন বাজার","এয়ারপোর্ট","টঙ্গী","টঙ্গী বাস্তুহারা"],[0.0,9.0,14.9,20.8,27.3,31.4,36.0]],["এ-২৪৩","ধলেশ্বর","টঙ্গী (বাস্তুহারা)",["ধলেশ্বর","যাত্রাবাড়ী","মালিবাগ","প্রগতি সরণি","আব্দুল্লাহপুর","টঙ্গী (বাস্তুহারা)"],[0.0,4.5,10.6,15.9,26.6,31.7]],["এ-২৪৫","মদনপুর","আব্দুল্লাহপুর",["মদনপুর","মতিঝিল","মালিবাগ","মগবাজার","মহাখালী","কাকলী","আব্দুল্লাহপুর"],[0.0,16.1,18.7,19.9,23.4,25.2,36.5]],["এ-২৪৯","ফুলবাড়িয়া","খাসিয়াখালী বেড়িবাঁধ",["ফুলবাড়িয়া","নয়াবাজার","জিঞ্জিরা","কোনাখোলা বাজার","রামের কান্দা","সৈয়দপুর","খারশুর","টিকরপুর","আগলা বাজার","বক্সনগর","শুরগঞ্জ","বাগমারা","নবাবগঞ্জ","মাঝির কান্দা","বান্দুরা","বারুয়াখালী","খাসিয়াখালী বেড়িবাঁধ"],[0.0,1.4,4.0,8.6,12.5,16.0,23.5,28.0,29.2,33.0,34.8,35.2,36.1,39.4,42.0,47.8,52.5]],["এ-২৫২","ভুলতা","সায়েন্সল্যাব",["ভুলতা","যাত্রাবাড়ী","গুলিস্তান","শাহবাগ","কলাবাগান","সায়েন্সল্যাব"],[0.0,21.1,24.2,26.9,30.4,31.3]],["এ-২৫৫","সায়েদাবাদ","সোনারগাঁও (মেঘনাঘাট)",["সায়েদাবাদ","যাত্রাবাড়ী","কাঁচপুর","মদনপুর","মোগড়াপাড়া","মেঘনাঘাট"],[0.0,1.1,10.3,13.9,21.7,25.9]],["এ-২৫৬","চানখারপুল","মেঘনাঘাট",["চানখারপুল","গুলিস্তান","যাত্রাবাড়ী","কাঁচপুর","মদনপুর","সোনারগাঁও মোগড়াপাড়া","মেঘনাঘাট"],[0.0,2.0,5.4,14.8,18.0,25.8,29.3]],["এ-২৫৭","কাঁচপুর ব্রীজ","বোর্ড বাজার",["কাঁচপুর ব্রীজ","মতিঝিল","মালিবাগ","প্রগতি সরণি","এয়ারপোর্ট","আব্দুল্লাহপুর","বোর্ড বাজার"],[0.0,13.4,16.4,22.4,29.5,33.1,40.9]],["এ-২৫৯","পলাশী","মেঘনাঘাট",["পলাশী","ইডেন কলেজ","শাহবাগ","গুলিস্তান","যাত্রাবাড়ী","শনির আখড়া","মেঘনাঘাট"],[0.0,0.9,3.4,6.1,9.4,11.0,33.4]],["এ-২৬০","ফুলবাড়িয়া পশু হাসপাতাল","ধামরাই",["ফুলবাড়িয়া","চানখারপুল","আজিমপুর","আসাদগেট","টেকনিক্যাল","গাবতলী","ধামরাই"],[0.0,1.5,5.1,8.0,11.0,12.0,42.0]],["এ-২৬৪","মিরপুর (চিড়িয়াখানা)","কেরানীগঞ্জ",["মিরপুর (চিড়িয়াখানা)","মিরপুর-১","আনসার ক্যাম্প","ফার্মগেট","গোলাপশাহ মাজার (ফুলবাড়িয়া)","নয়াবাজার (২নং বুড়িগঙ্গা সেতু)","কেরানীগঞ্জ"],[0.0,1.8,2.7,9.0,14.2,15.7,17.2]],["এ-২৬৫","জগন্নাথ বিশ্ববিদ্যালয়","চন্দ্রা",["জগন্নাথ বিশ্ববিদ্যালয়","ফুলবাড়িয়া","পল্টন","কাকরাইল","মগবাজার","মহাখালী","এয়ারপোর্ট","টঙ্গী","গাজীপুর","কোনাবাড়ী","সফিপুর","চন্দ্রা"],[0.0,2.0,3.2,4.5,7.0,11.0,20.0,27.0,38.0,45.0,51.0,55.3]],["এ-২৬৬","জগন্নাথ বিশ্ববিদ্যালয়","চন্দ্রা",["জগন্নাথ বিশ্ববিদ্যালয়","ফুলবাড়িয়া","পল্টন","কাকরাইল","মগবাজার","মহাখালী","এয়ারপোর্ট","টঙ্গী","গাজীপুর","কোনাবাড়ী","সফিপুর","চন্দ্রা"],[0.0,2.0,3.2,4.5,7.0,11.0,20.0,27.0,38.0,45.0,51.0,55.3]],["এ-২৭০","বসিলা","কামারপাড়া",["বসিলা","আসাদ এভিনিউ","শ্যামলী","কল্যাণপুর","টেকনিক্যাল","মিরপুর-১","মিরপুর-২","মিরপুর-১০","মিরপুর-১১","পূরবী","কালশী","শেওড়া বাজার","এয়ারপোর্ট","জসীমউদ্দীন","আব্দুল্লাহপুর","কামারপাড়া"],[0.0,3.0,4.8,5.13,6.05,8.5,9.8,10.3,11.3,11.8,15.0,19.4,23.4,24.6,27.1,29.2]],["এ-২৭১","গাবতলী","গাজীপুর",["গাবতলী ব্রীজ পাড়","মিরপুর-১","মিরপুর-২","মিরপুর-১০","কালশী মোড়","খিলক্ষেত","এয়ারপোর্ট","আব্দুল্লাহপুর","গাজীপুর"],[0.0,2.0,3.8,4.8,9.5,15.0,18.0,21.7,36.7]],["এ-২৭৩","গাবতলী","রামপুরা (মেরাদিয়া)",["গাবতলী ব্রীজ পাড়","টেকনিক্যাল","মিরপুর-১","মিরপুর-২","মিরপুর-১০","মিরপুর-১১","পূরবী","কালশী","ইসিবি চত্বর","কাকলী","মহাখালী আমতলী","গুলশান-১","বাড্ডা লিংক রোড/মধ্য বাড্ডা","মেরাদিয়া বাজার"],[0.0,1.8,3.6,4.9,5.8,6.4,6.9,9.9,11.7,15.6,17.1,18.9,21.8,26.5]],["এ-২৭৮","মিরপুর-১ (সনি সিনেমা হল)","বেরাইদ",["মিরপুর-১","মিরপুর-২","কচুক্ষেত","সৈনিক ক্লাব","বনানী","মহাখালী আমতলী","গুলশান-১","বাড্ডা লিংক রোড","নতুন বাজার","বেরাইদ"],[0.0,1.3,6.0,7.2,8.0,10.5,12.2,13.7,15.0,21.0]],["এ-২৮০","মিরপুর ডিওএইচএস","মতিঝিল",["মিরপুর ডিওএইচএস","কালশী মোড়","ইসিবি চত্বর","ক্যান্টনমেন্ট সিগন্যাল গেট","ওয়ার্কশপ","ফার্মগেট","শাহবাগ","গুলিস্তান","মতিঝিল"],[0.0,3.0,4.0,6.0,9.0,12.0,14.3,17.1,18.9]],["এ-২৮৫","চিড়িয়াখানা","কেরানীগঞ্জ (নতুন জেলখানা)",["চিড়িয়াখানা","মিরপুর-১","টেকনিক্যাল","শ্যামলী","আসাদগেট","ফার্মগেট","প্রেসক্লাব","ফুলবাড়িয়া","তাঁতি বাজার","বাবুবাজার ব্রীজ","চুনকুটিয়া","কেরানীগঞ্জ (নতুন জেলখানা)"],[0.0,1.8,2.7,5.4,7.2,9.0,12.6,14.2,15.7,16.9,18.0,21.0]],["এ-২৯২","মোহাম্মদপুর শিয়া মসজিদ","নবীনগর (সাভার)",["মোহাম্মদপুর শিয়া মসজিদ","শ্যামলী","শিশুমেলা","আগারগাঁও","মহাখালী","বনানী","বিমানবন্দর","উত্তরা","আব্দুল্লাহপুর","ধউর","আশুলিয়া","নবীনগর (সাভার)"],[0.0,1.5,2.0,4.1,8.0,9.8,17.3,19.5,20.8,25.2,28.4,40.0]],["এ-২৯৪","জাপান গার্ডেন সিটি","ধউর",["জাপান গার্ডেন সিটি","শ্যামলী","আগারগাঁও","মহাখালী","কাকলী","এয়ারপোর্ট","উত্তরা","ধউর"],[0.0,1.5,4.1,8.0,9.8,17.3,19.5,25.2]],["এ-২৯৫","মিরপুর-১২","মাওয়া",["মিরপুর-১২","মিরপুর-১০","বিজয় সরণি","ফার্মগেট","গুলিস্তান","বাবুবাজার ব্রীজ","মাওয়া ফেরীঘাট"],[0.0,3.0,9.4,9.9,15.0,18.0,53.0]],["এ-২৯৯","আটি বাজার","ধউর",["আটি বাজার","মোহাম্মদপুর","ফার্মগেট","কাকলী","এয়ারপোর্ট","উত্তরা","ধউর"],[0.0,5.0,8.0,13.0,20.0,23.0,29.0]],["এ-৩০১","জাপান গার্ডেন সিটি","ধউর (মিরপুর হয়ে)",["জাপান গার্ডেন সিটি","শ্যামলী রিং রোড","আগারগাঁও","শেওড়াপাড়া","মিরপুর-১০","কালশী","ইসিবি চত্বর","এয়ারপোর্ট","আব্দুল্লাহপুর","ধউর"],[0.0,1.5,3.5,5.2,7.1,11.8,13.6,20.3,24.0,29.5]],["এ-৩০২","বনশ্রী (মেরাদিয়া)","সাভার",["বনশ্রী (মেরাদিয়া)","রামপুরা ব্রীজ","গুলশান-১","মহাখালী","আগারগাঁও","শ্যামলী","কল্যাণপুর","গাবতলী","আমিন বাজার","সাভার"],[0.0,1.0,3.5,5.3,9.2,11.2,11.7,13.2,14.7,26.7]],["এ-৩০৪","বছিলা","ধউর",["বছিলা","আসাদ এভিনিউ","শ্যামলী","কল্যাণপুর","টেকনিক্যাল","মিরপুর-১","মিরপুর-২","মিরপুর-১০","মিরপুর-১১","পূরবী","কালশী","শেওড়া বাজার","এয়ারপোর্ট","জসীমউদ্দীন","আব্দুল্লাহপুর","কামারপাড়া","ধউর"],[0.0,3.0,4.8,5.13,6.05,8.5,9.8,10.3,11.3,11.8,15.0,19.4,23.4,24.6,27.1,29.2,32.2]],["এ-৩০৭","মিরপুর-১৪","ইপিজেড",["মিরপুর-১৪","মিরপুর-১০","মিরপুর-২","মিরপুর-১","গাবতলী","সাভার","নবীনগর","ইপিজেড"],[0.0,2.1,3.6,4.6,6.6,20.1,28.1,32.7]],["এ-৩০৯","সদরঘাট","ইপিজেড",["সদরঘাট","গুলিস্তান","পল্টন","শাহবাগ","সায়েন্সল্যাব","আসাদগেট","গাবতলী","সাভার","নবীনগর","ইপিজেড"],[0.0,2.5,3.5,5.8,7.1,9.6,15.0,28.5,37.0,41.7]],["এ-৩১০","মিরপুর রূপনগর","সায়েদাবাদ",["মিরপুর রূপনগর","মিরপুর-১২","মিরপুর-১১","মিরপুর-১০","কাজীপাড়া","শেওড়াপাড়া","ফার্মগেট","পল্টন","দৈনিক বাংলা","শাপলা চত্বর","আরামবাগ","কমলাপুর","সায়েদাবাদ"],[0.0,1.2,2.6,3.5,4.9,5.5,10.2,14.7,15.5,16.4,17.1,17.6,19.9]],["এ-৩১৪","হেমায়েতপুর","ডেমরা স্টাফ কোয়ার্টার",["হেমায়েতপুর","গাবতলী","টেকনিক্যাল","মিরপুর-১","মিরপুর-২","মিরপুর-৬","মিরপুর-১১","কালশী মোড়","ইসিবি চত্বর","কুড়িল বিশ্বরোড","রামপুরা","বনশ্রী","মেরাদিয়া বাজার","স্টাফ কোয়ার্টার"],[0.0,7.2,8.7,10.5,11.8,13.1,14.6,18.3,20.1,22.8,29.8,30.8,32.8,38.8]],["এ-৩১৭","দিয়াবাড়ী","পোস্তগোলা",["দিয়াবাড়ী চৌরাস্তা","মাসকট প্লাজা","এয়ারপোর্ট","কুড়িল ফ্লাইওভার","নতুন বাজার","বাড্ডা","রামপুরা","খিলগাঁও ফ্লাইওভার","টিটিপাড়া","সায়েদাবাদ","যাত্রাবাড়ী","পোস্তগোলা"],[0.0,2.5,4.5,8.5,12.1,14.6,16.7,20.7,22.4,23.4,24.8,27.3]],["এ-৩১৯","মিরপুর-১২","কাঁচপুর ব্রীজ",["মিরপুর-১২","কালাপানি","বঙ্গবন্ধু কলেজ","মিরপুর-১১","মিরপুর-১০","কাজীপাড়া","ফার্মগেট","গুলিস্তান","সায়েদাবাদ","যাত্রাবাড়ী","কাঁচপুর ব্রীজ"],[0.0,1.0,1.6,4.6,5.6,7.1,12.4,17.4,20.4,21.3,30.7]],["এ-৩২০","চিড়িয়াখানা","যাত্রাবাড়ী",["চিড়িয়াখানা","সনি সিনেমা হল","মিরপুর-২","মিরপুর-১০","মিরপুর-১১","পূরবী","কালশী","জিল্লুর রহমান ফ্লাইওভার","কুড়িল ফ্লাইওভার","নতুন বাজার","বাড্ডা","রামপুরা","মালিবাগ চৌধুরীপাড়া","মুগদা","সায়েদাবাদ","যাত্রাবাড়ী"],[0.0,1.6,2.6,3.2,4.2,4.8,8.8,10.5,13.5,16.2,17.3,19.3,21.0,24.0,26.0,27.0]],["এ-৩২৪","বসিলা","আমুলিয়া স্টাফ কোয়ার্টার",["বসিলা","মোহাম্মদপুর","আসাদগেট","খেজুর বাগান","বিজয় সরণি","মহাখালী","গুলশান-১","বাড্ডা লিংক রোড","রামপুরা","বনশ্রী","ত্রিমোহনী","নর্দাপাড়া ব্রীজ","মস্তাহাজীর মোড়","আমুলিয়া স্টাফ কোয়ার্টার"],[0.0,1.3,3.0,3.5,5.7,8.2,10.0,12.0,14.0,15.0,17.5,20.0,20.8,23.4]],["এ-৩২৭","মিরপুর-১৪","মতিঝিল",["মিরপুর-১৪","কচুক্ষেত","ফার্মগেট","কাওরান বাজার","শাহবাগ","গুলিস্তান","মতিঝিল"],[0.0,1.0,6.5,7.5,8.5,11.3,13.5]],["এ-৩২৯","বসিলা","সাইনবোর্ড",["বসিলা","মোহাম্মদপুর টাউন হল","শিয়া মসজিদ","আসাদগেট","মানিক মিয়া","শুক্রাবাদ","নিউমার্কেট","আজিমপুর","চানখারপুল","শনির আখড়া","সাইনবোর্ড"],[0.0,1.8,2.5,3.8,5.5,6.5,8.6,9.4,11.1,17.1,20.8]],["এ-৩৩০","নারায়ণগঞ্জ","দিয়াবাড়ী",["নারায়ণগঞ্জ লিংক রোড","শনির আখড়া","যাত্রাবাড়ী","সায়েদাবাদ","মতিঝিল","পল্টন","মালিবাগ","মগবাজার","মহাখালী","কাকলী","ইসিবি চত্বর","পূরবী","মিরপুর-১২","মিরপুর-২","মিরপুর-১","দিয়াবাড়ী (মিরপুর)"],[0.0,3.4,4.0,5.0,7.0,8.7,10.2,11.2,15.7,17.4,21.5,24.5,25.5,29.0,30.3,31.8]],["এ-৩৩১","নন্দন পার্ক","সাইনবোর্ড",["নন্দন পার্ক","ইপিজেড","নবীনগর","সাভার","হেমায়েতপুর","গাবতলী","শ্যামলী","আসাদগেট","ফার্মগেট","বাংলামোটর","শাহবাগ","প্রেসক্লাব","পল্টন","জিপিও","মতিঝিল","টিকাটুলি","সায়েদাবাদ","যাত্রাবাড়ী","শনির আখড়া","সাইনবোর্ড"],[0.0,9.6,14.1,22.2,28.3,35.9,39.1,40.7,42.7,44.7,45.7,47.5,48.0,48.5,50.3,51.4,52.6,53.6,55.2,58.6]],["এ-৩৩৩","মিরপুর-১৪","নন্দন পার্ক",["মিরপুর-১৪","মিরপুর-১০","মিরপুর-১","ধউর","আশুলিয়া","ফ্যান্টাসী","ইপিজেড","নন্দন পার্ক"],[0.0,2.1,4.0,17.3,20.5,27.0,30.8,39.8]],["এ-৩৪১","সাইনবোর্ড","বাইপাইল",["সাইনবোর্ড","শনির আখড়া","হানিফ ফ্লাইওভার","চানখারপুল","বকশীবাজার","ঢাকেশ্বরী","নিউমার্কেট","কলাবাগান","মানিক মিয়া এভিনিউ","খামারবাড়ি মোড়","বিজয় সরণি","মহাখালী","বনানী","এয়ারপোর্ট","উত্তরা","আব্দুল্লাহপুর","ধউর","ফ্যান্টাসি কিংডম","বাইপাইল"],[0.0,3.4,3.9,9.0,9.8,10.3,11.8,13.4,14.7,15.6,16.8,18.8,20.6,28.1,30.3,31.6,37.1,46.8,48.7]],["এ-৩৪৪","চিড়িয়াখানা","ইকুরিয়া",["চিড়িয়াখানা","মিরপুর-২","মিরপুর-১০","কাজীপাড়া","শেওড়াপাড়া","আগারগাঁও","ফার্মগেট","বাংলামোটর","মগবাজার","মৌচাক","কমলাপুর","মতিঝিল","সায়েদাবাদ","যাত্রাবাড়ী","পোস্তগোলা ব্রীজ","ইকুরিয়া"],[0.0,2.8,3.8,4.8,5.5,7.2,10.1,11.7,12.7,13.8,16.5,17.5,19.2,20.2,22.2,23.7]],["এ-৩৪৬","কামারপাড়া","নটরডেম কলেজ",["কামারপাড়া","আব্দুল্লাহপুর","এয়ারপোর্ট","কাকলী","মহাখালী","মগবাজার","কাকরাইল","পল্টন","নটরডেম কলেজ"],[0.0,2.2,5.7,12.2,13.7,18.9,21.1,22.7,25.0]],["এ-৩৫৪","আজিমপুর","নন্দন পার্ক",["আজিমপুর","নীলক্ষেত","কলাবাগান","রাসেল স্কয়ার","মানিক মিয়া এভিনিউ","উড়োজাহাজ ক্রসিং","বনানী","কুর্মিটোলা জেনারেল হাসপাতাল","এয়ারপোর্ট","আব্দুল্লাহপুর","আশুলিয়া","নন্দন পার্ক"],[0.0,0.9,2.8,3.5,5.1,5.8,10.3,13.3,18.2,21.6,30.6,50.5]],["এ-৩৫৫","কুড়িল বিশ্বরোড","আজিমপুর",["কুড়িল বিশ্বরোড","নতুন বাজার","বাড্ডা লিংক রোড","গুলশান-১","মহাখালী","ফার্মগেট","শাহবাগ","সায়েন্সল্যাব","নিউমার্কেট","আজিমপুর"],[0.0,3.4,5.5,6.5,8.5,11.4,13.8,15.3,15.9,17.5]],["এ-৩৫৬","আজিমপুর","ধউর",["আজিমপুর","নিউমার্কেট","কলাবাগান","আসাদগেট","শ্যামলী","টেকনিক্যাল","মিরপুর-১","অরিজিনাল দশ","মিরপুর-১২","কালশী","কুর্মিটোলা জেনারেল হাসপাতাল","এয়ারপোর্ট","আব্দুল্লাহপুর","কামারপাড়া","ধউর"],[0.0,0.8,2.9,4.1,5.6,7.4,9.4,11.9,13.9,15.9,17.9,22.8,24.8,26.9,29.9]],["এ-৩৬২","ধউর","মদনপুর",["ধউর","আব্দুল্লাহপুর","এয়ারপোর্ট","কুড়িল","বাড্ডা","রামপুরা ব্রীজ","মেরাদিয়া বাজার","স্টাফ কোয়ার্টার","সুলতানা কামাল ব্রীজ","তারাবো বিশ্বরোড","কাঁচপুর","মদনপুর"],[0.0,5.1,8.6,12.4,17.0,19.0,22.0,28.5,30.5,32.5,35.0,38.5]],["এ-৩৬৫","নবীনগর","ধউর",["নবীনগর","সাভার","গাবতলী","মিরপুর-১","প্রশিকা মোড়","অরিজিনাল-১০","কালশী","জিল্লুর রহমান ফ্লাইওভার","শেওড়া বাজার","এয়ারপোর্ট","আব্দুল্লাহপুর","কামারপাড়া","ধউর"],[0.0,8.0,21.5,23.5,24.8,25.8,29.7,30.1,32.7,36.6,40.1,42.2,45.2]],["এ-৩৬৬","বসিলা","ধউর",["বসিলা","আসাদ এভিনিউ","শ্যামলী","কল্যাণপুর","টেকনিক্যাল","মিরপুর-১","মিরপুর-২","মিরপুর-১০","মিরপুর-১১","পূরবী","কালশী","শেওড়া বাজার","এয়ারপোর্ট","উত্তরা","আব্দুল্লাহপুর","ধউর"],[0.0,3.0,4.8,5.13,6.05,8.5,9.8,10.3,11.3,11.8,15.0,19.4,23.4,24.7,27.3,32.4]],["এ-৩৬৭","ভাষানটেক","নন্দন পার্ক",["ভাষানটেক","মিরপুর-১৪","মিরপুর-১০","মিরপুর-১","টেকনিক্যাল","গাবতলী","হেমায়েতপুর","সাভার","নবীনগর","ইপিজেড","নন্দন পার্ক"],[0.0,1.8,4.0,5.8,7.7,8.9,16.1,22.7,30.7,35.4,44.8]],["এ-৩৬৮","সাইনবোর্ড","ফ্যান্টাসি কিংডম",["সাইনবোর্ড","যাত্রাবাড়ী","গুলিস্তান (হানিফ ফ্লাইওভার)","পল্টন","বিজয়নগর","কাকরাইল","মৌচাক","মগবাজার","সাতরাস্তা","মহাখালী","বনানী","শেওড়া","খিলক্ষেত","এয়ারপোর্ট","হাউজ বিল্ডিং","আব্দুল্লাহপুর","কামারপাড়া","ফ্যান্টাসি কিংডম"],[0.0,5.0,7.7,8.9,9.5,10.3,11.4,12.7,13.7,16.8,18.8,22.1,23.7,29.4,30.5,31.6,33.8,46.3]],["এ-৩৭৭","ডেমরা (ব্রীজ)","নবীনগর",["ডেমরা ব্রীজ","ডেমরা স্টাফ কোয়ার্টার","মেরাদিয়া (নতুন রাস্তা)","রামপুরা (বনশ্রী)","মৌচাক","কাকরাইল","শাহবাগ","সায়েন্সল্যাব","আসাদগেট","কল্যাণপুর","গাবতলী","সাভার","নবীনগর"],[0.0,2.0,8.5,11.5,14.0,14.9,17.0,18.2,22.2,24.5,25.4,38.9,46.9]],["এ-৩৭৮","ডেমরা স্টাফ কোয়ার্টার","বসিলা",["ডেমরা স্টাফ কোয়ার্টার","মেরাদিয়া বাজার","রামপুরা","মৌচাক","মগবাজার","বাংলামোটর","ফার্মগেট","আসাদগেট","মোহাম্মদপুর","বসিলা"],[0.0,8.0,10.8,13.3,14.3,15.5,17.5,19.2,20.5,23.5]],["এ-৩৮০","শিয়ালবাড়ী","কমলাপুর (পীরজঙ্গী মাজার)",["শিয়ালবাড়ী","অরিজিনাল দশ","পূরবী","কালশী মোড়","জিল্লুর রহমান ফ্লাইওভার","কাকলী","মহাখালী","সাতরাস্তা","মগবাজার","মালিবাগ","কাকরাইল","ফকিরাপুল","কমলাপুর (পীরজঙ্গী মাজার)"],[0.0,2.0,3.0,6.3,9.8,11.8,13.6,15.8,17.3,18.3,19.3,20.3,21.3]],["এ-৩৮১","গুলিস্তান","ভুলতা (গাউছিয়া)",["গুলিস্তান","ডেমরা","রূপসী","বরপা","ভুলতা (গাউছিয়া)"],[0.0,9.5,13.7,15.1,20.6]],["এ-৩৮৪","সাইনবোর্ড","নন্দন পার্ক",["সাইনবোর্ড","মেয়র হানিফ ফ্লাইওভার","চানখারপুল","আজিমপুর","নিউমার্কেট","গাবতলী","সাভার","নবীনগর","ইপিজেড","জিরানী","নন্দন পার্ক"],[0.0,4.0,9.3,11.3,12.1,19.7,34.1,42.5,47.0,52.0,56.5]],["এ-৩৮৬","মদনপুর","নন্দন পার্ক",["মদনপুর","কাঁচপুর","ডেমরা","মেরাদিয়া বাজার","বনশ্রী","রামপুরা ব্রীজ","যমুনা ফিউচার পার্ক","কুড়িল","ইসিবি চত্বর","কালশী","মিরপুর-১০","মিরপুর-১","গাবতলী","হেমায়েতপুর","সাভার","ইপিজেড","নন্দন পার্ক"],[0.0,4.0,9.0,15.6,17.6,18.6,23.8,24.8,28.4,30.3,35.2,37.0,40.1,48.1,54.8,68.0,78.6]],["এ-৩৮৭","কালামপুর","ভিক্টোরিয়া পার্ক",["কালামপুর","ধামরাই","নবীনগর","সাভার","হেমায়েতপুর","গাবতলী","আসাদগেট","ফার্মগেট","শাহবাগ","প্রেসক্লাব","গুলিস্তান","ভিক্টোরিয়া পার্ক"],[0.0,3.3,11.5,19.5,27.5,33.0,38.0,40.0,43.0,47.0,47.5,49.5]],["এ-৩৯৩","সাভার","বেরাইদ",["সাভার","হেমায়েতপুর","গাবতলী","টেকনিক্যাল","মিরপুর-২","মিরপুর-১১","কালশী","জিল্লুর রহমান ফ্লাইওভার","শেওড়া","কুড়িল ফ্লাইওভার","নর্দা","বেরাইদ"],[0.0,6.6,14.2,15.0,18.2,19.8,23.6,25.8,27.8,28.8,30.1,37.4]],["এ-৪০৬","ঘাটার চর","সোনারগাঁও",["ঘাটার চর","বসিলা","মোহাম্মদপুর","শংকর","শ্যামলী","ধানমন্ডি","জিগাতলা","সায়েন্সল্যাব","শাহবাগ","প্রেসক্লাব","গুলিস্তান","হানিফ ফ্লাইওভার","শনির আখড়া","রায়েরবাগ","কাঁচপুর","মদনপুর","সোনারগাঁও"],[0.0,2.8,4.3,6.3,6.8,7.3,8.3,10.3,11.3,12.3,14.3,14.8,19.3,20.3,27.3,30.3,39.4]],["এ-৪০৮","নন্দন পার্ক","কাঁচপুর ব্রীজ",["নন্দন পার্ক","ইপিজেড","নবীনগর","সাভার","ফার্মগেট","শাহবাগ","পল্টন","জিপিও","আহাদবক্স","শনির আখড়া","সাইনবোর্ড","চিটাগাং রোড","কাঁচপুর ব্রীজ"],[0.0,9.5,13.9,22.4,42.6,44.9,46.7,46.9,48.2,53.2,56.6,59.4,61.2]],["এ-৪১৪","উত্তরা দিয়াবাড়ী","ঘাটার চর",["উত্তরা দিয়াবাড়ী","হাউজ বিল্ডিং","আব্দুল্লাহপুর","কামারপাড়া","ধউর","দিয়াবাড়ী মোড়","মাজার রোড","মিরপুর-১","টেকনিক্যাল","শ্যামলী","আসাদগেট","মোহাম্মদপুর বাসস্ট্যান্ড","বসিলা ব্রীজ","ঘাটার চর"],[0.0,3.0,4.0,6.0,9.0,20.5,21.3,22.5,24.5,26.1,26.3,27.8,29.3,32.1]],["এ-৪২১","সাইনবোর্ড","নবীনগর",["সাইনবোর্ড","যাত্রাবাড়ী","সায়েদাবাদ","মুগদা","খিলগাঁও ফ্লাইওভার","রাজারবাগ","মগবাজার","বাংলামোটর","ফার্মগেট","আসাদগেট","কল্যাণপুর","গাবতলী","সাভার","নবীনগর"],[0.0,5.5,6.6,8.3,9.3,11.3,13.3,14.4,15.8,18.1,20.8,22.2,36.8,45.5]],["এ-৪২২","কামরাঙ্গীরচর (বেড়িবাঁধ)","কোনাবাড়ী",["কামরাঙ্গীরচর (বেড়িবাঁধ)","মোহাম্মদপুর","আসাদগেট","টেকনিক্যাল","মিরপুর-১","শাহআলী মাজার","দিয়াবাড়ী (বেড়িবাঁধ)","ধউর মোড়","জিরাবো","নরসিংহপুর","কাশেমপুর","কোনাবাড়ী"],[0.0,9.2,10.6,14.3,16.0,16.7,18.8,31.7,37.4,44.0,48.0,52.0]],["এ-৪২৪","সাইনবোর্ড","ধউর",["সাইনবোর্ড","যাত্রাবাড়ী","সায়েদাবাদ","মানিকনগর","বাসাবো","মালিবাগ","রামপুরা","বাড্ডা","নতুন বাজার","কুড়িল বিশ্বরোড","খিলক্ষেত","এয়ারপোর্ট","আব্দুল্লাহপুর","কামারপাড়া","ধউর"],[0.0,5.0,6.0,7.4,9.4,11.1,13.5,15.3,17.4,20.0,21.0,23.8,27.5,29.7,33.0]],["এ-৪২৬","কাঁচপুর","পাটুরিয়া",["কাঁচপুর","হানিফ ফ্লাইওভার","পলাশী","আজিমপুর (ঢাকেশ্বরী)","কলাবাগান","শ্যামলী","গাবতলী","সাভার","নবীনগর","ইসলামপুর","কালামপুর","মানিকগঞ্জ","বানিয়াজুড়ি","বরংগাইল","উথুলী","পাটুরিয়া"],[0.0,14.0,17.0,17.5,20.5,23.5,26.2,40.2,48.7,51.8,59.3,77.2,84.3,90.3,96.9,104.5]],["এ-৪২৯","সাভার","সাইনবোর্ড",["সাভার","হেমায়েতপুর","গাবতলী","শ্যামলী","আসাদগেট","ফার্মগেট","বাংলামোটর","শাহবাগ","মৎস্য ভবন","প্রেসক্লাব","পল্টন","গুলিস্তান","শনির আখড়া","সাইনবোর্ড"],[0.0,7.0,14.2,16.7,18.6,20.6,21.9,22.7,23.7,24.3,24.7,25.4,30.4,34.0]],["এ-৪৩০","ভাওয়ার ভিটি (দক্ষিণ কেরানীগঞ্জ)","দিয়াবাড়ী",["ভাওয়ার ভিটি (দক্ষিণ কেরানীগঞ্জ)","আব্দুল্লাহপুর (কেরানীগঞ্জ)","রাজেন্দ্রপুর বাজার (কেরানীগঞ্জ)","চুনকুটিয়া বাজার","কদমতলী","বাবুবাজার","গুলিস্তান (ফুলবাড়িয়া)","পল্টন","কাকরাইল","মালিবাগ","মৌচাক (ফ্লাইওভার)","রামপুরা","বাড্ডা","নতুন বাজার","কুড়িল বিশ্বরোড","খিলক্ষেত","এয়ারপোর্ট","হাউজ বিল্ডিং","দিয়াবাড়ী"],[0.0,3.9,4.6,8.8,9.5,11.2,12.6,13.3,14.1,15.0,15.3,16.9,20.0,21.4,24.1,25.9,28.6,31.4,35.1]],["এ-৪৩১","চিড়িয়াখানা","খাইস্যাখালী বেড়িবাঁধ",["চিড়িয়াখানা","মিরপুর-১","টেকনিক্যাল","আসাদগেট","সায়েন্সল্যাব","আজিমপুর","চানখারপুল","ফুলবাড়িয়া","নয়াবাজার","বাবুবাজার ব্রীজ","কদমতলী","কোনাখোলা","রুহিতপুর","টকরপুর","কোমরগঞ্জ","বান্দুরা","খাইস্যাখালী বেড়িবাঁধ","বেড়িবাঁধ"],[0.0,1.8,3.8,7.4,9.9,12.5,16.1,17.7,18.9,20.2,21.5,26.3,30.5,38.6,51.2,52.2,53.2,53.8]],["এ-৪৩২","কুড়িল বিশ্বরোড","পলাশী",["কুড়িল বিশ্বরোড","নতুন বাজার","বাড্ডা লিংক রোড","গুলশান-১","মহাখালী","রেইনবো","সোনারগাঁও (কারওয়ান বাজার)","রাসেল স্কয়ার","কলাবাগান","নিউমার্কেট","পলাশী"],[0.0,3.4,5.5,6.5,8.5,11.3,12.3,14.0,15.1,16.5,20.0]],["এ-৪৩৬","সদরঘাট ভিক্টোরিয়া পার্ক","বাইপাইল",["সদরঘাট ভিক্টোরিয়া পার্ক","বঙ্গবন্ধু এভিনিউ","কাকরাইল","মালিবাগ","মৌচাক","রামপুরা","কুড়িল বিশ্বরোড","এয়ারপোর্ট","আব্দুল্লাহপুর","ধউর","জিরাবো","আশুলিয়া (ফ্যান্টাসি কিংডম)","বাইপাইল"],[0.0,2.6,4.0,4.7,5.1,7.9,14.0,18.6,22.1,27.7,33.0,37.3,39.8]],["এ-৪৩৯","খিলগাঁও খিদমা হাসপাতাল","ঘাটার চর",["খিলগাঁও খিদমা হাসপাতাল","খিলগাঁও রেলগেট","বাসাবো","মুগদা","কমলাপুর","মতিঝিল","গুলিস্তান","শাহবাগ","সায়েন্সল্যাব","ঝিগাতলা","ধানমন্ডি-১৫","মোহাম্মদপুর","বসিলা","ঘাটার চর"],[0.0,2.5,4.0,4.5,5.5,6.5,9.8,10.4,11.9,13.1,13.7,15.7,17.2,20.0]],["এ-৪৪১","নন্দন পার্ক","নারায়ণগঞ্জ চাষাঢ়া",["নন্দন পার্ক","জিরানী বাজার","নবীনগর","সাভার","গাবতলী","নিউমার্কেট","আজিমপুর","বকশীবাজার","চানখারপুল","সাইনবোর্ড","নারায়ণগঞ্জ চাষাঢ়া"],[0.0,4.5,14.1,22.5,36.9,44.5,45.3,46.7,47.4,56.7,65.4]],["এ-৪৫৩","নবীনগর","মাওয়াঘাট",["নবীনগর","সাভার","হেমায়েতপুর","গাবতলী","আসাদগেট","ফার্মগেট","শাহবাগ","গোলাপশাহ মাজার","বাবুবাজার ব্রীজ","বেজগাঁও চৌরাস্তা","মাওয়াঘাট"],[0.0,8.2,14.8,22.3,27.3,28.8,31.3,33.7,35.7,61.6,72.5]],["এ-৪৫৮","মিরপুর-১২","মতিঝিল",["মিরপুর-১২","মিরপুর-১১","মিরপুর-১০","কাজীপাড়া","শেওড়াপাড়া","বিজয় সরণি","ফার্মগেট","শাহবাগ","প্রেসক্লাব","গুলিস্তান","মতিঝিল"],[0.0,1.1,2.5,3.7,4.5,8.0,8.7,10.8,12.8,13.6,15.3]],["এ-৪৫৯","মানিকদি (ইসিবি মোড়)","আজিমপুর",["মানিকদি (ইসিবি মোড়)","কালশী","মিরপুর-১১","মিরপুর-১০","কাজীপাড়া","শেওড়াপাড়া","আগারগাঁও","শিশুমেলা","কলেজগেট","শুক্রাবাদ","নিউমার্কেট","আজিমপুর"],[0.0,1.1,3.1,4.2,5.3,6.2,7.8,9.3,9.8,11.9,14.1,15.3]]];
+var bn=function(n){return String(n).replace(/\d/g,function(d){return"০১২৩৪৫৬৭৮৯"[d]})};
+var en=function(s){return String(s).replace(/[০-৯]/g,function(d){return"০১২৩৪৫৬৭৮৯".indexOf(d)})};
+/* ---------- A-207 (আগের পেজের নিজস্ব চার্ট) ---------- */
+var S=[["সাফারী পার্ক",0],["হেতাপাড়া",9.3],["রাজেন্দ্রপুর",11.8],["সালনা",19.6],["গাজীপুর চৌরাস্তা",23.7],["টঙ্গী",33.3],["আজমপুর",40.6],["মহাখালী",52.2],["ফার্মগেট",55.5],["মানিক মিয়া",56.8],["সিটি কলেজ",59.1],["নীলক্ষেত",60.0],["ঢাকেশ্বরী এতিমখানা",61.2]];
+var F=[[],[25],[31,10],[53,28,22],[64,39,33,11],[90,65,59,37,26],[110,85,79,59,48,20],[141,116,110,88,77,51,31],[150,125,119,97,86,60,40,10],[153,128,123,100,89,63,43,12,10],[160,134,129,107,96,70,50,19,10,10],[162,137,131,109,98,72,52,21,12,10,10],[165,140,134,112,101,75,56,24,15,12,10,10]];
+RT.unshift(["এ-২০৭","বাঘের বাজার সাফারী পার্ক","ঢাকেশ্বরী এতিমখানা",S.map(function(x){return x[0]}),S.map(function(x){return x[1]}),F]);
+/* গাজীপুর থেকে ভেতরের দুই পথ (চার্টে নেই, দূরত্ব আন্দাজ) */
+var GZ=[["চৌরাস্তা",0],["আইইউটি",1.5],["বড়বাড়ি",3],["বোর্ড বাজার",4.5],["গাজীপুর ২৭",6],["কলেজ গেট (টঙ্গী)",8],["টঙ্গী",9.6],["আব্দুল্লাহপুর",14.5],["বিএনএস",15.8],["আজমপুর",16.9],["রাজলক্ষ্মী",18.4],["জসীমউদ্দীন",19.9],["এয়ারপোর্ট",21.9],["খিলক্ষেত",23.4],["বিশ্বরোড",25.4]];
+RT.push(["গাজীপুর-১","গাজীপুর চৌরাস্তা","রামপুরা (যমুনার দিক)",GZ.concat([["যমুনা",26.4],["নদ্দা",28.4],["নতুন বাজার",29.9],["বাড্ডা",30.9],["রামপুরা",34.4]]).map(function(x){return x[0]}),GZ.concat([["যমুনা",26.4],["নদ্দা",28.4],["নতুন বাজার",29.9],["বাড্ডা",30.9],["রামপুরা",34.4]]).map(function(x){return x[1]}),null,1]);
+RT.push(["গাজীপুর-২","গাজীপুর চৌরাস্তা","মহাখালী (বনানীর দিক)",GZ.concat([["কাকলী",26.7],["বনানী",27.7],["মহাখালী",28.5]]).map(function(x){return x[0]}),GZ.concat([["কাকলী",26.7],["বনানী",27.7],["মহাখালী",28.5]]).map(function(x){return x[1]}),null,1]);
+RT.sort(function(x,y){return (x[6]?1e4:0)+rn(x[0])-((y[6]?1e4:0)+rn(y[0]))});
+
+function rn(n){return +en(n).replace(/\D/g,"")}
+function $(id){return document.getElementById(id)}
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
+
+/* একই জায়গার ভিন্ন নাম এক করা */
+var AK={"নদ্দা":"নর্দা","যমুনা":"যমুনা ফিউচার পার্ক","অরিজিনাল-১০":"অরিজিনাল দশ","আজিমপুর (ঢাকেশ্বরী)":"আজিমপুর","আশুলিয়া (ফ্যান্টাসি কিংডম)":"ফ্যান্টাসি কিংডম","ফ্যান্টাসী":"ফ্যান্টাসি কিংডম","ইসিবি মোড়":"ইসিবি চত্বর","মানিকদি (ইসিবি মোড়)":"ইসিবি চত্বর","কমলাপুর স্টেশন":"কমলাপুর","কমলাপুর (পীরজঙ্গী মাজার)":"কমলাপুর","পীরজঙ্গী মাজার":"কমলাপুর","কাঁচপুর ব্রীজ":"কাঁচপুর","কালশী মোড়":"কালশী","কুড়িল":"কুড়িল বিশ্বরোড","কুড়িল ফ্লাইওভার":"কুড়িল বিশ্বরোড","বিশ্বরোড":"কুড়িল বিশ্বরোড","কেরানীগঞ্জ (নতুন জেলখানা)":"কেরানীগঞ্জ","কোনাখোলা বাজার":"কোনাখোলা","খাইস্যাখালী বেড়িবাঁধ":"খাসিয়াখালী বেড়িবাঁধ","জয়দেবপুর চৌরাস্তা":"গাজীপুর চৌরাস্তা","চৌরাস্তা":"গাজীপুর চৌরাস্তা","গাবতলী ব্রীজ পাড়":"গাবতলী","গুলিস্তান (ফুলবাড়িয়া)":"গুলিস্তান","গুলিস্তান (হানিফ ফ্লাইওভার)":"গুলিস্তান","গুলিস্তান মোড়":"গুলিস্তান","গোলাপশাহ মাজার (ফুলবাড়িয়া)":"গোলাপশাহ মাজার","ঘাটারচর":"ঘাটার চর","চুনকুটিয়া বাজার":"চুনকুটিয়া","জিরানী বাজার":"জিরানী","জিরাব":"জিরাবো","ঝিগাতলা":"জিগাতলা","টঙ্গী বাজার":"টঙ্গী","টঙ্গী (বাস্তুহারা)":"টঙ্গী বাস্তুহারা","টকরপুর":"টিকরপুর","ডেমরা ব্রীজ":"ডেমরা","স্টাফ কোয়ার্টার":"ডেমরা স্টাফ কোয়ার্টার","ঢাকা সিটি কলেজ":"সিটি কলেজ","ঢাকেশ্বরী মন্দির":"ঢাকেশ্বরী","উত্তরা দিয়াবাড়ী":"দিয়াবাড়ী","দিয়াবাড়ী চৌরাস্তা":"দিয়াবাড়ী","দিয়াবাড়ী মোড়":"দিয়াবাড়ী (মিরপুর)","দিয়াবাড়ী (বেড়িবাঁধ)":"দিয়াবাড়ী (মিরপুর)","ধউর মোড়":"ধউর","নবীনগর (সাভার)":"নবীনগর","নয়াবাজার (২নং বুড়িগঙ্গা সেতু)":"নয়াবাজার","লিংক রোড":"নারায়ণগঞ্জ লিংক রোড","নারায়ণগঞ্জ চাষাঢ়া":"নারায়ণগঞ্জ","নিউ এয়ারপোর্ট":"এয়ারপোর্ট","বিমানবন্দর":"এয়ারপোর্ট","পল্লবী (মিরপুর-১২)":"মিরপুর-১২","পোস্তগোলা ব্রীজ":"পোস্তগোলা","প্রশিকা মোড়":"প্রশিকা","বছিলা":"বসিলা","বসিলা ব্রীজ":"বসিলা","বনশ্রী (মেরাদিয়া)":"বনশ্রী","রামপুরা (বনশ্রী)":"রামপুরা","রামপুরা ব্রীজ":"রামপুরা","বাড্ডা লিংক রোড/মধ্য বাড্ডা":"বাড্ডা লিংক রোড","বাবুবাজার":"বাবুবাজার ব্রীজ","ভুলতা (গাউছিয়া)":"ভুলতা","মাওয়া ফেরীঘাট":"মাওয়াঘাট","মানিক মিয়া":"মানিক মিয়া এভিনিউ","মালিবাগ চৌধুরীপাড়া":"মালিবাগ","মিরপুর (চিড়িয়াখানা)":"চিড়িয়াখানা","মিরপুর সাড়ে ১১":"মিরপুর-সাড়ে ১১","মেয়র হানিফ ফ্লাইওভার":"হানিফ ফ্লাইওভার","মেরাদিয়া (নতুন রাস্তা)":"মেরাদিয়া বাজার","মোহাম্মদপুর (আসাদ এভিনিউ)":"মোহাম্মদপুর","মোহাম্মদপুর বাসস্ট্যান্ড":"মোহাম্মদপুর","মোহাম্মদপুর টাউন হল":"মোহাম্মদপুর","টাউন হল":"মোহাম্মদপুর","মোহাম্মদপুর (জাপান গার্ডেন সিটি)":"জাপান গার্ডেন সিটি","শিয়া মসজিদ":"মোহাম্মদপুর শিয়া মসজিদ","মৌচাক (ফ্লাইওভার)":"মৌচাক","সদরঘাট":"ভিক্টোরিয়া পার্ক (সদরঘাট)","সদরঘাট ভিক্টোরিয়া পার্ক":"ভিক্টোরিয়া পার্ক (সদরঘাট)","ভিক্টোরিয়া পার্ক":"ভিক্টোরিয়া পার্ক (সদরঘাট)","সায়দাবাদ":"সায়েদাবাদ","সোনারগাঁও মোগড়াপাড়া":"মোগড়াপাড়া","শেওড়া বাজার":"শেওড়া","মহাখালী আমতলী":"মহাখালী","সাফারী পার্ক":"বাঘের বাজার","হেতাপাড়া":"হোতাপাড়া","ঢাকেশ্বরী এতিমখানা":"ঢাকেশ্বরী","রাজেন্দ্রপুর চৌরাস্তা":"রাজেন্দ্রপুর","ঢাকা কলেজ":"নিউমার্কেট","বৈকালী হোটেল":"বৈকালী হোটেল","গুলশান-১":"গুলশান-১","মিরপুর মাজার রোড":"মাজার রোড"};
+function key(n){return AK[n]||n}
+
+/* রোমান হরফে লেখার জন্য */
+var LAT={"আইইউটি":"iut","বড়বাড়ি":"borobari|borbari|borobadi","গাজীপুর ২৭":"gazipur27|gajipur27","কলেজ গেট (টঙ্গী)":"collegegate|collagegate|collageget|tongicollegegate","বিএনএস":"bns","রাজলক্ষ্মী":"rajlokkhi|rajlakshmi","জসীমউদ্দীন":"jasimuddin|joshimuddin|jashim","টঙ্গী বাস্তুহারা":"bastuhara","মিরপুর-১":"mirpur1","মিরপুর-২":"mirpur2","মিরপুর-১০":"mirpur10","মিরপুর-১১":"mirpur11","মিরপুর-১২":"mirpur12|pallabi|pollobi","মিরপুর-১৪":"mirpur14","মিরপুর-৬":"mirpur6","ফার্মগেট":"farmgate|farmget","গুলিস্তান":"gulistan|golistan","মতিঝিল":"motijheel|motijhil|motijil","শাহবাগ":"shahbag|sahbag","মহাখালী":"mohakhali|mohakali|mahakhali","বনানী":"banani|bonani","গুলশান-১":"gulshan1|gulshan","গুলশান-২":"gulshan2","উত্তরা":"uttara|uttora","এয়ারপোর্ট":"airport|biman","আব্দুল্লাহপুর":"abdullahpur","টঙ্গী":"tongi","গাজীপুর":"gazipur|joydebpur","গাজীপুর চৌরাস্তা":"chourasta|chowrasta","সায়েদাবাদ":"sayedabad|saidabad|sayadabad","যাত্রাবাড়ী":"jatrabari|jatrabri","গাবতলী":"gabtoli|gabtali","সাভার":"savar|shavar","নবীনগর":"nabinagar|nobinagar","আশুলিয়া":"ashulia","বাইপাইল":"baipail","চন্দ্রা":"chandra","কোনাবাড়ী":"konabari","শ্যামলী":"shyamoli|shamoli|shyamol","আসাদগেট":"asadgate|asadget","কলেজগেট":"collegegate","মোহাম্মদপুর":"mohammadpur|mohammodpur|mdpur","ধানমন্ডি":"dhanmondi","সায়েন্সল্যাব":"sciencelab|scincelab","নিউমার্কেট":"newmarket","নীলক্ষেত":"nilkhet|neelkhet","আজিমপুর":"azimpur|ajimpur","পলাশী":"polashi|palashi","কাওরান বাজার":"karwanbazar|kawranbazar|kawranbazar","বাংলামোটর":"banglamotor","মগবাজার":"moghbazar|mogbazar","মালিবাগ":"malibag","মৌচাক":"mouchak|mauchak","রামপুরা":"rampura","বাড্ডা":"badda","নতুন বাজার":"notunbazar|natunbazar","কুড়িল বিশ্বরোড":"kuril|bissoroad|bissaroad","খিলক্ষেত":"khilkhet","বসুন্ধরা":"bashundhara|bosundhora","কাকলী":"kakoli","প্রেসক্লাব":"pressclub","পল্টন":"paltan|polton","কাকরাইল":"kakrail","কমলাপুর":"kamalapur|komlapur","খিলগাঁও রেলগেট":"khilgaon","বাসাবো":"basabo","মুগদা":"mugda","ডেমরা":"demra","শনির আখড়া":"shonirakhra|shanirakhra","সাইনবোর্ড":"signboard|sainboard","কাঁচপুর":"kanchpur|kachpur","নারায়ণগঞ্জ":"narayanganj|narayangonj","মদনপুর":"madanpur","ভিক্টোরিয়া পার্ক (সদরঘাট)":"sadarghat|sodorghat|victoriapark","বাবুবাজার ব্রীজ":"babubazar","কেরানীগঞ্জ":"keraniganj","কাজীপাড়া":"kazipara","শেওড়াপাড়া":"shewrapara|sheorapara","আগারগাঁও":"agargaon","কালশী":"kalshi","ইসিবি চত্বর":"ecb","টেকনিক্যাল":"technical","কল্যাণপুর":"kallyanpur|kalyanpur","চিড়িয়াখানা":"zoo|chiriyakhana","হেমায়েতপুর":"hemayetpur","ইপিজেড":"epz","নন্দন পার্ক":"nandanpark|nondonpark","ধউর":"dhour|dhaur","কামারপাড়া":"kamarpara","বসিলা":"bosila|basila|bochila","মেরাদিয়া বাজার":"meradia","বনশ্রী":"banasree|bonosree|banashree","জিগাতলা":"jigatola","মানিক মিয়া এভিনিউ":"manikmia","বিজয় সরণি":"bijoysarani|bijoysoroni","সাতরাস্তা":"satrasta","তিতুমীর কলেজ":"titumir","নাবিস্কো":"nabisco","পূরবী":"purobi|purabi","চানখারপুল":"chankharpul","দিয়াবাড়ী":"diabari","হাউজ বিল্ডিং":"housebuilding","ফ্যান্টাসি কিংডম":"fantasy","বাঘের বাজার":"safari|safary|bagher|baghar|সাফারি|সাফারী","হোতাপাড়া":"hetapara|hotapara","রাজেন্দ্রপুর":"rajendrapur|rajendropur","সালনা":"salna","আজমপুর":"ajom|azampur|ajompur","ঢাকেশ্বরী":"dhakeshwari|dhakeswari|এতিমখানা","সিটি কলেজ":"citycollege","মাওয়াঘাট":"mawa","পাটুরিয়া":"paturia","মানিকগঞ্জ":"manikganj","ধামরাই":"dhamrai","ভুলতা":"bhulta","কালিয়াকৈর":"kaliakoir","শ্রীপুর":"sreepur|sripur","বোর্ড বাজার":"boardbazar"};
+
+/* ইনডেক্স: স্টপ → কোন কোন রুটে আছে */
+var IX={},KEYS=[];
+RT.forEach(function(r,ri){r[3].forEach(function(n,si){var k=key(n);if(!IX[k]){IX[k]=[];KEYS.push(k)}IX[k].push([ri,si])})});
+KEYS.sort(function(a,b){return IX[b].length-IX[a].length||a.localeCompare(b,"bn")});
+
+function kmOf(r,i,j){return Math.abs(r[4][j]-r[4][i])}
+function fare(r,i,j){if(i==j)return 0;if(r[5]){var hi=Math.max(i,j),lo=Math.min(i,j);return r[5][hi][lo]}return Math.max(10,Math.round(kmOf(r,i,j)*2.7))}
+function stuO(o){return o.r&&o.r[6]?(o.km<=15?10:o.km<=27?20:30):stu(o.f)}
+function stu(f){return f<=40?10:f<=70?20:30}
+function rd(f){if(f<=13)return 10;if(f<=15)return 15;if(f<=20)return 20;return Math.round(f/5)*5}
+
+/* সরাসরি রুট খোঁজা */
+function direct(A,B){var out=[];if(!IX[A]||!IX[B]||A==B)return out;
+var mb={};IX[B].forEach(function(x){(mb[x[0]]=mb[x[0]]||[]).push(x[1])});
+IX[A].forEach(function(x){var js=mb[x[0]];if(!js)return;js.forEach(function(j){if(j==x[1])return;var r=RT[x[0]];out.push({r:r,i:x[1],j:j,f:fare(r,x[1],j),km:kmOf(r,x[1],j)})})});
+out.sort(function(a,b){return a.f-b.f||a.km-b.km});
+var seen={};return out.filter(function(o){if(seen[o.r[0]])return 0;return seen[o.r[0]]=1})}
+/* একবার বাস বদলে */
+function transfer(A,B){var best=[];if(!IX[A]||!IX[B])return best;
+IX[A].forEach(function(a){var r1=RT[a[0]];r1[3].forEach(function(n,m){if(m==a[1])return;var X=key(n);if(X==A||X==B)return;
+IX[X].forEach(function(x){if(x[0]==a[0])return;var r2=RT[x[0]];IX[B].forEach(function(b){if(b[0]!=x[0]||b[1]==x[1])return;
+var f1=fare(r1,a[1],m),f2=fare(r2,x[1],b[1]);best.push({r1:r1,i1:a[1],j1:m,r2:r2,i2:x[1],j2:b[1],X:X,f:f1+f2,f1:f1,f2:f2,km:kmOf(r1,a[1],m)+kmOf(r2,x[1],b[1])})})})})});
+best.sort(function(p,q){return p.f-q.f||p.km-q.km});var seen={};
+return best.filter(function(o){var k=o.r1[0]+o.r2[0];if(seen[k])return 0;return seen[k]=1}).slice(0,5)}
+
+/* ---------- ভাড়া খোঁজা (UI) ---------- */
+var FA=$("fa"),FB=$("fb");
+function resolve(t){t=(t||"").trim();if(!t)return null;if(IX[t])return t;if(IX[key(t)])return key(t);var m=findStops(t);return m.length?m[0][2]:null}
+function rcard(o){var r=o.r,up=o.j>o.i;
+return '<div class="rc"><div class="rh"><span class="no">'+r[0]+'</span><span class="rt">'+esc(r[1])+' ↔ '+esc(r[2])+'</span></div>'+
+'<div class="rf"><div class="g"><small>সাধারণ</small><b>'+bn(o.f)+'৳</b></div><div class="s"><small>🎓 ছাত্র</small><b>'+bn(stuO(o))+'৳</b></div><div class="k"><small>দূরত্ব</small><b>'+bn(o.km.toFixed(1))+'</b><small>কিমি</small></div></div>'+
+(r[6]?'<p class="rx" style="color:var(--stu)">⚠️ এই পথ সরকারি চার্টে নেই, দূরত্ব আন্দাজ করে হিসাব</p>':'')+'<p class="rx">'+(up?esc(r[2]):esc(r[1]))+'-এর দিকে যাওয়া বাসে উঠবেন'+(o.f>13&&rd(o.f)!=o.f?' · খুচরা মিলিয়ে প্রায় '+bn(rd(o.f))+'৳':'')+'</p>'+
+'<button class="lk" data-r="'+esc(r[0])+'">রুটের সব স্টপ দেখুন →</button></div>'}
+function tcard(o){return '<div class="rc tr"><div class="rh"><span class="no">'+o.r1[0]+'</span><span class="ar">→</span><span class="no">'+o.r2[0]+'</span><span class="rt">'+esc(o.X)+'-এ বাস বদল</span></div>'+
+'<div class="rf"><div class="g"><small>মোট ভাড়া</small><b>'+bn(o.f)+'৳</b></div><div class="s"><small>🎓 ছাত্র</small><b>'+bn(stu(o.f1)+stu(o.f2))+'৳</b></div><div class="k"><small>দূরত্ব</small><b>'+bn(o.km.toFixed(1))+'</b><small>কিমি</small></div></div>'+
+'<p class="rx">১ম বাস '+o.r1[0]+': '+esc(o.r1[3][o.i1])+' → '+esc(o.r1[3][o.j1])+' ('+bn(o.f1)+'৳) · ২য় বাস '+o.r2[0]+': '+esc(o.r2[3][o.i2])+' → '+esc(o.r2[3][o.j2])+' ('+bn(o.f2)+'৳)</p></div>'}
+var LAST=null;
+function search(push){var A=resolve(FA.value),B=resolve(FB.value),box=$("res");LAST=null;$("sh").hidden=true;
+if(!FA.value.trim()||!FB.value.trim()){box.innerHTML='<p class="emp">উপরে দুইটা স্টপের নাম লিখুন বা তালিকা থেকে বেছে নিন।</p>';return}
+if(!A||!B){box.innerHTML='<p class="emp">"'+esc(!A?FA.value:FB.value)+'" নামে কোনো স্টপ পাইনি। বানান একটু বদলে বা তালিকা থেকে বেছে দেখুন।</p>';return}
+if(A==B){box.innerHTML='<p class="emp">দুইটা আলাদা স্টপ বেছে নিন।</p>';return}
+FA.value=A;FB.value=B;
+var d=direct(A,B),h="";
+if(d.length){LAST={A:A,B:B,f:d[0].f};h='<div class="sum"><b>'+bn(d.length)+'টা রুটের বাস</b> সরাসরি যায়। সবচেয়ে কম ভাড়া <b>'+bn(d[0].f)+' টাকা</b>, ছাত্রদের <b>'+bn(stuO(d[0]))+' টাকা</b>।</div>'+d.map(rcard).join("")}
+else{var t=transfer(A,B);if(t.length){LAST={A:A,B:B,f:t[0].f,t:1};h='<div class="sum">সরাসরি বাস চার্টে নেই। <b>একবার বাস বদলে</b> যাওয়া যায়, সবচেয়ে কম মোট ভাড়া <b>'+bn(t[0].f)+' টাকা</b>।</div>'+t.map(tcard).join("")}
+else h='<p class="emp">চার্টে এই দুই স্টপের মধ্যে সরাসরি বা একবার বদলে যাওয়ার রুট পাইনি।</p>'}
+box.innerHTML=h;$("sh").hidden=!LAST;
+if(push!==false)try{history.replaceState(null,"","#"+encodeURIComponent(A)+"~"+encodeURIComponent(B))}catch(e){}}
+$("go").onclick=function(){search()};
+[FA,FB].forEach(function(i){i.onkeydown=function(e){if(e.key=="Enter")search()};i.onchange=function(){if(FA.value&&FB.value)search()}});
+$("sw").onclick=function(){var t=FA.value;FA.value=FB.value;FB.value=t;this.classList.toggle("spin");if(FA.value&&FB.value)search()};
+$("res").onclick=function(e){var b=e.target.closest(".lk");if(b)openRoute(b.getAttribute("data-r"))};
+var P=[["গাজীপুর চৌরাস্তা","গুলিস্তান"],["গাজীপুর চৌরাস্তা","নিউমার্কেট"],["মিরপুর-১০","মতিঝিল"],["উত্তরা","ফার্মগেট"]],ch=$("chips");
+P.forEach(function(p){var b=document.createElement("button");b.textContent=p[0]+" → "+p[1];b.onclick=function(){FA.value=p[0];FB.value=p[1];search()};ch.appendChild(b)});
+$("sh").onclick=function(){if(!LAST)return;var t=LAST.A+" → "+LAST.B+": বাস ভাড়া "+bn(LAST.f)+" টাকা (বিআরটিএ চার্ট)।",u=location.href,btn=this;
+if(navigator.share){navigator.share({title:document.title,text:t,url:u}).catch(function(){})}else if(navigator.clipboard){navigator.clipboard.writeText(t+" "+u).then(function(){btn.textContent="✅ লিংক কপি হয়েছে";setTimeout(function(){btn.textContent="📤 শেয়ার করুন"},1800)})}};
+
+/* ---------- সব রুট ---------- */
+var RL=$("rl"),RQ=$("rq");
+function routeHTML(r){var h="";r[3].forEach(function(n,i){h+='<div>'+esc(n)+'<span>'+bn(r[4][i])+' কিমি'+(i?' · '+bn(fare(r,0,i))+'৳':'')+'</span></div>'});return h}
+function renderRoutes(){var q=norm(RQ.value),n=0,h="";
+RT.forEach(function(r){var hay=norm(r[0]+r[0].replace("এ-","")+en(r[0])+r[3].join(""));if(q&&hay.indexOf(q)<0&&!r[3].some(function(s){return LAT[key(s)]&&LAT[key(s)].split("|").some(function(a){return a.indexOf(q)==0})}))return;n++;
+h+='<details class="ro" id="r'+(r[6]?'g':'')+rn(r[0])+'"><summary><span class="no">'+r[0]+'</span><span class="rt">'+esc(r[1])+' ↔ '+esc(r[2])+'</span><small>'+bn(r[3].length)+' স্টপ · '+bn(r[4][r[4].length-1])+' কিমি</small></summary><div class="line">'+routeHTML(r)+'</div><p class="rx">ডান পাশে '+esc(r[3][0])+' থেকে দূরত্ব আর ভাড়া। যেকোনো দুই স্টপের ভাড়া উপরের "ভাড়া খুঁজুন" দিয়ে দেখুন।</p></details>'});
+if(!n&&q){var fb=typeof best=='function'&&best(RQ.value);if(fb&&IX[fb.k]){var ids={};IX[fb.k].forEach(function(x){ids[x[0]]=1});RT.forEach(function(r,ri){if(!ids[ri])return;n++;h+='<details class="ro" id="r'+(r[6]?'g':'')+rn(r[0])+'"><summary><span class="no">'+r[0]+'</span><span class="rt">'+esc(r[1])+' ↔ '+esc(r[2])+'</span><small>'+bn(r[3].length)+' স্টপ · '+bn(r[4][r[4].length-1])+' কিমি</small></summary><div class="line">'+routeHTML(r)+'</div></details>'});if(n)h='<p class="rx" style="margin:0 0 4px 4px">"'+esc(fb.k)+'" ধরে দেখাচ্ছি</p>'+h}}
+RL.innerHTML=h||'<p class="emp">এই নামে কোনো রুট বা স্টপ পাইনি।</p>';$("rc").textContent=bn(n)+"টা রুট"}
+RQ.oninput=renderRoutes;
+function openRoute(no){RQ.value="";renderRoutes();var d=$("r"+(/গাজীপুর/.test(no)?"g":"")+rn(no));if(d){d.open=true;d.scrollIntoView({behavior:"smooth",block:"start"})}}
+
+/* ---------- চ্যাট বট ---------- */
+function norm(t){return en(String(t).toLowerCase()).replace(/[\s\-.,?!।()\/]/g,"")}
+var AL=[];KEYS.forEach(function(k){var v=[norm(k)];var p=k.replace(/\s*\(.*?\)\s*/g,"");if(p!=k&&p.length>2)v.push(norm(p));if(LAT[k])LAT[k].split("|").forEach(function(a){v.push(norm(a))});v.forEach(function(a){AL.push([a,k])})});
+function lev(a,b){var m=[],i,j;for(i=0;i<=a.length;i++)m[i]=[i];for(j=1;j<=b.length;j++)m[0][j]=j;for(i=1;i<=a.length;i++)for(j=1;j<=b.length;j++)m[i][j]=Math.min(m[i-1][j]+1,m[i][j-1]+1,m[i-1][j-1]+(a[i-1]==b[j-1]?0:1));return m[a.length][b.length]}
+function mt(t,a){a=a.replace(/\s/g,"");var i=t.indexOf(a);if(i>=0)return i;if(!/^[a-z0-9]+$/.test(a)||a.length<5)return -1;var L=a.length,tol=L>=8?2:1;for(var w=L-1;w<=L+1;w++)for(var s=0;s+w<=t.length;s++)if(lev(t.substr(s,w),a)<=tol)return s;return -1}
+function has(t,k){return k.split("|").some(function(x){return mt(t,norm(x))>=0})}
+function findStops(raw){var t=norm(raw),c=[];AL.forEach(function(a){var p=mt(t,a[0]);if(p>=0)c.push([p,a[0].length,a[1],t.indexOf(a[0])==p?1:0])});
+c.sort(function(x,y){return x[0]-y[0]||y[3]-x[3]||y[1]-x[1]});var out=[],end=-1,got={};
+c.forEach(function(x){if(x[0]<end||got[x[2]])return;out.push(x);got[x[2]]=1;end=x[0]+x[1]});return out}
+var X=[["gazipur|গাজীপুর","mirpur|মিরপুর",30,"গাজীপুর ↔ মিরপুর","আজমেরী"],["ajom|azam|আজমপুর","rampura|রামপুরা",20,"আজমপুর ↔ রামপুরা","ভিক্টর / রাইদা"],["ajom|azam|আজমপুর","badda|বাড্ডা",10,"আজমপুর ↔ বাড্ডা","ভিক্টর / রাইদা"]];
+var NW=[["চৌরাস্তা","chourasta|chowrasta|চৌরাস্তা|gazipur|গাজীপুর",0,0],["আইইউটি","iut|আইইউটি",1,1],["বড়বাড়ি","boro bari|borobari|বড়বাড়ি",2,2],["বোর্ড বাজার","board bazar|bord bazar|বোর্ড বাজার",3,3],["গাজীপুর ২৭","27|২৭",4,4],["কলেজ গেট","college gate|collage gate|collageget|কলেজ গেট",5,5],["টঙ্গী","tongi|টঙ্গী|টঙ্গি",6,6],["আব্দুল্লাহপুর","abdullah|আব্দুল্লাহ",7,7],["বিএনএস","bns|বিএনএস",8,8],["আজমপুর","ajom|azam|আজমপুর",9,9],["রাজলক্ষ্মী","rajlokkhi|rajlakshmi|রাজলক্ষ্মী",10,10],["জসীমউদ্দীন","joshim|jasim|জসীম",11,11],["এয়ারপোর্ট","airport|এয়ারপোর্ট",12,12],["খিলক্ষেত","khilkhet|khelkhet|খিলক্ষেত",13,13],["বিশ্বরোড","biswa|bisso|bissor|বিশ্বরোড",14,14],["যমুনা","jomuna|jamuna|যমুনা",15,-1],["নদ্দা","norda|nadda|nodda|নদ্দা|নর্দা",16,-1],["নতুন বাজার","notun bazar|natun bazar|নতুন বাজার",17,-1],["বাড্ডা","badda|বাড্ডা",18,-1],["রামপুরা","rampura|রামপুরা",19,-1],["কাকলী","kakoli|কাকলী",-1,15],["বনানী","banani|bonani|বনানী",-1,16],["মহাখালী","mohakhali|মহাখালী",-1,17]];
+var KM=[0,1.5,3,4.5,6,8,9.6,14.5,15.8,16.9,18.4,19.9,21.9,23.4,25.4,26.4,28.4,29.9,30.9,34.4,26.7,27.7,28.5];
+function order(t,q){var f=q[0],o=q[1],th=t.search(/theke|থেকে|from|hote|হতে/);if(th>=0){var bf=q.filter(function(x){return x[0]<th});if(bf.length){f=bf[bf.length-1];var ot=q.filter(function(x){return x!==f&&x[0]>th});if(!ot.length)ot=q.filter(function(x){return x!==f});if(ot.length)o=ot[0]}}return[f,o]}
+function chainAns(t){var q=[];NW.forEach(function(a,i){var b=-1;a[1].split("|").forEach(function(k){var x=mt(t,norm(k));if(x>=0&&(b<0||x<b))b=x});if(b>=0)q.push([b,i])});q.sort(function(x,y){return x[0]-y[0]});if(q.length<2)return null;
+var fo=order(t,q),a=NW[fo[0][1]],b=NW[fo[1][1]],st=-1;if(a[2]>=0&&b[2]>=0)st=Math.abs(a[2]-b[2]);else if(a[3]>=0&&b[3]>=0)st=Math.abs(a[3]-b[3]);if(st<1)return null;
+var km=Math.abs(KM[fo[0][1]]-KM[fo[1][1]]),s=km<=15?10:km<=27?20:30;
+return a[0]+" থেকে "+b[0]+": ছাত্র ভাড়া "+bn(s)+" টাকা। সাধারণ ভাড়া প্রায় "+bn(Math.max(10,Math.round(km*2.7)))+" টাকা (দূরত্ব আন্দাজ "+bn(km.toFixed(1))+" কিমি, এই পথ চার্টে নেই)।"}
+function answer(raw){var t=norm(raw);
+for(var i=0;i<X.length;i++)if(has(t,X[i][0])&&has(t,X[i][1]))return X[i][3]+" ("+X[i][4]+"): ছাত্র ভাড়া "+bn(X[i][2])+" টাকা।";
+var m=findStops(raw);
+if(m.length>=2){var fo=order(t,m),A=fo[0][2],B=fo[1][2];if(A!=B){var d=direct(A,B);
+if(d.length){var o=d[0],more=d.length>1?" আরও "+bn(d.length-1)+"টা রুটে যায়: "+d.slice(1,4).map(function(x){return x.r[0]+" ("+bn(x.f)+"৳)"}).join(", ")+"।":"";
+return A+" থেকে "+B+": ভাড়া "+bn(o.f)+" টাকা, ছাত্র হলে "+bn(stuO(o))+" টাকা। রুট "+o.r[0]+" ("+o.r[1]+" ↔ "+o.r[2]+"), দূরত্ব "+bn(o.km.toFixed(1))+" কিমি।"+(o.r[6]?" (এই পথ সরকারি চার্টে নেই, আন্দাজ)":"")+more}
+var c=chainAns(t);if(c)return c;var tr=transfer(A,B);
+if(tr.length){var p=tr[0];return A+" থেকে "+B+" সরাসরি বাস চার্টে নেই। "+p.r1[0]+" বাসে "+p.X+" পর্যন্ত ("+bn(p.f1)+"৳), তারপর "+p.r2[0]+" বাসে "+B+" ("+bn(p.f2)+"৳)। মোট "+bn(p.f)+" টাকা।"}
+return A+" থেকে "+B+" যাওয়ার রুট চার্টে পাইনি।"}}
+var c2=chainAns(t);if(c2)return c2;
+if(m.length==1){var k=m[0][2],rs=IX[k].map(function(x){return RT[x[0]][0]});return k+" দিয়ে "+bn(rs.length)+"টা রুটের বাস যায়: "+rs.slice(0,8).join(", ")+(rs.length>8?" …":"")+"। কোথায় যাবেন সেটাও লিখুন।"}
+return "কোথা থেকে কোথায় যাবেন দুইটা স্টপের নাম লিখুন। যেমন: মিরপুর ১০ থেকে মতিঝিল।"}
+var cm=$("cm"),ci=$("ci");
+function say(x,c){var d=document.createElement("div");d.className="b "+c;d.textContent=x;cm.appendChild(d);cm.scrollTop=cm.scrollHeight}
+var busy=0;function send(x){x=(x||ci.value).trim();if(!x||busy)return;busy=1;say(x,"bu");var d=document.createElement("div");d.className="b bb";d.innerHTML='<span class="dots"><i></i><i></i><i></i></span> বট লিখছে…';cm.appendChild(d);cm.scrollTop=cm.scrollHeight;ci.value="";setTimeout(function(){d.textContent=answer(x);cm.scrollTop=cm.scrollHeight;busy=0},800)}
+$("cs").onclick=function(){send()};ci.onkeydown=function(e){if(e.key=="Enter")send()};
+say("কোথা থেকে কোথায় যাবেন লিখুন, বাংলা, বাংলিশ যেভাবে খুশি। ভাড়া, কোন রুট আর কোন কোম্পানির বাস যায় বলে দেব। বাসের নাম লিখলে (যেমন: গাজীপুর পরিবহন) সেটা কোন পথে যায় দেখাব।","bb");
+["মিরপুর ১০ থেকে মতিঝিল","uttara theke farmgate","সাভার থেকে গুলিস্তান"].forEach(function(x){var b=document.createElement("button");b.textContent=x;b.onclick=function(){send(x)};$("cc").appendChild(b)});
+
+/* ---------- ভুল বানান / বাংলিশ মিলিয়ে নেওয়া ---------- */
+var BNC={"ক":"k","খ":"k","গ":"g","ঘ":"g","ঙ":"ng","চ":"c","ছ":"c","জ":"j","ঝ":"j","ঞ":"n","ট":"t","ঠ":"t","ড":"d","ঢ":"d","ণ":"n","ত":"t","থ":"t","দ":"d","ধ":"d","ন":"n","প":"p","ফ":"f","ব":"b","ভ":"b","ম":"m","য":"j","র":"r","ল":"l","শ":"s","ষ":"s","স":"s","হ":"h","ড়":"r","ঢ়":"r","ৎ":"t","ং":"ng"};
+var BNV="অআইঈউঊঋএঐওঔািীুূৃেৈোৌ";
+function base(t){return en(String(t).toLowerCase()).replace(/[\s\-.,?!।()\/'"’]/g,"")}
+function bnN(t){return t.replace(/ী/g,"ি").replace(/ূ/g,"ু").replace(/ড়/g,"র").replace(/ঢ়/g,"র").replace(/ণ/g,"ন").replace(/[শষ]/g,"স").replace(/য(?!়)/g,"জ").replace(/ৎ/g,"ত").replace(/[ঁঃ্‌‍]/g,"")}
+/* যেকোনো হরফ থেকে শুধু ব্যঞ্জনের কঙ্কাল: "gazipur"="গাজীপুর"="gjpr" */
+function skel(t){t=base(t).replace(/য়/g,"").replace(/\u09af\u09bc|\u09df/g,"").replace(/\u09a1\u09bc|\u09dc|\u09a2\u09bc|\u09dd/g,"r");var o="";
+for(var i=0;i<t.length;i++){var c=t[i];if(BNC[c])o+=BNC[c];else if(BNV.indexOf(c)>=0)o+="a";else o+=c}
+o=o.replace(/ch/g,"c").replace(/sh/g,"s").replace(/kh/g,"k").replace(/gh/g,"g").replace(/th/g,"t").replace(/dh/g,"d").replace(/ph/g,"f").replace(/bh/g,"b").replace(/jh/g,"j").replace(/z/g,"j").replace(/q/g,"k").replace(/x/g,"ks").replace(/v/g,"b").replace(/ck/g,"k").replace(/ng/g,"n");
+o=o.replace(/[\u0980-\u09FF\u200c\u200d]/g,"").replace(/[aeiouwy]/g,"");return o.replace(/(.)\1+/g,"$1")}
+var FL=/(koto|কত|vara|bhara|vada|ভাড়া|ভারা|taka|টাকা|jabo|যাব|jaite|যাইতে|jete|যেতে|bus|বাস|porjonto|পর্যন্ত|projonto|kemne|কিভাবে|kivabe|ki|কি|er|এর|plz|please)/g;
+var FZ=[];KEYS.forEach(function(k){var v=[k,k.replace(/\s*\(.*?\)\s*/g,"")];if(LAT[k])v=v.concat(LAT[k].split("|"));
+var seen={};v.forEach(function(a){var b=bnN(base(a)),s=skel(a);if(seen[b+"|"+s])return;seen[b+"|"+s]=1;FZ.push({k:k,b:b,s:s})})});
+function fz(seg,a,tol){var L=a.length,best=99;if(L<3)return seg==a?0:99;if(seg.indexOf(a)>=0)return 0;
+for(var w=Math.max(1,L-tol);w<=L+tol;w++)for(var i=0;i+w<=seg.length;i++){var d=lev(seg.substr(i,w),a);if(d<best)best=d}
+if(seg.length<L-tol&&seg.length>=3){var d2=lev(seg,a);if(d2<best)best=d2}return best}
+function best(raw){var b=bnN(base(raw).replace(FL,"")),s=skel(raw.toLowerCase().replace(FL," ")),top=null;if(!b&&!s)return null;
+FZ.forEach(function(f){var sc=-1;
+if(f.b.length>=2&&b.indexOf(f.b)>=0)sc=Math.max(f.s.length,2)+(/[\u0980-\u09ff]/.test(f.b)?1.5:1);
+else if(f.s.length>=2&&s==f.s)sc=f.s.length+1;
+else if(f.s.length>=3&&s.indexOf(f.s)>=0)sc=f.s.length+.5;
+else{var tl=f.s.length>=6?2:f.s.length>=3?1:0,d=tl?fz(s,f.s,tl):99;if(d<=tl)sc=f.s.length-1.6*d;
+var tb=f.b.length>=6?2:f.b.length>=4?1:0,db=tb?fz(b,f.b,tb):99;if(db<=tb)sc=Math.max(sc,f.b.length*.7-1.6*db)}
+if(sc>0&&(!top||sc>top.sc))top={k:f.k,sc:sc}});return top&&top.sc>=2.4?top:null}
+var SEP=/\s*(?:theke|thaka|theika|থেকে|থিকা|থেইকা|hote|hotey|হতে|from|to|টু|→|->|=>|ছাড়া)\s*/i;
+function pair(raw){var t=raw.replace(/[?!।]/g," ").trim(),parts=t.split(SEP).filter(function(x){return x.replace(FL,"").trim()});
+if(parts.length>=2){var a=best(parts[0]),b=best(parts.slice(1).join(" "));if(a&&b&&a.k!=b.k)return[a.k,b.k]}
+var w=t.split(/\s+/).filter(Boolean),bp=null;
+for(var i=1;i<w.length;i++){var a2=best(w.slice(0,i).join(" ")),b2=best(w.slice(i).join(" "));if(a2&&b2&&a2.k!=b2.k&&(!bp||a2.sc+b2.sc>bp.s))bp={a:a2.k,b:b2.k,s:a2.sc+b2.sc,x:a2.sc,y:b2.sc}}
+var one=best(t);if(bp&&!(one&&one.sc>=Math.max(bp.x,bp.y)+1))return[bp.a,bp.b];return one?[one.k]:[]}
+function resolve(t){t=(t||"").trim();if(!t)return null;if(IX[t])return t;if(IX[key(t)])return key(t);var m=best(t);return m?m.k:null}
+function answer(raw){var t=norm(raw);
+for(var i=0;i<X.length;i++)if(has(t,X[i][0])&&has(t,X[i][1]))return X[i][3]+" ("+X[i][4]+"): ছাত্র ভাড়া "+bn(X[i][2])+" টাকা।";
+var m=pair(raw);
+if(m.length==2){var A=m[0],B=m[1],d=direct(A,B);
+if(d.length){var o=d[0],more=d.length>1?" আরও "+bn(d.length-1)+"টা রুটে যায়: "+d.slice(1,4).map(function(x){return x.r[0]+" ("+bn(x.f)+"৳)"}).join(", ")+"।":"";
+return A+" থেকে "+B+": ভাড়া "+bn(o.f)+" টাকা, ছাত্র হলে "+bn(stuO(o))+" টাকা। রুট "+o.r[0]+" ("+o.r[1]+" ↔ "+o.r[2]+"), দূরত্ব "+bn(o.km.toFixed(1))+" কিমি।"+(o.r[6]?" (এই পথ সরকারি চার্টে নেই, আন্দাজ)":"")+more}
+var c=chainAns(t);if(c)return c;var tr=transfer(A,B);
+if(tr.length){var p=tr[0];return A+" থেকে "+B+" সরাসরি বাস চার্টে নেই। "+p.r1[0]+" বাসে "+p.X+" পর্যন্ত ("+bn(p.f1)+"৳), তারপর "+p.r2[0]+" বাসে "+B+" ("+bn(p.f2)+"৳)। মোট "+bn(p.f)+" টাকা।"}
+return A+" থেকে "+B+" যাওয়ার রুট চার্টে পাইনি।"}
+var c2=chainAns(t);if(c2)return c2;
+if(m.length==1){var k=m[0],rs=IX[k].map(function(x){return RT[x[0]][0]});return k+" দিয়ে "+bn(rs.length)+"টা রুটের বাস যায়: "+rs.slice(0,8).join(", ")+(rs.length>8?" …":"")+"। কোথায় যাবেন সেটাও লিখুন।"}
+return "স্টপের নাম বুঝতে পারিনি। কোথা থেকে কোথায় যাবেন লিখুন, যেমন: মিরপুর ১০ থেকে মতিঝিল।"}
+
+/* ---------- বাস কোম্পানি: কোন বাস কোথায় যায় ----------
+   [নাম, ইংরেজি নাম, "স্টপ, স্টপ, ...", নোট, উৎস]  উৎস: u=আপনার দেওয়া, w=অনলাইন পুরো তালিকা, t=অনলাইন (শুধু শুরু-শেষ আর কয়েকটা স্টপ), n=খবর */
+var BUS=[
+["গাজীপুর পরিবহন","gazipur poribohon|gazipur paribahan|gazipur poribahan|gazipur porivohon","মতিঝিল, পল্টন, কাকরাইল, শান্তিনগর, মালিবাগ মোড়, মৌচাক, মগবাজার, নাবিস্কো, মহাখালী, চেয়ারম্যান বাড়ী, সৈনিক ক্লাব, কাকলী, বনানী, স্টাফ রোড, এমইএস, শেওড়া, কুড়িল বিশ্বরোড, খিলক্ষেত, এয়ারপোর্ট, জসীমউদ্দীন, রাজলক্ষ্মী, আজমপুর, হাউজ বিল্ডিং, আব্দুল্লাহপুর, টঙ্গী, স্টেশন রোড, মিল গেট, বোর্ড বাজার, গাজীপুর চৌরাস্তা, শিববাড়ী, শিমুলতলী","মহাখালী থেকে ফ্লাইওভারের ওপর দিয়ে চৌরাস্তা যায়, আব্দুল্লাহপুর আর টঙ্গীতে থামে। চৌরাস্তা থেকে এলিভেটেড এক্সপ্রেসওয়ে দিয়ে একবারে পল্টন এসে নামা যায়। শিমুলতলী, শিববাড়ী বা চৌরাস্তা থেকে ওঠার সময় বলে নিলেই হবে।","uw"],
+["গুলিস্তান পরিবহন (গুলিস্তান–গাজীপুর)","gulistan poribohon|gulistan paribahan|gulistan gazipur","শিমুলতলী, শিববাড়ী, গাজীপুর চৌরাস্তা, গুলিস্তান","গুলিস্তান ↔ গাজীপুর চলে। শিমুলতলী, শিববাড়ী বা চৌরাস্তা থেকে ওঠার সময় বলে নিলেই হবে। মাঝের স্টপের তালিকা এখনো পাইনি।","u"],
+["প্রভাতী বনশ্রী","provati banasree|probhati bonosri|provati|probhati","ফুলবাড়িয়া, গোলাপশাহ মাজার, জিপিও, পল্টন, কাকরাইল, শান্তিনগর, মালিবাগ মোড়, মগবাজার, সাতরাস্তা, নাবিস্কো, মহাখালী, চেয়ারম্যান বাড়ী, বনানী, কাকলী, স্টাফ রোড, এমইএস, শেওড়া, কুড়িল বিশ্বরোড, খিলক্ষেত, এয়ারপোর্ট, জসীমউদ্দীন, রাজলক্ষ্মী, আজমপুর, হাউজ বিল্ডিং, আব্দুল্লাহপুর, টঙ্গী, স্টেশন রোড, মিল গেট, বোর্ড বাজার, গাজীপুর চৌরাস্তা, শিববাড়ী, জয়দেবপুর, শ্রীপুর, বরমী","গাজীপুর শিববাড়ী ও চৌরাস্তা থেকে মহাখালী, ফার্মগেট, গুলিস্তান হয়ে চিটাগাং রোড পর্যন্তও চলে। চৌরাস্তা থেকে এলিভেটেড এক্সপ্রেসওয়ে দিয়ে একবারে পল্টন এসে নামা যায়।","uw"],
+["বনশ্রী পরিবহন","banasree poribohon|bonosri poribohon|banasree paribahan","কোনাবাড়ী, এয়ারপোর্ট, এলিফ্যান্ট রোড, গুলিস্তান","কোনাবাড়ী ↔ গুলিস্তান। এয়ারপোর্ট আর এলিফ্যান্ট রোড দিয়ে যায়, পথের বাকি অংশ নিশ্চিত না।","u"],
+["অনাবিল সুপার","anabil|onabil","সাইনবোর্ড, শনির আখড়া, যাত্রাবাড়ী, মুগদাপাড়া, বাসাবো, খিলগাঁও, মালিবাগ রেলগেট, হাজীপাড়া, রামপুরা বাজার, রামপুরা ব্রিজ, মেরুল বাড্ডা, উত্তর বাড্ডা, শাহজাদপুর, বাঁশতলা, নতুন বাজার, নদ্দা, বসুন্ধরা, যমুনা ফিউচার পার্ক, কুড়িল বিশ্বরোড, খিলক্ষেত, এয়ারপোর্ট, জসীমউদ্দীন, রাজলক্ষ্মী, আজমপুর, হাউজ বিল্ডিং, আব্দুল্লাহপুর, টঙ্গী, স্টেশন রোড, মিল গেট, বোর্ড বাজার, গাজীপুর বাইপাস, গাজীপুর চৌরাস্তা, সায়েদাবাদ, মালিবাগ, রামপুরা","গাজীপুর চৌরাস্তা থেকে টঙ্গী, বিমানবন্দর, কুড়িল বিশ্বরোড, রামপুরা, মালিবাগ হয়ে সায়েদাবাদ ও সাইনবোর্ড।","uw"],
+["গ্রিন অনাবিল","green anabil","সাইনবোর্ড, যাত্রাবাড়ী, রামপুরা, বাড্ডা, গাজীপুর চৌরাস্তা","সাইনবোর্ড ↔ গাজীপুর চৌরাস্তা, প্রায় ৩৫ কিমি।","t"],
+["বলাকা","balaka|bolaka","সায়েদাবাদ, মানিকনগর, টিটিপাড়া, কমলাপুর, মালিবাগ মোড়, মৌচাক, মগবাজার, সাতরাস্তা, নাবিস্কো, মহাখালী, চেয়ারম্যান বাড়ী, বনানী, কাকলী, স্টাফ রোড, এমইএস, শেওড়া, কুড়িল বিশ্বরোড, খিলক্ষেত, এয়ারপোর্ট, জসীমউদ্দীন, রাজলক্ষ্মী, আজমপুর, হাউজ বিল্ডিং, আব্দুল্লাহপুর, উত্তরা, টঙ্গী, স্টেশন রোড, মিল গেট, বোর্ড বাজার, গাজীপুর বাইপাস, গাজীপুর চৌরাস্তা","গাজীপুর চৌরাস্তা থেকে বোর্ড বাজার, টঙ্গী, উত্তরা, কুড়িল, খিলক্ষেত, বিশ্বরোড হয়ে সায়েদাবাদ টার্মিনাল।","uw"],
+["ভিআইপি ২৭","vip 27|vip27|vip","আজিমপুর, নীলক্ষেত, নিউমার্কেট, সিটি কলেজ, কলাবাগান, ফার্মগেট, শাহবাগ, গুলিস্তান, মহাখালী, বনানী, কাকলী, এমইএস, শেওড়া, কুড়িল বিশ্বরোড, খিলক্ষেত, এয়ারপোর্ট, জসীমউদ্দীন, রাজলক্ষ্মী, আজমপুর, উত্তরা, হাউজ বিল্ডিং, আব্দুল্লাহপুর, টঙ্গী, স্টেশন রোড, মিল গেট, বোর্ড বাজার, গাজীপুর চৌরাস্তা","গাজীপুর থেকে উত্তরা, বিমানবন্দর, মহাখালী, ফার্মগেট, শাহবাগ হয়ে গুলিস্তান ও আজিমপুর।","uw"],
+["ভিআইপি","vip","মহাখালী, নিউমার্কেট, আব্দুল্লাহপুর, টঙ্গী, গাজীপুর চৌরাস্তা","মহাখালী ↔ নিউমার্কেট। মহাখালী থেকে গাজীপুরের দিকে ফ্লাইওভারের ওপর দিয়ে চৌরাস্তা যায়, আব্দুল্লাহপুর আর টঙ্গীতে থামে।","u"],
+["আজমেরী গ্লোরী","azmeri glory|ajmeri glory|ajmeri|azmeri","সদরঘাট, রায়সাহেব বাজার, নয়াবাজার, গোলাপশাহ মাজার, জিপিও, পল্টন, কাকরাইল, শান্তিনগর, মালিবাগ, মৌচাক, মগবাজার, গুলিস্তান, নাবিস্কো, মহাখালী, সৈনিক ক্লাব, বনানী, কাকলী, স্টাফ রোড, এমইএস, শেওড়া, কুড়িল বিশ্বরোড, খিলক্ষেত, এয়ারপোর্ট, জসীমউদ্দীন, রাজলক্ষ্মী, আজমপুর, হাউজ বিল্ডিং, আব্দুল্লাহপুর, টঙ্গী, স্টেশন রোড, মিল গেট, বোর্ড বাজার, গাজীপুর বাইপাস, গাজীপুর চৌরাস্তা, কোনাবাড়ী, চন্দ্রা","গাজীপুর থেকে টঙ্গী, বিমানবন্দর, মহাখালী, মগবাজার, গুলিস্তান হয়ে সদরঘাট। আজমেরীর আরেকটা বাস গাজীপুর ↔ মিরপুর চলে, ছাত্র ভাড়া ৩০ টাকা।","uw"],
+["বসুমতী ট্রান্সপোর্ট (গাজীপুর)","বসুমতী|basumati|bosumoti|boshumoti","গাবতলী, মিরপুর-১, সনি সিনেমা হল, মিরপুর-২, মিরপুর-১০, মিরপুর-১১, পূরবী, কালশী, ইসিবি চত্বর, এমইএস, শেওড়া, কুড়িল বিশ্বরোড, খিলক্ষেত, এয়ারপোর্ট, জসীমউদ্দীন, রাজলক্ষ্মী, আজমপুর, উত্তরা, হাউজ বিল্ডিং, আব্দুল্লাহপুর, টঙ্গী, স্টেশন রোড, মিল গেট, বোর্ড বাজার, গাজীপুর চৌরাস্তা, আসাদগেট, মোহাম্মদপুর","গাজীপুর চৌরাস্তা থেকে টঙ্গী, উত্তরা, মিরপুর-১০, মিরপুর-১, গাবতলী ও আসাদগেট হয়ে মোহাম্মদপুর।","uw"],
+["বসুমতী (মাওয়ার দিক)","basumati mawa|bosumoti","গাবতলী, টেকনিক্যাল, কল্যাণপুর, শ্যামলী, শিশুমেলা, কলেজ গেট, আসাদগেট, মানিক মিয়া এভিনিউ, খামারবাড়ি, ফার্মগেট, কাওরান বাজার, বাংলামোটর, শাহবাগ, মৎস্য ভবন, হাইকোর্ট, প্রেস ক্লাব, পল্টন, জিপিও, গোলাপশাহ মাজার, নয়াবাজার, বাবুবাজার, কেরানীগঞ্জ, মাওয়া","গাবতলী ↔ মাওয়া।","w"],
+["ভিক্টর ক্লাসিক","victor classic|victor|viktor","সদরঘাট, রায়সাহেব বাজার, নয়াবাজার, গোলাপশাহ মাজার, জিপিও, পল্টন, কাকরাইল, শান্তিনগর, মালিবাগ মোড়, মৌচাক, মালিবাগ রেলগেট, হাজীপাড়া, রামপুরা বাজার, রামপুরা ব্রিজ, মেরুল বাড্ডা, বাড্ডা, শাহজাদপুর, বাঁশতলা, নতুন বাজার, নদ্দা, বসুন্ধরা, যমুনা ফিউচার পার্ক, কুড়িল বিশ্বরোড, দিয়াবাড়ী (উত্তরা)","কিছু বাস ফ্লাইওভারের নিচ দিয়ে যায়, এশিয়া পাম্প স্টপে থামে। যেগুলো যমুনার দিকে যায়: আজমপুর → যমুনার দিক দিয়ে → বাড্ডা → রামপুরা; ছাত্র ভাড়া আজমপুর–বাড্ডা ১০, আজমপুর–রামপুরা ২০ টাকা।","uw"],
+["রাইদা","raida|roida","পোস্তগোলা, ধোলাইরপাড়, যাত্রাবাড়ী, জনপথ মোড়, সায়েদাবাদ, মুগদাপাড়া, বাসাবো, খিলগাঁও, মালিবাগ রেলগেট, রামপুরা বাজার, রামপুরা ব্রিজ, মেরুল বাড্ডা, বাড্ডা, উত্তর বাড্ডা, বাঁশতলা, নতুন বাজার, নদ্দা, বসুন্ধরা, যমুনা ফিউচার পার্ক, কুড়িল চৌরাস্তা, কুড়িল বিশ্বরোড, খিলক্ষেত, এয়ারপোর্ট, জসীমউদ্দীন, রাজলক্ষ্মী, আজমপুর, হাউজ বিল্ডিং, দিয়াবাড়ী (উত্তরা)","যমুনার দিকের বাস: আজমপুর–বাড্ডা ছাত্র ১০, আজমপুর–রামপুরা ছাত্র ২০ টাকা।","uw"],
+["তাকওয়া","takwa|taqwa|takoa","চন্দ্রা, গাজীপুর চৌরাস্তা, জয়দেবপুর, টঙ্গী","মূলত গাজীপুরের ভেতরের রুট: চন্দ্রা, চৌরাস্তা, জয়দেবপুর আর টঙ্গীর মধ্যে চলে।","u"],
+["বিআরটিসি এসি (শিববাড়ী–গুলিস্তান)","brtc|brtc ac|bi ar ti si","শিববাড়ী, গাজীপুর চৌরাস্তা, বোর্ড বাজার, কলেজ গেট (টঙ্গী), এয়ারপোর্ট, গুলিস্তান","২০২৪ সালের খবর অনুযায়ী শিববাড়ী থেকে ভাড়া: চৌরাস্তা ২০, বোর্ড বাজার ৩৫, টঙ্গী কলেজ গেট ৫০, এয়ারপোর্ট ৭০ টাকা (এসি বাস, সরকারি ডিজেল বাসের চার্টে নেই)।","n"],
+["বিআরটিসি এলিভেটেড এক্সপ্রেসওয়ে","elevated|expressway|elevated express|brtc elevated","রাজলক্ষ্মী, এয়ারপোর্ট, কাওলা, তেজগাঁও কলেজ (ফার্মগেট), খেজুরবাগান, সংসদ ভবন, বিজয় সরণি","এয়ারপোর্ট থেকে এলিভেটেড এক্সপ্রেসওয়ে দিয়ে ফার্মগেট, তারপর আবার ফেরে। মাঝে এক্সপ্রেসওয়েতে থামে না।","w"],
+["এলিভেটেড এক্সপ্রেস পরিবহন","elevated express poribohon|expressway poribohon","গাজীপুর চৌরাস্তা, পল্টন","এক্সপ্রেসওয়ে দিয়ে চলে। গাজীপুর পরিবহন আর প্রভাতী বনশ্রীর কিছু বাসও চৌরাস্তা থেকে এক্সপ্রেসওয়ে দিয়ে একবারে পল্টন আসে। পুরো স্টপের তালিকা এখনো পাইনি।","u"],
+["বিকাশ","bikash|bikas","আজিমপুর, নিউমার্কেট","আজিমপুর ↔ নিউমার্কেট।","u"],
+["পরিস্থান","paristhan|poristhan","শ্যামলী, মোহাম্মদপুর, বসিলা, মিরপুর","শ্যামলী ↔ মোহাম্মদপুর ↔ বসিলা ↔ মিরপুর।","u"],
+["সময় নিয়ন্ত্রণ","somoy niyantran|somoy niyontron|somoy noyontron","গাজীপুর চৌরাস্তা, বোর্ড বাজার, টঙ্গী, আব্দুল্লাহপুর, মতিঝিল","","t"],
+["সুপ্রভাত","suprobhat|supravat|suprovat","সদরঘাট, গুলিস্তান, পল্টন, কাকরাইল, গাজীপুর চৌরাস্তা","","t"],
+["আল মক্কা","al makka|almakka|al makkah","বসিলা, মোহাম্মদপুর, আসাদগেট, শ্যামলী, গাজীপুর চৌরাস্তা","","t"],
+["প্রজাপতি","projapoti|prajapati","বসিলা, মোহাম্মদপুর, জাপান গার্ডেন সিটি, শ্যামলী, আব্দুল্লাহপুর","","t"],
+["বিহঙ্গ","bihongo|bihanga","মিরপুর-১৪, মিরপুর-১০, কাজীপাড়া, শেওড়াপাড়া, সদরঘাট","","t"],
+["বিকল্প অটো সার্ভিস","bikolpo|bikalpa","মিরপুর-১৪, মিরপুর-১০, কাজীপাড়া, শেওড়াপাড়া, দয়াগঞ্জ","","t"],
+["শিখর","shikhor|shikor|sikhor","মিরপুর-১২, মিরপুর-১১, মিরপুর-১০, মিরপুর-২, যাত্রাবাড়ী","","t"],
+["ঠিকানা","thikana|tikana","সাইনবোর্ড, যাত্রাবাড়ী, মানিকনগর, মতিঝিল, নবীনগর","","t"],
+["আকাশ","akash|akas","কদমতলী, বাবুবাজার, নয়াবাজার, গুলিস্তান, আব্দুল্লাহপুর","","t"],
+["আয়াত","ayat|ayatul","বসিলা, মোহাম্মদপুর, আসাদগেট, ধানমন্ডি ২৭, কুড়িল বিশ্বরোড","","t"],
+["বাহন","bahon","মিরপুর-১৪, মিরপুর-১০, মিরপুর-২, মিরপুর-১, মতিঝিল","","t"],
+["উইনার","winner|uinar","আজিমপুর, নীলক্ষেত, সায়েন্স ল্যাব, কলাবাগান, আব্দুল্লাহপুর","","t"],
+["ওয়েলকাম","welcome|oyelkam","মতিঝিল, পল্টন, প্রেস ক্লাব, শাহবাগ, ধামরাই","","t"],
+["হিমাচল","himachol|himachal","মিরপুর-১২, মিরপুর-১১, মিরপুর-১০, মিরপুর-২, চিটাগাং রোড","","t"],
+["ট্রাস্ট ট্রান্সপোর্ট","trust|trust transport","মিরপুর ডিওএইচএস, মিরপুর-১২, মিরপুর-১১, মিরপুর-১০, মতিঝিল","","t"],
+["লাব্বাইক","labbaik|labbayek","সাইনবোর্ড, যাত্রাবাড়ী, সায়েদাবাদ, মতিঝিল, সাভার","","t"],
+["তানজিল","tanjil","চিটাগাং রোড, সাইনবোর্ড, যাত্রাবাড়ী, গোলাপবাগ, মিরপুর-১","","t"],
+["মৌমিতা","moumita","চাষাড়া, সাইনবোর্ড, যাত্রাবাড়ী, সায়েদাবাদ, নবীনগর","","t"],
+["দিশারী","dishari|disari","চিটাগাং রোড, সাইনবোর্ড, শনির আখড়া, যাত্রাবাড়ী, মিরপুর-১২","","t"],
+["রবরব","robrob","মোহাম্মদপুর, শিয়া মসজিদ, শ্যামলী, টেকনিক্যাল, আব্দুল্লাহপুর","","t"],
+["ট্রান্সসিলভা","transilva|trans silva","মিরপুর-১, টেকনিক্যাল, শ্যামলী, আসাদগেট, যাত্রাবাড়ী","","t"],
+["খাজাবাবা","khajababa|khaja baba","মিরপুর-১৪, মিরপুর-১০, কাজীপাড়া, শেওড়াপাড়া, সদরঘাট","","t"],
+["দেওয়ান","dewan|deoan","আজিমপুর, নীলক্ষেত, সায়েন্স ল্যাব, কলাবাগান, কুড়িল বিশ্বরোড","","t"],
+["সাভার পরিবহন","savar poribohon|savar paribahan","সাভার, হেমায়েতপুর, আমিনবাজার, গাবতলী, সায়েদাবাদ","","t"],
+["রংধনু","rongdhonu|rangdhanu","সাভার, সিআরপি, নবীনগর, বিশমাইল, আব্দুল্লাহপুর","","t"],
+["শতাব্দী","shatabdi|shotabdi","মতিঝিল, পল্টন, প্রেস ক্লাব, শাহবাগ, মিরপুর-১২","","t"],
+["মেশকাত","meshkat","গাবতলী, টেকনিক্যাল, শ্যামলী, আসাদগেট, কাঁচপুর","","t"],
+["রাজধানী এক্সপ্রেস","rajdhani express","মোহাম্মদপুর, আসাদগেট, সায়েন্স ল্যাব, শাহবাগ, কাঁচপুর","","t"],
+["রাজধানী সুপার","rajdhani super|rajdhani","মিরপুর-১, মিরপুর-১০, কালশী, বনানী, যাত্রাবাড়ী","","t"],
+["মিরপুর সুপার লিংক","mirpur super link|super link","মিরপুর-১, মিরপুর-১০, কাজীপাড়া, শেওড়াপাড়া, সায়েদাবাদ","","t"],
+["নিউ ভিশন","new vision|nu vision","মিরপুর ডিওএইচএস, মিরপুর-১২, মিরপুর-১১, মিরপুর-১০, সদরঘাট","","t"],
+["মৈত্রী","moitri|moitree","মোহাম্মদপুর, শংকর, জিগাতলা, সিটি কলেজ, আব্দুল্লাহপুর","","t"],
+["পল্লবী সুপার","pallabi|pollobi","মিরপুর-১২, মিরপুর-১১, মিরপুর-১০, মিরপুর-২, মতিঝিল","","t"],
+["আলিফ (মিরপুর)","alif","মিরপুর-১৪, মিরপুর-১০, কাজীপাড়া, শেওড়াপাড়া, বনশ্রী","","t"],
+["আলিফ (মোহাম্মদপুর)","alif","মোহাম্মদপুর, আসাদগেট, শ্যামলী, টেকনিক্যাল, বনশ্রী","","t"],
+["বৈশাখী","boishakhi|baishakhi","সাভার, হেমায়েতপুর, গাবতলী, টেকনিক্যাল, নতুন বাজার","","t"],
+["ছায়ানীড়","chayanir|chhayanir","মোহাম্মদপুর, বসিলা, ঢাকা উদ্যান, গাবতলী, নবীনগর","","t"],
+["স্মার্ট সিটি বাস","smart city","আব্দুল্লাহপুর, হাউজ বিল্ডিং, আজমপুর, জসীমউদ্দীন, মতিঝিল","","t"],
+["রূপালী","rupali","মিরপুর-১, মিরপুর-১০, শেওড়াপাড়া, আগারগাঁও, কমলাপুর","","t"],
+["তুরাগ","turag","যাত্রাবাড়ী, সায়েদাবাদ, মানিকনগর, মুগদাপাড়া, টঙ্গী","","t"],
+["গ্রেট তুরাগ","great turag","চিটাগাং রোড, কাঁচপুর, সাইনবোর্ড, যাত্রাবাড়ী, টঙ্গী","","t"],
+["স্বাধীন","shadhin|sadhin","মিরপুর-১৪, মিরপুর-১০, কাজীপাড়া, শেওড়াপাড়া, যাত্রাবাড়ী","","t"],
+["তেতুলিয়া","tetulia|tetuliya","মিরপুর-১২, মিরপুর-১১, মিরপুর-১০, মিরপুর-২, সদরঘাট","","t"],
+["মিডলাইন","midline","মোহাম্মদপুর, শংকর, ধানমন্ডি ১৫, জিগাতলা, সায়েদাবাদ","","t"],
+["তরঙ্গ প্লাস","toronggo|taranga","মোহাম্মদপুর, আসাদগেট, কলাবাগান, সায়েন্স ল্যাব, সায়েদাবাদ","","t"],
+["অছিম","achim|osim","গাবতলী, টেকনিক্যাল, শ্যামলী, আসাদগেট, ডেমরা স্টাফ কোয়ার্টার","","t"],
+["মঞ্জিল এক্সপ্রেস","manjil|monjil","কাঁচপুর, চিটাগাং রোড, সাইনবোর্ড, যাত্রাবাড়ী, গাবতলী","","t"],
+["বোরাক","borak|burak","চিটাগাং রোড, সাইনবোর্ড, যাত্রাবাড়ী, মতিঝিল, মোহাম্মদপুর","","t"],
+["দীপন","dipon|deepan","চিটাগাং রোড, সাইনবোর্ড, যাত্রাবাড়ী, সায়েদাবাদ, মিরপুর-১","","t"],
+["চ্যাম্পিয়ন","champion","মিরপুর-১০, মিরপুর-২, মিরপুর-১, টেকনিক্যাল, সদরঘাট","","t"],
+["কিরণমালা","kironmala|kiranmala","গাবতলী, টেকনিক্যাল, মিরপুর-১, মিরপুর-১০, গুলিস্তান","","t"],
+["রজনীগন্ধা","rojonigondha|rajanigandha","মোহাম্মদপুর, শংকর, ধানমন্ডি, সায়েন্স ল্যাব, সাইনবোর্ড","","t"],
+["মেঘালয়","meghaloy|meghla","চিটাগাং রোড, সাইনবোর্ড, যাত্রাবাড়ী, সায়েদাবাদ, গাবতলী","","t"],
+["এয়ারপোর্ট বঙ্গবন্ধু এভিনিউ","abb|airport bangabandhu","আব্দুল্লাহপুর, হাউজ বিল্ডিং, আজমপুর, এয়ারপোর্ট, গুলিস্তান","","t"],
+["এফটিসিএল","ftcl","মোহাম্মদপুর, আসাদগেট, ফার্মগেট, মহাখালী, আব্দুল্লাহপুর","","t"],
+["শুভযাত্রা","shuvojatra|suvojatri","মিরপুর-১২, মিরপুর-১১, মিরপুর-১০, কাজীপাড়া, সদরঘাট","","t"],
+["স্বজন","shojon|swajan","মোহাম্মদপুর, শংকর, জিগাতলা, সায়েন্স ল্যাব, চিটাগাং রোড","","t"],
+["নূর-ই-মক্কা","nur e makka|noor e makkah","গাবতলী, টেকনিক্যাল, মিরপুর-১, মিরপুর-১০, কুড়িল বিশ্বরোড","","t"],
+["উৎসব","utsob|utsab","গুলিস্তান, যাত্রাবাড়ী, সাইনবোর্ড, মৌচাক (সিদ্ধিরগঞ্জ), নারায়ণগঞ্জ","","t"],
+["বন্ধন","bondhon|bandhan","গুলিস্তান, যাত্রাবাড়ী, সাইনবোর্ড, চিটাগাং রোড, নারায়ণগঞ্জ","","t"],
+["মালঞ্চ","malancha|malonco","মোহাম্মদপুর, শংকর, জিগাতলা, সিটি কলেজ, গুলিস্তান","","t"],
+["আশুলিয়া ক্লাসিক","ashulia classic","আশুলিয়া, জিরাবো, বিশমাইল, নবীনগর, মহাখালী","","t"]
+];
+var SRCN={u:"আপনার দেওয়া তথ্য",w:"অনলাইন বাস ডিরেক্টরি",t:"অনলাইন ডিরেক্টরি (মাঝের সব স্টপ নেই)",n:"খবর (২০২৪)"};
+
+/* ---------- বাস কোম্পানির স্টপ চার্টের নামের সাথে মেলানো ---------- */
+var BX={"কলেজ গেট":"কলেজ গেট (শ্যামলী)","দিয়াবাড়ী (উত্তরা)":"দিয়াবাড়ী (উত্তরা)"};
+var FZB={};FZ.forEach(function(f){[f.s,"b:"+f.b].forEach(function(z){(FZB[z]=FZB[z]||[]).push(f.k)})});
+function cnt(k){return(IX[k]?IX[k].length:0)+(BIX[k]?BIX[k].length:0)}
+function sk2key(n){if(BX[n])return BX[n];if(IX[n])return n;if(IX[key(n)])return key(n);var c=FZB["b:"+bnN(base(n))];if(!c)return null;
+return c.slice().sort(function(a,b){return IX[b].length-IX[a].length})[0]}
+var BIX={},XS=[];
+BUS.forEach(function(b,i){b.st=b[2].split(/\s*,\s*/);b.k=[];b.st.forEach(function(n){var k=sk2key(n)||n;if(!IX[k]&&!BIX[k])XS.push(k);b.k.push(k);var a=BIX[k]=BIX[k]||[];if(a.indexOf(i)<0)a.push(i)})});
+XS.forEach(function(k){var v={},b=bnN(base(k)),s=skel(k);v.k=k;v.b=b;v.s=s;FZ.push(v);var p=k.replace(/\s*\(.*?\)\s*/g,"");if(p!=k)FZ.push({k:k,b:bnN(base(p)),s:skel(p)})});
+var ALLS=KEYS.concat(XS);
+function busFor(A,B){var out=[];(BIX[A]||[]).forEach(function(i){if((BIX[B]||[]).indexOf(i)>=0)out.push(i)});return out}
+function bname(i){return BUS[i][0]}
+/* কোম্পানির নাম চেনা */
+var BAL=[];BUS.forEach(function(b,i){var nm=b[0].replace(/\s*\(.*?\)\s*/g,""),amb=!!(sk2key(nm)||XS.indexOf(nm)>=0);
+[b[0],nm].concat(b[1].split("|")).forEach(function(a){var n=norm(a);if(n.length>=3)BAL.push([n,i,amb,a.toLowerCase().replace(/[()]/g,"").trim()])})});
+function findBuses(raw){var t=norm(raw),bw=/পরিবহ|poribo|paribah|poriba|বাস|bus|কোম্পানি|company/.test(t),bst=[],bl=0;
+BAL.forEach(function(a){if(a[2]&&!bw&&a[0].indexOf("পরিবহন")<0&&a[0].indexOf("poribo")<0&&a[0].indexOf("paribah")<0)return;
+var hit=/[a-z]/.test(a[0])?(new RegExp("(^|[^a-z0-9])"+a[3].replace(/\s+/g,"\\s*")+"($|[^a-z0-9])").test(raw.toLowerCase())||(a[0].length>=8&&mt(t,a[0])>=0)):t.indexOf(a[0])>=0;
+if(a[0].length>=bl&&hit){if(a[0].length>bl){bst=[];bl=a[0].length}if(bst.indexOf(a[1])<0)bst.push(a[1])}});return bst}
+function findBus(raw){var b=findBuses(raw);return b.length?b[0]:-1}
+function busLine(i){var b=BUS[i];return b.st[0]+" → "+b.st.slice(1,-1).join(" → ")+(b.st.length>2?" → ":"")+b.st[b.st.length-1]}
+function busText(i){var b=BUS[i];return "🚌 "+b[0]+": "+busLine(i)+"। "+(b[3]?b[3]+" ":"")+"(তথ্য: "+b[4].split("").map(function(c){return SRCN[c]}).join(" + ")+"। ভাড়া উঠার আগে কন্ডাক্টরের সাথে মিলিয়ে নিন।)"}
+/* টাইপ করলেই সাজেশন */
+function subseq(a,b){var j=0;for(var i=0;i<b.length&&j<a.length;i++)if(b[i]==a[j])j++;return j==a.length}
+function suggest(q,lim,all){q=(q||"").trim();if(!q)return[];var qb=bnN(base(q)),qs=skel(q),sc={};
+FZ.forEach(function(f){if(!all&&!IX[f.k])return;var v=0;
+if(qb&&f.b.indexOf(qb)==0)v=100;else if(qb.length>=2&&f.b.indexOf(qb)>0)v=80;
+else if(qs.length>=2&&f.s.indexOf(qs)==0)v=70;
+else if(qs.length>=2&&f.s[0]==qs[0]&&subseq(qs,f.s))v=55;
+else if(qs.length>=3&&lev(qs,f.s.substr(0,qs.length))<=1)v=45;
+if(v&&(!sc[f.k]||v>sc[f.k]))sc[f.k]=v});
+var bb=best(q);if(bb&&(all||IX[bb.k])&&!(sc[bb.k]>=60))sc[bb.k]=60;
+return Object.keys(sc).sort(function(a,b){return sc[b]-sc[a]||cnt(b)-cnt(a)}).slice(0,lim)}
+function attachSG(inp,pick,all){var host=inp.closest(".fld")||inp.parentNode,box=document.createElement("div"),cur=-1,items=[];box.className="sg";box.hidden=true;host.appendChild(box);
+function close(){box.hidden=true;cur=-1}
+function draw(){var q=inp.value.trim();items=suggest(q,7,all);if(!items.length||items[0]==q){close();return}
+var ex=items.some(function(k){return k==q});box.innerHTML=(ex?"":'<p class="sgh">এটা নাকি?</p>')+items.map(function(k,i){var n=IX[k]?IX[k].length:0,m=BIX[k]?BIX[k].length:0;
+return '<button type="button" data-i="'+i+'"'+(i==cur?' class="on"':'')+'><b>'+esc(k)+'</b><small>'+(n?bn(n)+' রুট':'')+(n&&m?' · ':'')+(m?bn(m)+' কোম্পানি':'')+'</small></button>'}).join("");box.hidden=false}
+function choose(i){var k=items[i];if(k==null)return;inp.value=k;close();pick&&pick(k)}
+inp.addEventListener("input",function(){cur=-1;draw()});inp.addEventListener("focus",function(){if(inp.value.trim())draw()});
+inp.addEventListener("blur",function(){setTimeout(close,150)});
+inp.addEventListener("keydown",function(e){if(box.hidden)return;if(e.key=="ArrowDown"||e.key=="ArrowUp"){e.preventDefault();cur=(cur+(e.key=="ArrowDown"?1:items.length-1))%items.length;draw()}
+else if(e.key=="Enter"&&cur>=0){e.preventDefault();e.stopImmediatePropagation();choose(cur)}else if(e.key=="Escape")close()},true);
+box.addEventListener("mousedown",function(e){e.preventDefault()});
+box.addEventListener("click",function(e){var b=e.target.closest("button");if(b)choose(+b.getAttribute("data-i"))})}
+attachSG(FA,function(){search();if(!FB.value.trim())FB.focus()});
+attachSG(FB,function(){search()});
+/* ভাড়ার ফলাফলের নিচে কোম্পানির বাস */
+function rAny(t){t=(t||"").trim();if(!t)return null;if(IX[t]||BIX[t])return t;var k=sk2key(t);if(k&&(IX[k]||BIX[k]))return k;var m=best(t);return m?m.k:null}
+var resolveA=resolve;resolve=function(t){var r=resolveA(t);return r&&IX[r]?r:null};
+document.addEventListener("click",function(e){var b=e.target.closest("[data-b]");if(b){e.preventDefault();openBus(+b.getAttribute("data-b"))}});
+/* ---------- বাস কোম্পানির তালিকা ---------- */
+var BL=$("bl"),BQ=$("bq");
+function busCard(i){var b=BUS[i];return '<details class="ro bo" id="bus'+i+'"><summary><span class="no">🚌</span><span class="rt">'+esc(b[0])+'</span><small>'+esc(b.st[0])+' ↔ '+esc(b.st[b.st.length-1])+' · '+bn(b.st.length)+(b[4]=="t"?'+':'')+' স্টপ</small></summary><div class="bst">'+
+b.st.map(function(n,j){var k=b.k[j];return '<span'+(IX[k]?' class="ok"':'')+'>'+esc(n)+'</span>'}).join('<i>›</i>')+'</div>'+(b[3]?'<p class="rx">'+esc(b[3])+'</p>':'')+'<p class="rx src">তথ্য: '+b[4].split("").map(function(c){return SRCN[c]}).join(" + ")+(b[4]=="t"?' · শুধু প্রধান কয়েকটা স্টপ':'')+'</p></details>'}
+function renderBus(){var q=BQ.value.trim(),list=[];
+if(!q)list=BUS.map(function(b,i){return i});
+else{var bi=findBus(q+" bus");var k=rAny(q),ks=suggest(q,3,true);BUS.forEach(function(b,i){if(i==bi||norm(b[0]+b[1]).indexOf(norm(q))>=0||ks.some(function(x){return b.k.indexOf(x)>=0}))list.push(i)})}
+BL.innerHTML=list.map(busCard).join("")||'<p class="emp">এই নামে কোনো বাস বা স্টপ পাইনি।</p>';$("bc").textContent=bn(list.length)+"টা বাস"+(q?" পাওয়া গেছে":" কোম্পানি")}
+BQ.oninput=renderBus;
+function openBus(i){if(BQ.value){BQ.value="";renderBus()}var d=$("bus"+i);if(d){d.open=true;d.scrollIntoView({behavior:"smooth",block:"start"})}}
+/* ---------- সব স্টপ ---------- */
+var SL=$("sl"),SQ=$("sq"),SALL=0;
+function stopRow(k){var n=IX[k]?IX[k].length:0,m=BIX[k]?BIX[k].length:0;return '<details class="ro so" data-k="'+esc(k)+'"><summary><span class="no">📍</span><span class="rt">'+esc(k)+'</span><small>'+(n?bn(n)+'টা সরকারি রুট':'সরকারি চার্টে নেই')+(m?' · '+bn(m)+'টা কোম্পানির বাস':'')+'</small></summary><div class="sbody"></div></details>'}
+function stopBody(k){var h="";if(IX[k]){h+='<p class="sh">সরকারি রুট (ভাড়া চার্টে আছে)</p><div class="sr">';var seen={};IX[k].forEach(function(x){var r=RT[x[0]];if(seen[r[0]])return;seen[r[0]]=1;h+='<button type="button" class="lk" data-r="'+esc(r[0])+'"><b>'+esc(r[0])+'</b> '+esc(r[1])+' ↔ '+esc(r[2])+'</button>'});h+='</div>'}
+if(BIX[k]){h+='<p class="sh">কোম্পানির বাস</p><div class="sr">'+BIX[k].map(function(i){var b=BUS[i];return '<button type="button" data-b="'+i+'"><b>'+esc(b[0])+'</b> '+esc(b.st[0])+' ↔ '+esc(b.st[b.st.length-1])+'</button>'}).join("")+'</div>'}
+var sib=ALLS.filter(function(x){return x!=k&&x.split(/[\s\-(]/)[0]==k.split(/[\s\-(]/)[0]&&k.split(/[\s\-(]/)[0].length>2});
+if(sib.length)h+='<p class="sh">একই নামে আরও জায়গা</p><div class="sr">'+sib.map(function(x){return '<button type="button" data-s="'+esc(x)+'">'+esc(x)+'</button>'}).join("")+'</div>';
+return h}
+function renderStops(){var q=SQ.value.trim(),list;
+if(q)list=suggest(q,40,true);else{list=ALLS.slice().sort(function(a,b){return cnt(b)-cnt(a)});if(!SALL)list=list.slice(0,24)}
+if(q){var w=q.split(/\s+/)[0];var bb=bnN(base(w));if(bb.length>=3)ALLS.forEach(function(x){if(list.indexOf(x)<0&&bnN(base(x)).indexOf(bb)==0)list.push(x)})}
+SL.innerHTML=list.map(stopRow).join("")||'<p class="emp">এই নামে কোনো স্টপ পাইনি।</p>';
+$("scn").textContent=q?bn(list.length)+"টা স্টপ মিলেছে":(SALL?"সব "+bn(ALLS.length)+"টা স্টপ, বেশি বাস যায় এমনগুলো আগে":"সবচেয়ে বেশি বাস যায় এমন "+bn(list.length)+"টা স্টপ");$("sall").hidden=!!q||!!SALL}
+SL.addEventListener("toggle",function(e){var d=e.target;if(d.open&&d.classList.contains("so")){var b=d.querySelector(".sbody");if(!b.innerHTML)b.innerHTML=stopBody(d.getAttribute("data-k"))}},true);
+SL.addEventListener("click",function(e){var l=e.target.closest(".lk");if(l){openRoute(l.getAttribute("data-r"));return}var s=e.target.closest("[data-s]");if(s){SQ.value=s.getAttribute("data-s");renderStops();var f=SL.querySelector("details");if(f)f.open=true}});
+SQ.oninput=renderStops;$("sall").onclick=function(){SALL=1;renderStops()};
+$("sn").textContent=bn(ALLS.length)+"টা";
+/* ---------- চ্যাট বট: আরও প্রশ্ন বোঝা ---------- */
+var KON=/(কোন|কোনো|kon|kun|কি কি|ki ki)\s*(কোন\s*)?(বাস|bus|গাড়ি|gari)|কোথায় যায়|kothay jay|kothai jai/i;
+var STW=/(দিয়ে|দিয়া|diye|dia|diya|hoye|হয়ে|হইয়া|কোন|কোনো|kon|kun|কোথায়|kothay|kothai|যায়|যাবে|jay|jai|jabe|গুলো|gulo|বাস|bus|গাড়ি|gari|কি|ki|কী|থামে|thame|stop|স্টপ)/gi;
+function oneStop(k){var h="",rs=[],seen={};(IX[k]||[]).forEach(function(x){var r=RT[x[0]];if(!seen[r[0]]){seen[r[0]]=1;rs.push(r[0]+" ("+r[1]+" ↔ "+r[2]+")")}});
+if(rs.length)h+=k+" দিয়ে "+bn(rs.length)+"টা সরকারি রুটের বাস যায়: "+rs.slice(0,6).join(", ")+(rs.length>6?" …":"")+"।";else h+=k+" সরকারি ভাড়ার চার্টে নেই।";
+var bs=BIX[k]||[];if(bs.length)h+="\n🚌 কোম্পানির বাস: "+bs.slice(0,10).map(bname).join(", ")+(bs.length>10?" …":"")+"।";
+return h+"\nকোথায় যাবেন লিখলে ভাড়াও বলে দেব।"}
+var answerA=answer;answer=function(raw){var t=norm(raw),bb=findBuses(raw);if(bb.length)return bb.slice(0,3).map(busText).join("\n\n");
+if(KON.test(raw)&&!SEP.test(raw)){var c1=best(raw.replace(STW," "));if(c1)return oneStop(c1.k)}
+var m=pair(raw);
+if(!m.length&&/ছাত্র|chatro|chhatro|student/.test(t))return "ছাত্র ভাড়া: কাছের পথে ১০, মাঝারি পথে ২০, সর্বোচ্চ ৩০ টাকা। ঢাকার ভিতরে ৩০ টাকার বেশি না। আইডি কার্ড বা ইউনিফর্ম সাথে রাখুন। কোথা থেকে কোথায় যাবেন লিখলে ঠিক কত সেটা বলে দেব।";
+if(m.length==2&&(!IX[m[0]]||!IX[m[1]])){var bs=busFor(m[0],m[1]);return m[0]+" থেকে "+m[1]+": এই পথের সরকারি ভাড়া চার্টে নেই।"+(bs.length?" 🚌 যে বাস যায় বলে জানা: "+bs.map(bname).join(", ")+"। ভাড়া কন্ডাক্টরের সাথে মিলিয়ে নিন।":" কোনো কোম্পানির বাসের তথ্যও পাইনি।")}
+if(m.length==1&&!IX[m[0]])return oneStop(m[0]);
+var a=answerA(raw);
+if(m.length==2){var b2=busFor(m[0],m[1]);if(b2.length)a+=" 🚌 এই পথে যে কোম্পানির বাস যায় বলে জানা: "+b2.slice(0,6).map(bname).join(", ")+(b2.length>6?" …":"")+"।"}
+else if(m.length==1&&BIX[m[0]])a+=" 🚌 কোম্পানির বাস: "+BIX[m[0]].slice(0,8).map(bname).join(", ")+(BIX[m[0]].length>8?" …":"")+"।";
+return a};
+/* ভাসমান বট */
+(function(){var bot=$("bot"),fab=$("fab");function tog(o){o=o==null?!bot.classList.contains("open"):o;bot.classList.toggle("open",o);fab.classList.toggle("x",o);$("scrim").hidden=!o;fab.setAttribute("aria-expanded",o);if(o){setTimeout(function(){cm.scrollTop=cm.scrollHeight},30)}}
+fab.onclick=function(){tog()};$("cx").onclick=function(){tog(false)};$("scrim").onclick=function(){tog(false)};
+document.querySelectorAll('a[href="#bot"]').forEach(function(a){a.onclick=function(e){e.preventDefault();tog(true)}});
+document.addEventListener("keydown",function(e){if(e.key=="Escape")tog(false)});
+var cc=$("cc");cc.innerHTML="";["গাজীপুর থেকে গুলিস্তান","মিরপুর ১০ থেকে মতিঝিল","গাজীপুর পরিবহন কোথায় যায়","ছাত্র ভাড়া কত?"].forEach(function(x){var b=document.createElement("button");b.textContent=x;b.onclick=function(){send(x)};cc.appendChild(b)})})();
+renderBus();renderStops();
+
+/* ---------- কাছাকাছি স্টপ ---------- */
+var NG=[["গুলিস্তান","ফুলবাড়িয়া","গোলাপশাহ মাজার","জিপিও","পল্টন"],["নিউমার্কেট","নীলক্ষেত","আজিমপুর","ঢাকেশ্বরী","সায়েন্সল্যাব"],["গাজীপুর চৌরাস্তা","গাজীপুর","জয়দেবপুর","শিববাড়ী"],["মতিঝিল","শাপলা চত্বর","দৈনিক বাংলা"],["এয়ারপোর্ট","কাওলা"]];
+var NGB=NG.concat([["গাজীপুর চৌরাস্তা","গাজীপুর","জয়দেবপুর","শিববাড়ী","শিমুলতলী"]]);NG=NG.filter(function(g){return g[0]!="গাজীপুর চৌরাস্তা"});
+function nearB(k){var o=[];NGB.forEach(function(g){if(g.indexOf(k)>=0)g.forEach(function(x){if(x!=k&&o.indexOf(x)<0&&(IX[x]||BIX[x]))o.push(x)})});return o}
+function near(k){var o=[];NG.forEach(function(g){if(g.indexOf(k)>=0)g.forEach(function(x){if(x!=k&&o.indexOf(x)<0&&(IX[x]||BIX[x]))o.push(x)})});return o}
+function nearDirect(A,B){var out=[];[A].concat(near(A)).forEach(function(a){[B].concat(near(B)).forEach(function(b){if(a==A&&b==B||!IX[a]||!IX[b]||a==b)return;var d=direct(a,b);if(d.length)out.push({a:a,b:b,o:d[0]})})});
+out.sort(function(x,y){return(x.a!=A)+(x.b!=B)-((y.a!=A)+(y.b!=B))||x.o.f-y.o.f});var sr={};return out.filter(function(x){if(sr[x.o.r[0]])return 0;return sr[x.o.r[0]]=1}).slice(0,2)}
+/* কোন কোম্পানির বাস যায়, কোন দিকের বাসে উঠবেন */
+function busTrip(A,B){var res=[],seen={};function add(a,b,nr){busFor(a,b).forEach(function(i){if(seen[i])return;seen[i]=1;var k=BUS[i].k,ia=k.indexOf(a),ib=k.indexOf(b);res.push({i:i,a:a,b:b,nr:nr,to:ia<ib?BUS[i].st[BUS[i].st.length-1]:BUS[i].st[0]})})}
+add(A,B,0);[A].concat(nearB(A)).forEach(function(a){[B].concat(nearB(B)).forEach(function(b){if(a!=b)add(a,b,1)})});return res}
+function busHTML(A,B){var t=busTrip(A,B);if(!t.length)return "";var ex=t.filter(function(x){return!x.nr}),u=(ex.length?ex:t).slice(0,3);
+return '<p class="bl1">🚌 '+u.map(function(x){return '<b>'+esc(bname(x.i).replace(/\s*\(.*?\)\s*/g,""))+'</b>'}).join(", ")+' বাসে যেতে পারেন · '+esc(u[0].to)+'-এর দিকের বাসে উঠুন</p>'}
+function stopHTML(k){var rs=IX[k]?IX[k].length:0,bs=(BIX[k]||[]).slice(0,3);
+return '<div class="sum"><b>'+esc(k)+'</b> থেকে '+(rs?bn(rs)+'টা রুটের বাস চলে':'বাস চলে')+'। এখন কোথায় নামবেন লিখুন।</div>'+(bs.length?'<p class="bl1">🚌 যেমন: '+bs.map(function(i){return '<b>'+esc(bname(i).replace(/\s*\(.*?\)\s*/g,""))+'</b>'}).join(", ")+'</p>':'')}
+/* হিসাব আর কন্ডাক্টরের ভাড়া মেলানো */
+function calcHTML(){return '<div class="calc2"><b>🧮 খরচের হিসাব</b><div class="cg"><label>কয়জন<input id="cn" inputmode="numeric" value="১"></label><label>মাসে কত দিন<input id="cd" inputmode="numeric" placeholder="০"></label></div>'+
+'<div class="cg"><label class="ck"><input type="checkbox" id="crt"> যাওয়া-আসা</label><label class="ck"><input type="checkbox" id="cst"> ছাত্র</label></div><p id="cout"></p>'+
+'<b>🧾 কন্ডাক্টর কত চাইল?</b><input id="cask" inputmode="numeric" placeholder="টাকার পরিমাণ লিখুন"><p id="caout"></p></div>'}
+function num(id){var v=parseInt(en($(id).value||""),10);return isNaN(v)?0:v}
+function calcRun(){if(!LAST||!$("cout"))return;var st=$("cst").checked,one=st?LAST.s:LAST.f,n=Math.max(1,num("cn")),tr=$("crt").checked?2:1,t=one*n*tr,d=num("cd");
+$("cout").innerHTML=bn(n)+" জন × "+bn(one)+"৳"+(tr==2?" × যাওয়া-আসা":"")+" = <b>"+bn(t)+" টাকা</b>"+(d?" · মাসে "+bn(d)+" দিনে <b>"+bn(t*d)+" টাকা</b>":"");
+var a=num("cask"),ok=st?LAST.s:Math.max(LAST.f,LAST.t?LAST.f:rd(LAST.f));
+$("caout").innerHTML=!a?"":a<=ok?'<span class="good">✅ ঠিক আছে, চার্টের ভাড়ার মধ্যেই।</span>':'<span class="bad">⚠️ '+bn(a-ok)+' টাকা বেশি চাইছে। '+(st?'ছাত্র ভাড়া':'সরকারি ভাড়া')+' '+bn(ok)+' টাকা। ভদ্রভাবে চার্ট দেখান।</span>'}
+document.addEventListener("input",function(e){if(e.target.closest&&e.target.closest(".calc2"))calcRun()});
+document.addEventListener("change",function(e){if(e.target.closest&&e.target.closest(".calc2"))calcRun()});
+/* সাম্প্রতিক খোঁজ */
+function recGet(){try{return JSON.parse(localStorage.getItem("bus-recent")||"[]")}catch(e){return[]}}
+function recSave(A,B){var r=recGet().filter(function(x){return x!=A+"~"+B});r.unshift(A+"~"+B);r=r.slice(0,6);try{localStorage.setItem("bus-recent",JSON.stringify(r))}catch(e){}recDraw()}
+function recDraw(){var r=recGet().filter(function(x){var p=x.split("~");return(IX[p[0]]||BIX[p[0]])&&(IX[p[1]]||BIX[p[1]])}),el=$("recent");if(!el)return;
+el.innerHTML=r.length?'<small>🕘 সাম্প্রতিক</small>'+r.map(function(x){var p=x.split("~");return '<button type="button" data-a="'+esc(p[0])+'" data-c="'+esc(p[1])+'">'+esc(p[0])+' → '+esc(p[1])+'</button>'}).join("")+'<button type="button" class="clr" id="rclr">মুছুন</button>':"";el.hidden=!r.length}
+/* ভাড়া খোঁজার নতুন ফলাফল */
+var search0=search;search=function(p){var fa=FA.value.trim(),fb=FB.value.trim(),box=$("res");
+if(fa&&!fb||!fa&&fb){var k=rAny(fa||fb);search0(p);if(k){box.innerHTML=stopHTML(k);(fa?FA:FB).value=k}return}
+search0(p);var A=rAny(FA.value),B=rAny(FB.value);if(!A||!B||A==B)return;var ch=IX[A]&&IX[B],h="";
+if(!ch){FA.value=A;FB.value=B;h='<p class="emp">"'+esc(!IX[A]?A:B)+'" স্টপ সরকারি ভাড়ার চার্টে নেই, তাই সরকারি ভাড়া দেখাতে পারছি না। নিচে কোন বাস যায় দেখুন।</p>'}
+var bh=busHTML(A,B),nh="";
+if(ch&&!direct(A,B).length){var nd=nearDirect(A,B);if(nd.length)nh='<div class="sum near">💡 <b>'+esc(A)+' থেকে '+esc(B)+'</b> সরাসরি বাস চার্টে নেই, কিন্তু পাশের স্টপ পর্যন্ত সরাসরি বাস আছে:</div>'+nd.map(function(x){return '<p class="nl">📍 '+esc(x.a)+' → '+esc(x.b)+(x.b!=B?' ('+esc(B)+'-এর পাশেই)':'')+(x.a!=A?' ('+esc(A)+'-এর পাশেই)':'')+'</p>'+rcard(x.o)}).join("")+'<div class="sum">অথবা বাস বদলে যেতে পারেন:</div>'}
+if(!ch)box.innerHTML=h+bh;
+else{var f=box.firstElementChild;if(nh||!f||!f.classList.contains("sum"))box.insertAdjacentHTML("afterbegin",bh+nh);else f.insertAdjacentHTML("afterend",bh)}
+(function(){var cs=box.querySelectorAll(".rc");if(cs.length<2)return;var f=cs[0],el=f.nextElementSibling;while(el){var nx=el.nextElementSibling;el.remove();el=nx}
+var nd=direct(A,B).length;if(nd>1)f.insertAdjacentHTML("afterend",'<p class="more1">আরও '+bn(nd-1)+'টা রুটেও এই পথে বাস যায়।</p>')})();
+(function(){var nr=box.querySelector(".near"),nl=box.querySelector(".nl");if(nr&&nl){var x=nearDirect(A,B)[0];nr.innerHTML='সরাসরি বাস চার্টে নেই, তবে '+(x.b!=B?esc(B)+'-এর পাশেই <b>'+esc(x.b)+'</b>':'<b>'+esc(x.a)+'</b> থেকে')+' পর্যন্ত সরাসরি বাস আছে।';nl.remove()}
+var bl=box.querySelector(".bl1"),c=box.querySelector(".rc");if(bl&&c)c.insertAdjacentElement("afterend",bl)})();
+if(LAST&&ch){var d0=direct(A,B);LAST.s=d0.length?stuO(d0[0]):(function(){var t=transfer(A,B)[0];return t?stu(t.f1)+stu(t.f2):LAST.f})();}};
+/* রুটের যেকোনো স্টপ থেকে ভাড়া */
+var RID={};RT.forEach(function(r){RID["r"+(r[6]?"g":"")+rn(r[0])]=r});
+function fromRows(r,i){var h="";r[3].forEach(function(n,j){h+='<div'+(j==i?' class="cur"':'')+'>'+esc(n)+'<span>'+(j==i?'এখান থেকে উঠবেন':bn(kmOf(r,i,j).toFixed(1))+' কিমি · '+bn(fare(r,i,j))+'৳')+'</span></div>'});return h}
+RL.addEventListener("toggle",function(e){var d=e.target,r=RID[d.id];if(!d.open||!r||d.querySelector(".from"))return;
+var sel='<label class="from">কোথা থেকে উঠবেন? <select>'+r[3].map(function(n,j){return '<option value="'+j+'">'+esc(n)+'</option>'}).join("")+'</select></label>';d.querySelector(".line").insertAdjacentHTML("beforebegin",sel);
+d.querySelector(".from select").onchange=function(){d.querySelector(".line").innerHTML=fromRows(r,+this.value)}},true);
+/* ভয়েস দিয়ে প্রশ্ন */
+(function(){var SR=window.SpeechRecognition||window.webkitSpeechRecognition,m=$("mic");if(!SR||!m)return;m.hidden=false;var rec=null;
+m.onclick=function(){if(rec){rec.stop();return}rec=new SR();rec.lang="bn-BD";rec.interimResults=false;m.classList.add("rec");ci.placeholder="বলুন, শুনছি…";
+rec.onresult=function(e){var t=e.results[0][0].transcript;if(t)send(t)};rec.onend=function(){rec=null;m.classList.remove("rec");ci.placeholder="যেমন: গাজীপুর থেকে মহাখালী কত?"};rec.onerror=rec.onend;try{rec.start()}catch(x){rec.onend()}}})();
+/* লেখা বড়-ছোট */
+(function(){var Z=[1,1.12,1.25],i=0,b=$("fs");try{i=+localStorage.getItem("bus-zoom")||0}catch(e){}
+function ap(){var z=Z[i%3];document.querySelector("main").style.zoom=z;$("bot").style.zoom=z;b.textContent=i%3==2?"অ−":"অ+";b.setAttribute("aria-label",i%3==2?"লেখা ছোট করুন":"লেখা বড় করুন")}
+b.onclick=function(){i=(i+1)%3;try{localStorage.setItem("bus-zoom",i)}catch(e){}ap()};ap()})();
+/* বটে কাছের স্টপের পরামর্শ */
+var answerB=answer;answer=function(raw){var a=answerB(raw);if(findBuses(raw).length)return a;var m=pair(raw);
+if(m.length==2&&IX[m[0]]&&IX[m[1]]&&!direct(m[0],m[1]).length){var nd=nearDirect(m[0],m[1]);if(nd.length){var x=nd[0];a="💡 "+x.a+" থেকে "+x.b+(x.b!=m[1]?" ("+m[1]+"-এর পাশেই)":"")+" সরাসরি বাস আছে: রুট "+x.o.r[0]+", ভাড়া "+bn(x.o.f)+" টাকা, ছাত্র "+bn(stuO(x.o))+" টাকা।\nঅথবা: "+a}
+var bt=busTrip(m[0],m[1]).filter(function(y){return y.nr});if(bt.length&&a.indexOf("🚌")<0)a+="\n🚌 আশপাশের স্টপ ধরে যে বাস যায়: "+bt.slice(0,6).map(function(y){return bname(y.i)}).join(", ")+"।"}
+return a};
+
+/* ---------- গাজীপুর থেকে ভেতরের পথ (আগের পেজের তথ্য) ---------- */
+function renderL(id,k){var a=NW.filter(function(x){return x[k]>=0}).sort(function(x,y){return x[k]-y[k]}),h="";a.forEach(function(x){h+="<div>"+x[0]+"</div>"});$(id).innerHTML=h}
+renderL("l1",2);renderL("l2",3);
+
+/* ---------- শুরু ---------- */
+$("nr").textContent=bn(RT.length);$("ns").textContent=bn(ALLS.length);$("nb").textContent=bn(BUS.length);
+renderRoutes();
+(function(){var h=decodeURIComponent((location.hash||"").slice(1)).split("~");if(h.length==2&&IX[h[0]]&&IX[h[1]]){FA.value=h[0];FB.value=h[1];search(false)}else search(false)})();
+(function(){var r=document.documentElement,b=$("th"),k="bus-theme",m=window.matchMedia("(prefers-color-scheme: dark)");
+function cur(){return r.getAttribute("data-theme")||(m.matches?"dark":"light")}function ico(){b.textContent=cur()=="dark"?"☀️":"🌙"}
+try{var v=localStorage.getItem(k);if(v)r.setAttribute("data-theme",v)}catch(e){}ico();
+b.onclick=function(){var n=cur()=="dark"?"light":"dark";r.setAttribute("data-theme",n);try{localStorage.setItem(k,n)}catch(e){}ico()}})();
+
+/* ================= নতুন অ্যাপ-ডিজাইন (v9) ================= */
+(function(){try{var m=document.querySelector("main");if(m)m.style.zoom="";$("bot").style.zoom=""}catch(e){}})();
+function ic(n){return '<svg class="ic"><use href="#i-'+n+'"/></svg>'}
+var BUSART='<svg viewBox="0 0 48 48" aria-hidden="true"><rect x="9" y="6" width="30" height="32" rx="8" fill="var(--ink)"/><rect x="13" y="11" width="22" height="12" rx="3" fill="var(--card)" opacity=".92"/><rect x="13" y="11" width="22" height="3.2" rx="1.6" fill="var(--acc)"/><circle cx="16.5" cy="30" r="2.4" fill="var(--acc)"/><circle cx="31.5" cy="30" r="2.4" fill="var(--acc)"/><rect x="20" y="28.5" width="8" height="3" rx="1.5" fill="var(--card)" opacity=".5"/><rect x="12" y="37" width="6" height="5" rx="2" fill="var(--ink)"/><rect x="30" y="37" width="6" height="5" rx="2" fill="var(--ink)"/></svg>';
+/* দুই স্টপের মাঝের স্টপগুলো (ক্রমে) */
+function seqIdx(i,j){var a=[],s=i<j?1:-1;for(var k=i;k!=j+s;k+=s)a.push(k);return a}
+function stopsLine(r,i,j){return seqIdx(i,j).map(function(k,n){return '<div>'+esc(r[3][k])+'<span>'+(n?bn(kmOf(r,i,k).toFixed(1))+' কিমি · '+bn(fare(r,i,k))+'৳':'উঠবেন')+'</span></div>'}).join("")}
+rcard=function(o){var r=o.r,up=o.j>o.i,n=Math.abs(o.j-o.i)+1;
+return '<div class="rc"><div class="rtop"><div class="rbus">'+BUSART+'</div><div class="rmain"><div class="rtag"><span class="no">'+r[0]+'</span>'+(r[6]?'<span class="tg2 w">আন্দাজ</span>':'<span class="tg2">সরাসরি বাস</span>')+'</div><span class="rt">'+esc(r[1])+' ↔ '+esc(r[2])+'</span></div><div class="rfare"><b>'+bn(o.f)+'৳</b><small>সাধারণ ভাড়া</small></div></div>'+
+'<div class="rmeta"><span class="st">'+ic("grad")+'ছাত্র '+bn(stuO(o))+'৳</span><span>'+ic("ruler")+bn(o.km.toFixed(1))+' কিমি</span><span>'+ic("pin")+bn(n)+'টা স্টপ</span></div>'+
+(r[6]?'<p class="rx wn">'+ic("info")+'<span>এই পথ সরকারি চার্টে নেই, দূরত্ব আন্দাজ করে হিসাব</span></p>':'')+
+'<p class="rx">'+ic("arrow")+'<span>'+(up?esc(r[2]):esc(r[1]))+'-এর দিকে যাওয়া বাসে উঠবেন'+(o.f>13&&rd(o.f)!=o.f?' · খুচরা মিলিয়ে প্রায় '+bn(rd(o.f))+'৳':'')+'</span></p>'+
+'<details class="stp"><summary>পথের '+bn(n)+'টা স্টপ দেখুন</summary><div class="line">'+stopsLine(r,o.i,o.j)+'</div></details>'+
+'<button class="lk" data-r="'+esc(r[0])+'">পুরো রুট দেখুন →</button></div>'};
+tcard=function(o){return '<div class="rc tr"><div class="rtop"><div class="rbus">'+BUSART+'</div><div class="rmain"><div class="rtag"><span class="no">'+o.r1[0]+'</span><span class="ar">→</span><span class="no">'+o.r2[0]+'</span></div><span class="rt">'+esc(o.X)+'-এ বাস বদল</span></div><div class="rfare"><b>'+bn(o.f)+'৳</b><small>মোট ভাড়া</small></div></div>'+
+'<div class="rmeta"><span class="st">'+ic("grad")+'ছাত্র '+bn(stu(o.f1)+stu(o.f2))+'৳</span><span>'+ic("ruler")+bn(o.km.toFixed(1))+' কিমি</span></div>'+
+'<p class="rx">'+ic("arrow")+'<span>১ম বাস '+o.r1[0]+': '+esc(o.r1[3][o.i1])+' → '+esc(o.r1[3][o.j1])+' ('+bn(o.f1)+'৳)<br>২য় বাস '+o.r2[0]+': '+esc(o.r2[3][o.i2])+' → '+esc(o.r2[3][o.j2])+' ('+bn(o.f2)+'৳)</span></p></div>'};
+
+/* ---------- নকশা মানচিত্র ---------- */
+function mapSVG(seed){var s=seed||7;function R(){s=(s*9301+49297)%233280;return s/233280}
+var W=1000,H=700,h='<svg class="base" viewBox="0 0 1000 700" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="1000" height="700" fill="var(--map)"/>';
+for(var y=-20;y<H;y+=58){for(var x=-30+(y/58%2)*24;x<W;x+=74){var w=46+R()*20,hh=34+R()*14;h+='<rect x="'+(x+R()*6).toFixed(1)+'" y="'+(y+R()*6).toFixed(1)+'" width="'+w.toFixed(1)+'" height="'+hh.toFixed(1)+'" rx="5" fill="var(--blk)"/>'}}
+h+='<path d="M-20 560 C 120 520 180 640 330 610 S 560 700 640 660 S 820 600 1020 650 L1020 720 L-20 720z" fill="var(--water)"/>';
+h+='<path d="M720 120 c 40 -30 120 -20 130 30 s -60 80 -110 60 s -50 -60 -20 -90z" fill="var(--water)"/>';
+h+='<path d="M120 90 c 60 -20 130 10 120 60 s -90 50 -130 20 s -30 -60 10 -80z" fill="var(--park)"/><path d="M560 300 c 50 -14 90 14 80 50 s -70 34 -100 14 s -20 -52 20 -64z" fill="var(--park)"/><rect x="860" y="400" width="110" height="70" rx="16" fill="var(--park)"/>';
+var roads=["M-20 250 C 200 230 400 290 560 260 S 820 200 1020 230","M300 -20 C 320 160 280 360 340 520 S 420 640 400 720","M620 -20 C 600 140 660 300 640 420 S 600 560 620 720","M-20 420 C 180 400 420 440 640 420 S 860 380 1020 400","M80 -20 L 260 720","M900 -20 C 860 200 880 420 820 720","M-20 120 C 300 140 600 100 1020 90"];
+roads.forEach(function(d,i){h+='<path d="'+d+'" fill="none" stroke="var(--road2)" stroke-width="'+(i<4?22:14)+'" stroke-linecap="round"/><path d="'+d+'" fill="none" stroke="var(--road)" stroke-width="'+(i<4?16:9)+'" stroke-linecap="round"/>'});
+return h+'</svg>'}
+(function(){var he=$("hero");if(he)he.insertAdjacentHTML("afterbegin",mapSVG(11));var bm=$("bigmap");if(bm)bm.insertAdjacentHTML("afterbegin",mapSVG(7))})();
+
+/* মানচিত্রে পথ আঁকা: names = স্টপের নাম ক্রমে, info = উপরের কার্ড */
+var MPATH="M 230 600 C 330 600 360 470 470 455 S 600 420 640 330 S 760 190 830 150";
+function drawRoute(names,info){var sv=$("rsvg"),mc=$("mcard"),me=$("mempty");if(!sv)return;
+if(!names||names.length<2){sv.innerHTML="";mc.hidden=true;me.hidden=false;return}
+me.hidden=true;if(info){mc.innerHTML=info;mc.hidden=false}else mc.hidden=true;
+var bb=sv.getBoundingClientRect(),sc=Math.max(bb.width/1000,bb.height/700)||1,vw=bb.width?bb.width/sc:1000,x0=(1000-vw)/2,y0=bb.height?(700-bb.height/sc)/2:0,cb=info&&bb.height?y0+(mc.offsetTop+mc.offsetHeight)/sc:0;
+var sx=x0+vw*.16,sy=Math.min(620,y0+(bb.height?bb.height/sc:700)-90),ex=x0+vw*.84,ey=Math.max(150,cb+80),mx=(sx+ex)/2,my=(sy+ey)/2,w=ex-sx,MP="M "+sx+" "+sy+" C "+(sx+w*.28)+" "+sy+" "+(mx-w*.18)+" "+(my+30)+" "+mx+" "+my+" S "+(ex-w*.22)+" "+ey+" "+ex+" "+ey;
+var ns="http://www.w3.org/2000/svg",p=document.createElementNS(ns,"path");p.setAttribute("d",MP);sv.innerHTML="";sv.appendChild(p);var L=p.getTotalLength(),n=names.length,h="";
+h+='<path d="'+MP+'" fill="none" stroke="var(--ink)" stroke-opacity=".12" stroke-width="16" stroke-linecap="round"/>';
+h+='<path class="rline" d="'+MP+'" fill="none" stroke="var(--ink)" stroke-width="6" stroke-linecap="round" stroke-dasharray="'+L+'" stroke-dashoffset="'+L+'"><animate attributeName="stroke-dashoffset" from="'+L+'" to="0" dur=".9s" fill="freeze" calcMode="spline" keySplines=".3 .8 .3 1" keyTimes="0;1"/></path>';
+var step=n>12?Math.ceil(n/10):1;
+names.forEach(function(nm,i){var pt=p.getPointAtLength(L*i/(n-1)),x=pt.x.toFixed(1),y=pt.y.toFixed(1),end=i==0||i==n-1;
+if(end)return;h+='<circle cx="'+x+'" cy="'+y+'" r="5" fill="var(--card)" stroke="var(--ink)" stroke-width="2.5"/>';
+if(i%step==0&&i<n-1)h+='<text x="'+(+x+12)+'" y="'+(+y+4)+'" font-size="13" font-weight="600" fill="var(--tx2)" stroke="var(--map)" stroke-width="4" paint-order="stroke">'+esc(nm)+'</text>'});
+function tag(i,lab,dark){var pt=p.getPointAtLength(L*i/(n-1)),x=pt.x,y=pt.y,t=lab+' · '+names[i],w=Math.min(320,34+t.length*8.4),tx=Math.max(x0+16,Math.min(x0+vw-16-w,x-w/2)),ty=y-58;
+return '<g><rect x="'+tx+'" y="'+ty+'" width="'+w+'" height="34" rx="17" fill="var(--card)" stroke="var(--bd)" style="filter:drop-shadow(0 4px 10px rgba(0,0,0,.15))"/><text x="'+(tx+w/2)+'" y="'+(ty+22)+'" text-anchor="middle" font-size="14" font-weight="700" fill="var(--tx)">'+esc(t)+'</text></g>'+
+(dark?'<rect x="'+(x-9)+'" y="'+(y-9)+'" width="18" height="18" rx="4" fill="var(--ink)" stroke="var(--card)" stroke-width="3"/>':'<circle cx="'+x+'" cy="'+y+'" r="10" fill="var(--card)" stroke="var(--ink)" stroke-width="5"/>')}
+h+=tag(0,"উঠবেন",0)+tag(n-1,"নামবেন",1);
+sv.innerHTML=h}
+function mInfo(lab,title,tiles){return '<div class="ml">'+lab+'</div><div class="mt">'+title+'</div><div class="mf">'+tiles.map(function(t){return '<div'+(t[2]?' class="'+t[2]+'"':'')+'><b>'+t[0]+'</b><small>'+t[1]+'</small></div>'}).join("")+'</div>'}
+function updateMap(){var A=FA.value.trim(),B=FB.value.trim();if(!IX[A]||!IX[B]||A==B){drawRoute(null);return}
+var d=direct(A,B);if(d.length){var o=d[0],r=o.r;drawRoute(seqIdx(o.i,o.j).map(function(k){return r[3][k]}),mInfo("সবচেয়ে সস্তা · রুট "+r[0],esc(A)+' → '+esc(B),[[bn(o.f)+"৳","সাধারণ"],[bn(stuO(o))+"৳","ছাত্র","s"],[bn(o.km.toFixed(1)),"কিমি"]]));return}
+var nd=nearDirect(A,B)[0];if(nd){var q=nd.o,qr=q.r;drawRoute(seqIdx(q.i,q.j).map(function(k){return qr[3][k]}),mInfo("কাছের স্টপ পর্যন্ত সরাসরি · রুট "+qr[0],esc(nd.a)+' → '+esc(nd.b),[[bn(q.f)+"৳","সাধারণ"],[bn(stuO(q))+"৳","ছাত্র","s"],[bn(q.km.toFixed(1)),"কিমি"]]));return}
+var t=transfer(A,B)[0];if(t){var a=seqIdx(t.i1,t.j1).map(function(k){return t.r1[3][k]}),b=seqIdx(t.i2,t.j2).map(function(k){return t.r2[3][k]}).slice(1);
+drawRoute(a.concat(b),mInfo("বাস বদল · "+t.r1[0]+" → "+t.r2[0],esc(A)+' → '+esc(B),[[bn(t.f)+"৳","মোট"],[bn(stu(t.f1)+stu(t.f2))+"৳","ছাত্র","s"],[bn(t.km.toFixed(1)),"কিমি"]]));return}
+drawRoute(null)}
+var searchV8=search;search=function(p){searchV8(p);try{updateMap()}catch(e){}};
+
+/* ---------- ট্যাব ---------- */
+var TAB="fare";
+function setTab(t,keep){TAB=t;document.body.setAttribute("data-tab",t);document.querySelectorAll("[data-go]").forEach(function(b){b.classList.toggle("on",b.getAttribute("data-go")==t)});
+if(!keep){window.scrollTo(0,0);$("panel").scrollTop=0}
+if(t=="fare")try{updateMap()}catch(e){}else drawRoute(null)}
+document.querySelectorAll("[data-go]").forEach(function(b){b.addEventListener("click",function(){setTab(b.getAttribute("data-go"))})});
+document.querySelectorAll("[data-ask]").forEach(function(b){b.addEventListener("click",function(){var bot=$("bot");if(!bot.classList.contains("open"))$("fab").click()})});
+var openRouteV8=openRoute;openRoute=function(no){setTab("routes",1);openRouteV8(no)};
+var openBusV8=openBus;openBus=function(i){setTab("buses",1);openBusV8(i)};
+/* রুট বা বাস খুললে মানচিত্রে দেখাও */
+$("rl").addEventListener("toggle",function(e){var d=e.target;if(!d.open||!RID[d.id])return;var r=RID[d.id];drawRoute(r[3],mInfo("রুট "+r[0]+" · "+bn(r[3].length)+"টা স্টপ",esc(r[1])+' ↔ '+esc(r[2]),[[bn(r[4][r[4].length-1])+"","কিমি"],[bn(fare(r,0,r[3].length-1))+"৳","পুরো পথ"]]))},true);
+$("bl").addEventListener("toggle",function(e){var d=e.target;if(!d.open||!/^bus\d+$/.test(d.id))return;var b=BUS[+d.id.slice(3)];if(b&&b.st&&b.st.length>1)drawRoute(b.st,mInfo("বাস কোম্পানি · "+bn(b.st.length)+"টা স্টপ",esc(b[0]),[[esc(b.st[0]),"শুরু"],[esc(b.st[b.st.length-1]),"শেষ"]]))},true);
+
+/* ---------- থিম ---------- */
+(function(){var r=document.documentElement,b=$("th"),k="bus-theme",m=window.matchMedia("(prefers-color-scheme: dark)");
+function cur(){return r.getAttribute("data-theme")||(m.matches?"dark":"light")}
+function sync(){var d=cur()=="dark";r.setAttribute("data-dark",d?"1":"0");b.innerHTML='<svg class="ic moon"><use href="#i-moon"/></svg><svg class="ic sun"><use href="#i-sun"/></svg>';
+document.querySelectorAll('meta[name="theme-color"]').forEach(function(x){x.setAttribute("content",d?"#0b0c10":"#ffffff")})}
+b.onclick=function(){var n=cur()=="dark"?"light":"dark";r.setAttribute("data-theme",n);try{localStorage.setItem(k,n)}catch(e){}sync()};
+if(m.addEventListener)m.addEventListener("change",sync);sync()})();
+$("sh").onclick=(function(f){return function(){var b=this,h=b.innerHTML;f.call(b);setTimeout(function(){if(b.textContent.indexOf("কপি")>=0)setTimeout(function(){b.innerHTML=h},1900)},50)}})($("sh").onclick);
+try{updateMap()}catch(e){}
+(function(){if(FA.value.trim()&&FB.value.trim())search(false);else $("res").innerHTML=""})();
+</script>
+</body>
+</html>
