@@ -10,6 +10,17 @@
 
 </div>
 
+## Pages
+
+| Page | Link | What's on it |
+|---|---|---|
+| 🎫 Fare finder | [index.html](https://abid2929.github.io/DHAKA-BUS-FARE/) | Pick two stops, get the fare, student fare, distance and stops |
+| 🛣️ All routes | [routes.html](https://abid2929.github.io/DHAKA-BUS-FARE/routes.html) | 113 routes with every stop, km and fare |
+| 📍 All stops | [stops.html](https://abid2929.github.io/DHAKA-BUS-FARE/stops.html) | 300+ stops and the buses that stop there |
+| 🚌 Bus companies | [buses.html](https://abid2929.github.io/DHAKA-BUS-FARE/buses.html) | 82 bus companies and where they go |
+
+The Bangla helper bot opens on every page.
+
 ## What it does
 
 - **Fare finder:** pick where you get on and where you get off. It shows the cheapest direct route, the normal fare, the student fare, the distance in km and every stop on the way.
@@ -24,11 +35,11 @@
 
 ## Screenshots
 
-| Phone | Phone | Phone | Phone |
+| Fare finder | All routes | Bus companies | All stops (dark) |
 |---|---|---|---|
-| <img src="screenshots/phone-result.jpg" width="200"> | <img src="screenshots/phone-routes.jpg" width="200"> | <img src="screenshots/phone-bot.jpg" width="200"> | <img src="screenshots/phone-dark.jpg" width="200"> |
+| <img src="screenshots/phone-home.jpg" width="200"> | <img src="screenshots/phone-routes.jpg" width="200"> | <img src="screenshots/phone-buses.jpg" width="200"> | <img src="screenshots/phone-stops.jpg" width="200"> |
 
-| PC: all routes | PC: dark mode |
+| PC: all routes | PC: bus companies (dark) |
 |---|---|
 | <img src="screenshots/pc-routes.jpg" width="100%"> | <img src="screenshots/pc-dark.jpg" width="100%"> |
 
@@ -40,7 +51,7 @@
 
 ## Tech
 
-One static `index.html`: HTML, CSS and plain JavaScript. No framework, no server, no database. Upload it to any host (it runs in `public_html/bus` on cPanel) or open it from GitHub Pages.
+Four static pages (`index.html`, `routes.html`, `stops.html`, `buses.html`) sharing `bus.css` and `bus.js`: HTML, CSS and plain JavaScript. No framework, no server, no database. Upload it to any host (it runs in `public_html/bus` on cPanel) or open it from GitHub Pages.
 
 ---
 
