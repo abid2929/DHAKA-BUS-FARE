@@ -55,4 +55,4 @@ Four static pages (`index.html`, `routes.html`, `stops.html`, `buses.html`) shar
 
 ---
 
-Designed & developed by [Abid Islam](https://www.linkedin.com/in/abid-islam-a926ab2b5/) · [Boostnix Media](https://boostnixmedia.com)
+Designed & developed by [Abid Islam](https://www.linkedin.com/in/abid-islam-a926ab2b5/)
