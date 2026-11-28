@@ -26,7 +26,11 @@ The Bangla helper bot opens on every page.
 - **Fare finder:** pick where you get on and where you get off. It shows the cheapest direct route, the normal fare, the student fare, the distance in km and every stop on the way.
 - **Smart search:** works in Bangla, Banglish and with typos (for example `gazipur cowrat` finds গাজীপুর চৌরাস্তা).
 - **No direct bus?** It suggests a nearby stop with a direct bus, or a route with one bus change.
-- **Map view on PC:** the trip is drawn on a schematic map with all stops in order.
+- **Real map like a ride app:** the trip is drawn on a street map with the route line, direction arrows, where to get on and where to get off. On phone it opens full screen.
+- **Both directions + next stops:** every route can be flipped (A → B or B → A). From any stop you see the next stops, km, fare and approximate travel minutes.
+- **Nearest stop (GPS):** one tap finds the 3 closest bus stops with walking time, and you can start your trip from there.
+- **Saved trips:** save Home and Office, go Home → Office in one tap, and see your recent trips.
+- **Install as an app:** works like an app on Android/iPhone (Add to Home screen) and opens even with a weak connection.
 - **All routes:** 113 routes with every stop, km and fare. Pick any boarding stop to see fares from there.
 - **All stops:** 300+ stops with the routes and bus companies that serve each one.
 - **Which bus goes where:** 82 bus companies with their stop lists.
@@ -35,23 +39,25 @@ The Bangla helper bot opens on every page.
 
 ## Screenshots
 
-| Fare finder | All routes | Bus companies | All stops (dark) |
+| Fare finder | Trip on the map | Nearest stop | Route, both directions |
 |---|---|---|---|
-| <img src="screenshots/phone-home.jpg" width="200"> | <img src="screenshots/phone-routes.jpg" width="200"> | <img src="screenshots/phone-buses.jpg" width="200"> | <img src="screenshots/phone-stops.jpg" width="200"> |
+| <img src="screenshots/phone-home.jpg" width="200"> | <img src="screenshots/phone-map.jpg" width="200"> | <img src="screenshots/phone-near.jpg" width="200"> | <img src="screenshots/phone-routes.jpg" width="200"> |
 
-| PC: all routes | PC: bus companies (dark) |
+| PC: fare + map | PC: bus companies (dark) |
 |---|---|
-| <img src="screenshots/pc-routes.jpg" width="100%"> | <img src="screenshots/pc-dark.jpg" width="100%"> |
+| <img src="screenshots/pc-map.jpg" width="100%"> | <img src="screenshots/pc-dark.jpg" width="100%"> |
 
 ## Data
 
 - Fares follow the BRTA Dhaka divisional office chart of 22 September 2026: 2.70 taka per km, minimum 10 taka (diesel buses).
 - Student fare follows the Dhaka rule: 10, 20 or at most 30 taka.
+- Stop positions on the map are approximate (the order of stops is real). Travel minutes are estimates; Dhaka traffic changes a lot.
+- There is no live bus GPS yet: no bus positions are shown or invented.
 - Bus company routes come from the owner's own notes and public bus directories. They are not part of the official chart and can change.
 
 ## Tech
 
-Four static pages (`index.html`, `routes.html`, `stops.html`, `buses.html`) sharing `bus.css` and `bus.js`: HTML, CSS and plain JavaScript. No framework, no server, no database. Upload it to any host (it runs in `public_html/bus` on cPanel) or open it from GitHub Pages.
+Four static pages (`index.html`, `routes.html`, `stops.html`, `buses.html`) sharing `bus.css` and `bus.js`: HTML, CSS and plain JavaScript, plus [Leaflet](https://leafletjs.com) for the map (map data © OpenStreetMap contributors, tiles © CARTO) and a small service worker so it installs like an app. No framework, no server, no database. Upload it to any host (it runs in `public_html/bus` on cPanel) or open it from GitHub Pages.
 
 ---
 
