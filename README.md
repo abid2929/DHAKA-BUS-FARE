@@ -23,6 +23,7 @@ The Bangla helper bot opens on every page.
 
 ## What it does
 
+- **Works like a ride app on phone:** home screen with a big "where to?" box, service icons, offer banners, saved places and recent trips. The trip screen shows the map on top, the bus routes as options with their fare, and one big button to see the route on the map.
 - **Fare finder:** pick where you get on and where you get off. It shows the cheapest direct route, the normal fare, the student fare, the distance in km and every stop on the way.
 - **Smart search:** works in Bangla, Banglish and with typos (for example `gazipur cowrat` finds গাজীপুর চৌরাস্তা).
 - **No direct bus?** It suggests a nearby stop with a direct bus, or a route with one bus change.
@@ -39,7 +40,7 @@ The Bangla helper bot opens on every page.
 
 ## Screenshots
 
-| Fare finder | Trip on the map | Nearest stop | Route, both directions |
+| Home | Trip screen | Nearest stop | Route, both directions |
 |---|---|---|---|
 | <img src="screenshots/phone-home.jpg" width="200"> | <img src="screenshots/phone-map.jpg" width="200"> | <img src="screenshots/phone-near.jpg" width="200"> | <img src="screenshots/phone-routes.jpg" width="200"> |
 

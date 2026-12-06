@@ -8,7 +8,7 @@
 <meta property="og:title" content="সব বাস রুট · ঢাকা বাস ভাড়া">
 <meta property="og:description" content="কোথা থেকে কোথায় যাবেন লিখুন, সরকারি ভাড়া, ছাত্র ভাড়া আর দূরত্ব সাথে সাথে দেখুন।">
 <meta property="og:type" content="website">
-<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#e8364f" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0b0c10" media="(prefers-color-scheme: dark)">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
@@ -19,7 +19,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Bengali:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="bus.css?v=11">
+<link rel="stylesheet" href="bus.css?v=12">
 </head>
 <body data-tab="routes">
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -44,12 +44,15 @@
 <symbol id="i-edit" viewBox="0 0 24 24"><path d="M4 20h4L19 9l-4-4L4 16z"/><path d="M13 7l4 4"/></symbol>
 <symbol id="i-gps" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><circle cx="12" cy="12" r="8"/><path d="M12 1v3M12 20v3M1 12h3M20 12h3"/></symbol>
 <symbol id="i-dl" viewBox="0 0 24 24"><path d="M12 4v11M7 10l5 5 5-5"/><path d="M5 20h14"/></symbol>
+<symbol id="i-back" viewBox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6"/></symbol>
+<symbol id="i-gift" viewBox="0 0 24 24"><rect x="3" y="8" width="18" height="13" rx="2"/><path d="M12 8v13M3 12h18M12 8c-2-4-6-4-6-1.5S10 8 12 8zM12 8c2-4 6-4 6-1.5S14 8 12 8z"/></symbol>
+<symbol id="i-phone" viewBox="0 0 24 24"><rect x="7" y="2" width="10" height="20" rx="2.5"/><path d="M11 18h2"/></symbol>
 <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 8h.01M11 12h1v5h1"/></symbol>
 </svg>
 
 <header class="top">
 <div class="in">
-<a class="logo" href="index.html" aria-label="ঢাকা বাস ভাড়া"><i><svg viewBox="0 0 40 40" aria-hidden="true"><rect x="9" y="6" width="22" height="24" rx="6" fill="#fff"/><rect x="12" y="10" width="16" height="9" rx="2.5" fill="#0b0c10"/><circle cx="15" cy="25" r="2" fill="#16b364"/><circle cx="25" cy="25" r="2" fill="#16b364"/><rect x="11" y="30" width="4" height="4" rx="1.2" fill="#fff"/><rect x="25" y="30" width="4" height="4" rx="1.2" fill="#fff"/></svg></i><span>ঢাকা বাস ভাড়া<small>বিআরটিএ সরকারি চার্ট ২০২৬</small></span></a>
+<a class="logo" href="index.html" aria-label="ঢাকা বাস ভাড়া"><i><svg viewBox="0 0 40 40" aria-hidden="true"><rect x="9" y="6" width="22" height="24" rx="6" fill="#fff"/><rect x="12" y="10" width="16" height="9" rx="2.5" fill="#0b0c10"/><circle cx="15" cy="25" r="2" fill="#e8364f"/><circle cx="25" cy="25" r="2" fill="#e8364f"/><rect x="11" y="30" width="4" height="4" rx="1.2" fill="#fff"/><rect x="25" y="30" width="4" height="4" rx="1.2" fill="#fff"/></svg></i><span>ঢাকা বাস ভাড়া<small>বিআরটিএ সরকারি চার্ট ২০২৬</small></span></a>
 <nav class="dnav" aria-label="পাতা">
 <a href="index.html" data-go="fare"><svg class="ic"><use href="#i-ticket"/></svg>ভাড়া</a>
 <a href="routes.html" data-go="routes" class="on" aria-current="page"><svg class="ic"><use href="#i-route"/></svg>সব রুট</a>
@@ -70,13 +73,34 @@
 
 <!-- ===== ভাড়া ===== -->
 <div class="pg pg-fare">
-<div class="hero mapwrap" id="hero">
-<div class="shade"></div>
-<div class="htx"><span class="pill"><b></b>বিআরটিএ চার্ট · ২২ সেপ্টেম্বর ২০২৬</span><h1>কোথায় যাবেন?</h1></div>
-<span class="tapmap"><svg class="ic"><use href="#i-map"/></svg>পুরো ম্যাপ</span>
+<div class="home">
+<div class="hello"><span class="hav"><svg class="ic"><use href="#i-bus"/></svg></span><div><small id="greet">স্বাগতম</small><b>আজ কোথায় যাবেন?</b></div></div>
+<button class="where" id="where" type="button"><svg class="ic"><use href="#i-search"/></svg><span>কোথায় যাবেন?</span><em><svg class="ic"><use href="#i-clock"/></svg>এখনই</em></button>
+<div class="qp" id="qp"></div>
+<div class="svcg">
+<button type="button" data-svc="plan"><i class="c1"><svg class="ic"><use href="#i-ticket"/></svg></i>ভাড়া</button>
+<button type="button" data-svc="near"><i class="c2"><svg class="ic"><use href="#i-gps"/></svg></i>কাছের স্টপ</button>
+<a href="routes.html"><i class="c3"><svg class="ic"><use href="#i-route"/></svg></i>সব রুট</a>
+<a href="buses.html"><i class="c4"><svg class="ic"><use href="#i-bus"/></svg></i>বাস</a>
+<a href="stops.html"><i class="c5"><svg class="ic"><use href="#i-pin"/></svg></i>স্টপ</a>
+<button type="button" data-ask><i class="c6"><svg class="ic"><use href="#i-chat"/></svg></i>সহকারী</button>
+<button type="button" data-svc="stu"><i class="c7"><svg class="ic"><use href="#i-grad"/></svg></i>ছাত্র ভাড়া</button>
+<button type="button" data-svc="map"><i class="c8"><svg class="ic"><use href="#i-map"/></svg></i>ম্যাপ</button>
+</div>
+<div class="bnr" id="bnr">
+<div class="bn b1"><div><small>ছাত্রদের জন্য</small><b>ভাড়া সর্বোচ্চ ৩০ টাকা</b><span>আইডি কার্ড সাথে রাখুন</span></div><svg class="ic big"><use href="#i-grad"/></svg></div>
+<div class="bn b2"><div><small>নতুন</small><b>ম্যাপে দেখুন বাস কোন দিকে যায়</b><span>উঠবেন, নামবেন, পথের সব স্টপ</span></div><svg class="ic big"><use href="#i-map"/></svg></div>
+<div class="bn b3"><div><small>সরকারি চার্ট ২০২৬</small><b>কিমি প্রতি ২.৭০ টাকা</b><span>সর্বনিম্ন ভাড়া ১০ টাকা</span></div><svg class="ic big"><use href="#i-ticket"/></svg></div>
+</div>
+<div class="bdots" id="bdots"><i class="on"></i><i></i><i></i></div>
 </div>
 
-<section class="sheet" id="fare">
+<section class="sheet plan" id="fare">
+<div class="plh"><button class="back" id="pback" type="button" aria-label="ফিরে যান"><svg class="ic"><use href="#i-back"/></svg></button><b>যাত্রা ঠিক করুন</b></div>
+<div class="hero mapwrap" id="hero">
+<div class="shade"></div>
+<span class="tapmap"><svg class="ic"><use href="#i-map"/></svg>পুরো ম্যাপ</span>
+</div>
 <h2>বাস ভাড়া খুঁজুন</h2>
 <div class="ft">
 <div class="fld"><span class="dot"></span><div><label for="fa">কোথা থেকে উঠবেন</label><input id="fa" placeholder="যেমন: মিরপুর-১০" autocomplete="off" enterkeyhint="next"></div></div>
@@ -88,24 +112,19 @@
 <button class="go" id="go"><svg class="ic"><use href="#i-search"/></svg>ভাড়া দেখুন</button>
 <div id="res"></div>
 <button class="shr" id="sh" hidden><svg class="ic"><use href="#i-share"/></svg>শেয়ার করুন</button>
+<div class="plist" id="plist"></div>
+<div class="pcta" id="pcta" hidden><button type="button" id="ctab"><svg class="ic"><use href="#i-map"/></svg>ম্যাপে রুট দেখুন</button></div>
 </section>
 
 <div class="pad">
-<div class="sec"><h3>আপনার যাত্রা</h3><small>বাসা, অফিস সেভ করে রাখুন</small></div>
+<div class="sec"><h3>সেভ করা জায়গা</h3><small>বাসা, অফিস</small></div>
 <div id="saved"></div>
 
 <div class="sec"><h3>জনপ্রিয় যাত্রা</h3><small>চাপ দিলেই ভাড়া</small></div>
 <div class="chips" id="chips"></div>
 
-<div class="sec"><h3>ছাত্রদের জন্য</h3></div>
+<div class="sec" id="stu"><h3>ছাত্রদের জন্য</h3></div>
 <div class="promo"><span class="pi"><svg class="ic"><use href="#i-grad"/></svg></span><div><b>ছাত্র ভাড়া সর্বোচ্চ ৩০ টাকা</b><p>সারা বছর, ছুটির দিনেও। আইডি কার্ড বা ইউনিফর্ম সাথে রাখুন।</p><div class="fx"><span>১০৳<small>কাছে</small></span><span>২০৳<small>মাঝারি</small></span><span>৩০৳<small>দূরে</small></span></div></div></div>
-
-<div class="sec"><h3>আরও দেখুন</h3></div>
-<div class="tiles">
-<a href="routes.html"><span class="ti"><svg class="ic"><use href="#i-route"/></svg></span><b>সব রুট</b><small>প্রতিটা রুটের সব স্টপ, কিমি আর ভাড়া</small></a>
-<a href="stops.html"><span class="ti"><svg class="ic"><use href="#i-pin"/></svg></span><b>সব স্টপ</b><small>কোন স্টপে কোন বাস থামে</small></a>
-<a href="buses.html"><span class="ti"><svg class="ic"><use href="#i-bus"/></svg></span><b>বাস কোম্পানি</b><small>কোন বাস কোথায় যায়</small></a>
-</div>
 
 <div class="sec"><h3>এক নজরে</h3></div>
 <div class="stats"><div><strong id="nr">–</strong><small>রুট</small></div><div><strong id="ns">–</strong><small>স্টপ</small></div><div><strong id="nb">–</strong><small>বাস কোম্পানি</small></div><div><strong>২.৭০৳</strong><small>প্রতি কিমি</small></div></div>
@@ -140,7 +159,7 @@
 
 <!-- ===== কোন বাস কোথায় ===== -->
 <div class="pg pg-buses pad" id="buses">
-<div class="ph"><h2>কোন বাস কোথায় যায়</h2><p>বাসের নাম বা স্টপের নাম লিখুন। সবুজ স্টপগুলো সরকারি ভাড়ার চার্টে আছে।</p></div>
+<div class="ph"><h2>কোন বাস কোথায় যায়</h2><p>বাসের নাম বা স্টপের নাম লিখুন। লাল দাগের স্টপগুলো সরকারি ভাড়ার চার্টে আছে।</p></div>
 <div class="srch"><svg class="ic"><use href="#i-search"/></svg><input id="bq" placeholder="যেমন: গাজীপুর পরিবহন, anabil, মহাখালী" autocomplete="off"></div>
 <p id="bc" class="cnt"></p>
 <div id="bl"></div>
@@ -164,7 +183,7 @@
 </div>
 
 <nav class="tabbar" aria-label="পাতা">
-<a href="index.html" data-go="fare"><svg class="ic"><use href="#i-ticket"/></svg>ভাড়া</a>
+<a href="index.html" data-go="fare"><svg class="ic"><use href="#i-home"/></svg>হোম</a>
 <a href="routes.html" data-go="routes" class="on" aria-current="page"><svg class="ic"><use href="#i-route"/></svg>রুট</a>
 <button class="tb-ask" data-ask><span class="bub"><svg class="ic"><use href="#i-chat"/></svg></span>সহকারী</button>
 <a href="stops.html" data-go="stops"><svg class="ic"><use href="#i-pin"/></svg>স্টপ</a>
@@ -186,6 +205,6 @@
 <div class="cin"><input id="ci" placeholder="যেমন: গাজীপুর থেকে মহাখালী কত?" autocomplete="off"><button id="mic" class="mic" type="button" aria-label="মুখে বলুন" hidden>🎤</button><button id="cs">পাঠাও</button></div>
 </section>
 <script src="leaflet/leaflet.js"></script>
-<script src="bus.js?v=11"></script>
+<script src="bus.js?v=12"></script>
 </body>
 </html>
