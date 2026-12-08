@@ -746,3 +746,34 @@ body[data-tab="fare"] .pg-fare{display:flex;flex-direction:column}
 @media (min-width:980px) and (max-width:1180px){.logo small{display:none}.logo{min-width:0}.ask{display:none!important}}
 @media (min-width:1280px){.ppill{display:flex}}
 @media (max-width:370px){.sx b{font-size:18px}.sx.tall{min-height:156px}.qc{flex-basis:76%}}
+
+/* ================= v14: English + closer ride-app colours ================= */
+body,.leaflet-container,.nb,button,input,select,textarea{font-family:Roboto,"Noto Sans Bengali",system-ui,-apple-system,"Segoe UI",sans-serif}
+.logo{color:var(--tx)}
+.logo span{font-style:italic;font-weight:900;font-size:24px;letter-spacing:-.6px;text-transform:lowercase}
+.logo small{text-transform:none}
+.pay{background:#0b55c8;padding:10px 12px 12px;border-radius:18px}
+.pay .pt{background:#0846ad;border-radius:12px;padding:8px 8px 8px 12px}
+.pay .pt span{color:#0b55c8}
+.pay .pt b i{color:#0b55c8}
+[data-dark="1"] .pay{background:#123c86}[data-dark="1"] .pay .pt{background:#0d2f6c}
+.sx{border:1px solid #ececf0;border-radius:18px;box-shadow:0 1px 4px rgba(16,18,27,.06)}
+[data-dark="1"] .sx{border-color:var(--bd)}
+.sx b{font-size:23px;font-weight:700;letter-spacing:-.2px}
+.sx small{font-size:12.5px;letter-spacing:.2px}
+.sx .tag{background:linear-gradient(90deg,#e6f6ea,rgba(230,246,234,0));color:#1b9445;border-radius:99px;padding:4px 30px 4px 8px;text-transform:uppercase;font-size:11.5px;letter-spacing:.1px}
+.sx .tag.b{background:linear-gradient(90deg,#e7efff,rgba(231,239,255,0));color:#2563eb}
+[data-dark="1"] .sx .tag{background:linear-gradient(90deg,rgba(47,208,127,.16),transparent);color:#2fd07f}
+[data-dark="1"] .sx .tag.b{background:linear-gradient(90deg,rgba(96,140,255,.18),transparent);color:#8fb0ff}
+.sx[data-ask]{background:#fde8ea;border-color:#fbd5da}
+.sx[data-ask] b{color:var(--acc)}
+[data-dark="1"] .sx[data-ask]{background:var(--acc2);border-color:transparent}
+.qa{text-transform:uppercase;letter-spacing:3px;font-weight:500}
+.sx .new{text-transform:uppercase}
+.qc .nw{text-transform:none}
+.hs h2,.hs h3{letter-spacing:-.3px}
+.tabbar a{font-weight:500}
+.tabbar a.on{font-weight:500}
+.ppill b{font-weight:700}
+.sx.sm b{font-size:16px}.sx.sm[data-ask] b{font-size:14.5px}
+.sx.sm[data-ask] b{font-size:13px;letter-spacing:-.2px}

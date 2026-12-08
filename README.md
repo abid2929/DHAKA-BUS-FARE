@@ -1,12 +1,12 @@
 <div align="center">
 
-# 🚌 Dhaka Bus Fare
+# 🚌 bhara · Dhaka bus fare
 
 **Type any two bus stops in Dhaka and instantly see the official BRTA fare, the student fare, the distance and which buses go there.**
 
 [**Live site · boostnixmedia.com/bus**](https://boostnixmedia.com/bus/) &nbsp;·&nbsp; [**Demo on GitHub Pages**](https://abid2929.github.io/DHAKA-BUS-FARE/)
 
-<img src="screenshots/preview.jpg" alt="Dhaka Bus Fare on PC and phone" width="100%">
+<img src="screenshots/preview.jpg" alt="bhara on PC and phone" width="100%">
 
 </div>
 
@@ -22,9 +22,11 @@
 | 🧾 My trips | [activity.html](https://abid2929.github.io/DHAKA-BUS-FARE/activity.html) | Your past fare searches with return and search-again |
 | 📬 Inbox | [inbox.html](https://abid2929.github.io/DHAKA-BUS-FARE/inbox.html) | What's new on the site and travel tips |
 
-The Bangla helper bot opens on every page.
+The helper bot opens on every page. It understands English, Bangla and Banglish.
 
 ## What it does
+
+- **All in English:** every stop, route, bus name, note and answer is in English. Typing in Bangla or Banglish still works (`মিরপুর ১০ থেকে মতিঝিল`, `uttara theke farmgate`).
 
 - **Works like a ride app on phone:** home with service cards (fare, routes, nearest stop, buses, stops, helper), quick actions, spotlight and info carousels; a bottom bar with Home, Fare rules, My trips and Inbox; a full-screen "where to?" screen with recent and saved places; and a trip screen with the map on top, bus options below and a big "choose" button.
 - **Fare finder:** pick where you get on and where you get off. It shows the cheapest direct route, the normal fare, the student fare, the distance in km and every stop on the way.

@@ -1,6 +1,6 @@
 /* ঢাকা বাস ভাড়া: অফলাইনেও খোলে */
-var V="bus-v13";
-var CORE=["./","index.html","routes.html","stops.html","buses.html","offers.html","activity.html","inbox.html","bus.css?v=13","bus.js?v=13","leaflet/leaflet.css","leaflet/leaflet.js","manifest.webmanifest","icon-192.png"];
+var V="bus-v14";
+var CORE=["./","index.html","routes.html","stops.html","buses.html","offers.html","activity.html","inbox.html","bus.css?v=14","bus.js?v=14","leaflet/leaflet.css","leaflet/leaflet.js","manifest.webmanifest","icon-192.png"];
 self.addEventListener("install",function(e){e.waitUntil(caches.open(V).then(function(c){return c.addAll(CORE)}).then(function(){return self.skipWaiting()}))});
 self.addEventListener("activate",function(e){e.waitUntil(caches.keys().then(function(ks){return Promise.all(ks.filter(function(k){return k!=V}).map(function(k){return caches.delete(k)}))}).then(function(){return self.clients.claim()}))});
 self.addEventListener("fetch",function(e){var r=e.request;if(r.method!="GET")return;var u=new URL(r.url);if(u.origin!=location.origin)return;
