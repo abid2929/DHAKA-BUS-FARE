@@ -18,12 +18,15 @@
 | 🛣️ All routes | [routes.html](https://abid2929.github.io/DHAKA-BUS-FARE/routes.html) | 113 routes with every stop, km and fare |
 | 📍 All stops | [stops.html](https://abid2929.github.io/DHAKA-BUS-FARE/stops.html) | 300+ stops and the buses that stop there |
 | 🚌 Bus companies | [buses.html](https://abid2929.github.io/DHAKA-BUS-FARE/buses.html) | 82 bus companies and where they go |
+| 🏷️ Fare rules | [offers.html](https://abid2929.github.io/DHAKA-BUS-FARE/offers.html) | Student fare, minimum fare and BRTA chart rules |
+| 🧾 My trips | [activity.html](https://abid2929.github.io/DHAKA-BUS-FARE/activity.html) | Your past fare searches with return and search-again |
+| 📬 Inbox | [inbox.html](https://abid2929.github.io/DHAKA-BUS-FARE/inbox.html) | What's new on the site and travel tips |
 
 The Bangla helper bot opens on every page.
 
 ## What it does
 
-- **Works like a ride app on phone:** home screen with a big "where to?" box, service icons, offer banners, saved places and recent trips. The trip screen shows the map on top, the bus routes as options with their fare, and one big button to see the route on the map.
+- **Works like a ride app on phone:** home with service cards (fare, routes, nearest stop, buses, stops, helper), quick actions, spotlight and info carousels; a bottom bar with Home, Fare rules, My trips and Inbox; a full-screen "where to?" screen with recent and saved places; and a trip screen with the map on top, bus options below and a big "choose" button.
 - **Fare finder:** pick where you get on and where you get off. It shows the cheapest direct route, the normal fare, the student fare, the distance in km and every stop on the way.
 - **Smart search:** works in Bangla, Banglish and with typos (for example `gazipur cowrat` finds গাজীপুর চৌরাস্তা).
 - **No direct bus?** It suggests a nearby stop with a direct bus, or a route with one bus change.
@@ -40,9 +43,9 @@ The Bangla helper bot opens on every page.
 
 ## Screenshots
 
-| Home | Trip screen | Nearest stop | Route, both directions |
+| Home | Trip screen | Where to? | My trips |
 |---|---|---|---|
-| <img src="screenshots/phone-home.jpg" width="200"> | <img src="screenshots/phone-map.jpg" width="200"> | <img src="screenshots/phone-near.jpg" width="200"> | <img src="screenshots/phone-routes.jpg" width="200"> |
+| <img src="screenshots/phone-home.jpg" width="200"> | <img src="screenshots/phone-map.jpg" width="200"> | <img src="screenshots/phone-search.jpg" width="200"> | <img src="screenshots/phone-activity.jpg" width="200"> |
 
 | PC: fare + map | PC: bus companies (dark) |
 |---|---|
@@ -58,7 +61,7 @@ The Bangla helper bot opens on every page.
 
 ## Tech
 
-Four static pages (`index.html`, `routes.html`, `stops.html`, `buses.html`) sharing `bus.css` and `bus.js`: HTML, CSS and plain JavaScript, plus [Leaflet](https://leafletjs.com) for the map (map data © OpenStreetMap contributors, tiles © CARTO) and a small service worker so it installs like an app. No framework, no server, no database. Upload it to any host (it runs in `public_html/bus` on cPanel) or open it from GitHub Pages.
+Seven static pages (`index.html`, `offers.html`, `activity.html`, `inbox.html`, `routes.html`, `stops.html`, `buses.html`) sharing `bus.css` and `bus.js`: HTML, CSS and plain JavaScript, plus [Leaflet](https://leafletjs.com) for the map (map data © OpenStreetMap contributors, tiles © CARTO) and a small service worker so it installs like an app. No framework, no server, no database. Upload it to any host (it runs in `public_html/bus` on cPanel) or open it from GitHub Pages.
 
 ---
 

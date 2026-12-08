@@ -561,10 +561,10 @@ var step=Math.max(1,Math.floor((pts.length-1)/7));
 for(var i=0;i<pts.length-1;i+=step){var a=pts[i],b=pts[i+1],mid=[(a[0]+b[0])/2,(a[1]+b[1])/2],ang=Math.atan2((b[1]-a[1])*Math.cos(a[0]*Math.PI/180),b[0]-a[0])*180/Math.PI;
 if(hav(a[0],a[1],b[0],b[1])<.25)continue;LG.addLayer(L.marker(mid,{interactive:false,keyboard:false,icon:L.divIcon({className:"arw",html:'<i style="transform:rotate('+ang.toFixed(0)+'deg)"><svg viewBox="0 0 10 10" width="11" height="11"><path d="M5 1L9 9 5 7 1 9z" fill="#fff"/></svg></i>',iconSize:[22,22],iconAnchor:[11,11]})}))}
 pts.forEach(function(p,i){if(i==0||i==pts.length-1)return;LG.addLayer(L.circleMarker(p,{radius:4.5,color:ink,weight:2.5,fillColor:casing,fillOpacity:1}).bindTooltip(esc(nm[i]),{direction:"top",className:"mtip sm",offset:[0,-4]}))});
-LG.addLayer(L.circleMarker(pts[0],{radius:9,color:ink,weight:5,fillColor:casing,fillOpacity:1}).bindTooltip((opt.a||"উঠবেন")+" · "+esc(nm[0]),{permanent:true,direction:"top",className:"mtip",offset:[0,-10]}));
-LG.addLayer(L.marker(pts[pts.length-1],{keyboard:false,icon:L.divIcon({className:"mend",html:"<i></i>",iconSize:[20,20],iconAnchor:[10,10]})}).bindTooltip((opt.b||"নামবেন")+" · "+esc(nm[nm.length-1]),{permanent:true,direction:"top",className:"mtip",offset:[0,-12]}));
+LG.addLayer(L.circleMarker(pts[0],{radius:9,color:ink,weight:5,fillColor:casing,fillOpacity:1}).bindTooltip("<small>"+(opt.a||"উঠবেন")+"</small><b>"+esc(nm[0])+"</b>",{permanent:true,direction:"top",className:"mtip",offset:[0,-10]}));
+LG.addLayer(L.marker(pts[pts.length-1],{keyboard:false,icon:L.divIcon({className:"mpin",html:'<svg viewBox="0 0 30 40" width="30" height="40"><path d="M15 1C7 1 1 7 1 14.5 1 25 15 39 15 39s14-14 14-24.5C29 7 23 1 15 1z" fill="#e8364f" stroke="#fff" stroke-width="2"/><circle cx="15" cy="14.5" r="5" fill="#fff"/></svg>',iconSize:[30,40],iconAnchor:[15,39]})}).bindTooltip("<small>"+(opt.b||"নামবেন")+"</small><b>"+esc(nm[nm.length-1])+"</b>",{permanent:true,direction:"top",className:"mtip",offset:[0,-38]}));
 var pc=!PHONE.matches,inHero=$("lmap").parentNode===he;
-LM.fitBounds(line.getBounds(),{paddingTopLeft:pc&&info?[90,230]:pc?[90,60]:[80,60],paddingBottomRight:pc?[90,40]:[80,50],maxZoom:15,animate:false})};
+LM.fitBounds(line.getBounds(),{paddingTopLeft:pc&&info?[90,230]:pc?[90,60]:[80,90],paddingBottomRight:pc?[90,40]:[80,50],maxZoom:15,animate:false})};
 
 /* ফোনে পুরো ম্যাপ শিট */
 function openSheet(){var s=$("msheet");s.hidden=false;document.body.classList.add("noscroll");placeMap("sheet")}
@@ -668,62 +668,158 @@ window.addEventListener("appinstalled",function(){if(b)b.hidden=true})})();
 placeMap(homePlace());
 if(TAB=="fare"){try{updateMap()}catch(e){}}else drawRoute(null);
 
-/* ================= v12: অ্যাপ-স্টাইল হোম, যাত্রার স্ক্রিন ================= */
-(function(){
-var g=$("greet");if(g){var h=new Date().getHours();g.textContent=h>=5&&h<12?"শুভ সকাল 👋":h<16&&h>=12?"শুভ দুপুর 👋":h<18&&h>=16?"শুভ বিকেল 👋":h<21&&h>=18?"শুভ সন্ধ্যা 👋":"শুভ রাত্রি 👋"}
-var plan=$("fare");if(!plan||TAB!="fare")return;
-function isOpen(){return document.body.classList.contains("planning")}
-window.openPlan=function(focus){if(!PHONE.matches)return;if(!isOpen()){document.body.classList.add("planning");plan.scrollTop=0;try{if(!(history.state&&history.state.plan))history.pushState({plan:1},"",location.href)}catch(e){}placeMap(homePlace())}
-if(focus){var f=!FA.value.trim()?FA:!FB.value.trim()?FB:null;if(f)setTimeout(function(){f.focus()},60)}};
-window.closePlan=function(fromPop){if(!isOpen())return;document.body.classList.remove("planning");if(!fromPop){try{if(history.state&&history.state.plan){history.back();return}}catch(e){}}};
+/* ================= v13: রাইড-অ্যাপের মতো হোম, সুবিধা, যাত্রা, ইনবক্স ================= */
+function toast(t){var x=$("toast");if(!x){x=document.createElement("div");x.id="toast";x.className="toast";document.body.appendChild(x)}x.textContent=t;x.classList.add("on");clearTimeout(x._t);x._t=setTimeout(function(){x.classList.remove("on")},2600)}
+function siteUrl(){return location.href.split("#")[0].split("?")[0].replace(/[^\/]*$/,"")}
+function icn(n){return '<svg class="ic"><use href="#i-'+n+'"/></svg>'}
+var BNM=["জানু","ফেব্রু","মার্চ","এপ্রিল","মে","জুন","জুলাই","আগস্ট","সেপ্টে","অক্টো","নভে","ডিসে"];
+function bDate(t){var d=new Date(t),h=d.getHours(),m=d.getMinutes(),p=h<5?"রাত":h<12?"সকাল":h<16?"দুপুর":h<18?"বিকেল":h<20?"সন্ধ্যা":"রাত",h12=h%12||12;
+return bn(d.getDate())+" "+BNM[d.getMonth()]+" "+bn(d.getFullYear())+", "+p+" "+bn(h12)+":"+bn(("0"+m).slice(-2))}
+function ago(t){var s=(Date.now()-t)/1000;if(s<90)return "এইমাত্র";if(s<3600)return bn(Math.round(s/60))+" মিনিট আগে";if(s<86400)return bn(Math.round(s/3600))+" ঘণ্টা আগে";if(s<86400*7)return bn(Math.round(s/86400))+" দিন আগে";return bDate(t).split(",")[0]}
+
+/* ---------- ইনবক্সের লেখা ---------- */
+var INBOX=[
+{id:"u5",tab:"u",t:Date.UTC(2026,11,8,9),h:"নতুন চেহারা, অ্যাপের মতো",b:"হোম, সুবিধা, যাত্রা আর ইনবক্স: নিচের মেনু থেকে সব এক চাপে। আগে খোঁজা ভাড়া এখন \"যাত্রা\" পাতায় থাকে।",go:"activity.html"},
+{id:"u4",tab:"u",t:Date.UTC(2026,10,28,8),h:"ম্যাপে দেখুন বাস কোন দিকে যায়",b:"ভাড়া খুঁজলে ম্যাপে রুটের লাইন, দিকের তীর, কোথায় উঠবেন আর কোথায় নামবেন দেখায়। স্টপের জায়গা আনুমানিক।",go:"index.html"},
+{id:"u3",tab:"u",t:Date.UTC(2026,10,28,7),h:"আপনার কাছের স্টপ",b:"\"কাছের স্টপ\" চাপুন, ফোনের লোকেশন দিয়ে সবচেয়ে কাছের ৩টা স্টপ আর হেঁটে কত মিনিট দেখাবে।",go:"index.html"},
+{id:"u2",tab:"u",t:Date.UTC(2026,10,26,8),h:"সব রুট, স্টপ আর বাস আলাদা পাতায়",b:"১১৩টা রুট, ৩০০+ স্টপ আর ৮২টা বাস কোম্পানির তথ্য। হোমের কার্ড থেকে খুলুন।",go:"routes.html"},
+{id:"u1",tab:"u",t:Date.UTC(2026,8,22,6),h:"নতুন ভাড়ার চার্ট কার্যকর",b:"বিআরটিএ ঢাকা বিভাগীয় অফিসের ২২ সেপ্টেম্বর ২০২৬ চার্ট: কিমি প্রতি ২.৭০ টাকা, সর্বনিম্ন ১০ টাকা। সাইটের সব ভাড়া এই চার্ট ধরে।",go:"offers.html"},
+{id:"t3",tab:"t",t:Date.UTC(2026,11,7,6),h:"ছাত্র? ভাড়া সর্বোচ্চ ৩০ টাকা",b:"আইডি কার্ড বা ইউনিফর্ম সাথে রাখুন। দূরত্ব অনুযায়ী ১০, ২০ বা ৩০ টাকা।",ban:"b1",bt:"ছাত্র ভাড়া<br><big>৩০৳</big>",go:"offers.html"},
+{id:"t2",tab:"t",t:Date.UTC(2026,11,6,6),h:"কন্ডাক্টর বেশি চাইছে?",b:"সাইটে ভাড়াটা খুলে দেখান। চার্টের ভাড়ার সাথে আর কোনো টাকা যোগ করা যায় না।",ban:"b4",bt:"চার্টের বেশি<br><big>ভাড়া নয়</big>",go:"index.html"},
+{id:"t1",tab:"t",t:Date.UTC(2026,11,5,6),h:"বাসা আর অফিস সেভ করুন",b:"হোমে \"কোথায় যাবেন?\" এর নিচে বাসা আর অফিসের স্টপ সেভ করুন, পরে এক চাপে ভাড়া।",go:"index.html"}];
+function seen(){return ls("bus-seen")||[]}
+function unread(tab){var s=seen();return INBOX.filter(function(x){return(!tab||x.tab==tab)&&s.indexOf(x.id)<0}).length}
+function paintBadges(){var n=unread();[].forEach.call(document.querySelectorAll("[data-nb]"),function(e){e.hidden=!n;e.textContent=bn(n)})}
+paintBadges();
+
+/* ---------- উপরে যান ---------- */
+(function(){var b=$("totop");if(!b)return;var sc=function(){var p=$("panel"),y=PHONE.matches?window.scrollY:(p?p.scrollTop:0);b.hidden=y<900||document.body.classList.contains("planning")};
+window.addEventListener("scroll",sc,{passive:true});var p=$("panel");if(p)p.addEventListener("scroll",sc,{passive:true});
+b.onclick=function(){window.scrollTo({top:0,behavior:"smooth"});if(p)p.scrollTo({top:0,behavior:"smooth"})}})();
+
+/* ---------- যাত্রার ইতিহাস ---------- */
+function histAdd(){try{if(!LAST||!LAST.A||!LAST.B)return;var H=ls("bus-hist")||[],e={a:LAST.A,b:LAST.B,t:Date.now(),f:LAST.f};
+var mb=$("res").querySelector(".mapbtn");if(mb&&!LAST.t){var r=routeBy(mb.getAttribute("data-mr")),i=+mb.getAttribute("data-i"),j=+mb.getAttribute("data-j");if(r){var km=kmOf(r,i,j);e.r=r[0];e.km=+km.toFixed(1);e.s=stuO({r:r,f:fare(r,i,j),km:km})}}
+else if(LAST.t)e.r="বাস বদল";
+if(H.length&&H[0].a==e.a&&H[0].b==e.b&&Date.now()-H[0].t<10*60000)H[0]=e;else H.unshift(e);ls("bus-hist",H.slice(0,30))}catch(x){}}
+var searchV12=search;search=function(p){searchV12(p);if(p!==false)histAdd()};
+
+/* ---------- ম্যাপে দেখানো: যাত্রার স্ক্রিনে শিট না খুলে উপরের ম্যাপেই ---------- */
+var showOnMapV11=showOnMap;showOnMap=function(n,i,o){if(document.body.classList.contains("planning")){drawRoute(n,i,o);return}showOnMapV11(n,i,o)};
+
+/* ---------- হোম পাতা ---------- */
+(function(){if(TAB!="fare")return;
+var plan=$("fare"),B=document.body;
+function isOpen(){return B.classList.contains("planning")}
+function setRes(has){B.classList.toggle("hasres",!!has)}
+window.openPlan=function(focus){if(!PHONE.matches){if(focus){var f=!FA.value.trim()?FA:FB;f.focus();f.scrollIntoView({block:"center",behavior:"smooth"})}return}
+if(!isOpen()){B.classList.add("planning");plan.scrollTop=0;try{if(!(history.state&&history.state.plan))history.pushState({plan:1},"",location.href)}catch(e){}placeMap(homePlace());$("totop").hidden=true}
+if(focus){setRes(false);var f2=!FA.value.trim()?FA:!FB.value.trim()?FB:FB;setTimeout(function(){f2.focus()},80)}};
+window.closePlan=function(fromPop){if(!isOpen())return;B.classList.remove("planning");setRes(false);if(!fromPop){try{if(history.state&&history.state.plan){history.back();return}}catch(e){}}};
 window.addEventListener("popstate",function(e){if(isOpen()&&!(e.state&&e.state.plan))closePlan(true)});
 $("where").onclick=function(){openPlan(true)};
-$("pback").onclick=function(){closePlan()};
-/* সার্চের পরে যাত্রার স্ক্রিন খোলা + নিচের বড় বাটন */
-var sV11=search;search=function(p){sV11(p);try{var has=FA.value.trim()&&FB.value.trim()&&$("res").querySelector(".rc");
-document.body.classList.toggle("hasres",!!has);if(has&&PHONE.matches)openPlan(false);
-$("pcta").hidden=!(has&&$("res").querySelector(".mapbtn"));if(isOpen())placeMap(homePlace());renderQP()}catch(e){}};
-$("ctab").onclick=function(){var b=$("res").querySelector(".mapbtn");if(b)b.click()};
-/* দ্রুত জায়গা: বাসা, অফিস, সাম্প্রতিক */
-window.renderQP=function(){var q=$("qp");if(!q)return;var H=ls("bus-home"),O=ls("bus-office"),R=(ls("bus-recent")||[]).slice(0,4),h="";
-h+='<button type="button" data-qto="'+esc(H||"")+'" data-k="home"><i><svg class="ic"><use href="#i-home"/></svg></i><span>'+(H?"বাসা · "+esc(H):"বাসা সেট করুন")+'</span></button>';
-h+='<button type="button" data-qto="'+esc(O||"")+'" data-k="office"><i><svg class="ic"><use href="#i-brief"/></svg></i><span>'+(O?"অফিস · "+esc(O):"অফিস সেট করুন")+'</span></button>';
-R.forEach(function(t){var p=t.split("~");h+='<button type="button" data-qt="'+esc(t)+'"><i><svg class="ic"><use href="#i-clock"/></svg></i><span>'+esc(p[0])+' → '+esc(p[1])+'</span></button>'});
-q.innerHTML=h;renderPL()};
-function row(icon,title,sub,attr){return '<button type="button" '+attr+'><i><svg class="ic"><use href="#i-'+icon+'"/></svg></i><span><b>'+title+'</b><small>'+sub+'</small></span></button>'}
-window.renderPL=function(){var p=$("plist");if(!p)return;var H=ls("bus-home"),O=ls("bus-office"),R=(ls("bus-recent")||[]).slice(0,5),h="";
-if(H||O){h+='<h4>সেভ করা জায়গা</h4>';if(H)h+=row("home","বাসা",esc(H),'data-to="'+esc(H)+'"');if(O)h+=row("brief","অফিস",esc(O),'data-to="'+esc(O)+'"')}
-if(R.length){h+='<h4>সাম্প্রতিক</h4>';R.forEach(function(t){var x=t.split("~");h+=row("clock",esc(x[1]),esc(x[0])+' থেকে','data-t="'+esc(t)+'"')})}
-var pop=[].map.call(document.querySelectorAll("#chips button"),function(c){return c.textContent.split(" → ")}).filter(function(x){return x.length==2});
-if(pop.length){h+='<h4>জনপ্রিয় যাত্রা</h4>';pop.forEach(function(x){h+=row("route",esc(x[1]),esc(x[0])+' থেকে','data-t="'+esc(x[0])+'~'+esc(x[1])+'"')})}
+/* ফলাফল থেকে পেছনে গেলে খোঁজার ফর্মে, সেখান থেকে হোমে */
+$("pback").onclick=function(){if(B.classList.contains("hasres")){setRes(false);renderPL();setTimeout(function(){plan.scrollTop=0},0)}else closePlan()};
+function hasResult(){return FA.value.trim()&&FB.value.trim()&&$("res").querySelector(".rc")}
+function after(){var has=hasResult();setRes(has);
+var c=$("res").querySelectorAll(".rc");[].forEach.call(c,function(x,k){x.classList.toggle("sel",k==0)});
+var mb=$("res").querySelector(".mapbtn"),eta=$("eta");
+if(mb){var r=routeBy(mb.getAttribute("data-mr"));if(r){var km=kmOf(r,+mb.getAttribute("data-i"),+mb.getAttribute("data-j"));eta.innerHTML=icn("clock")+"~"+minTxt(km)}}else eta.innerHTML=has?icn("clock")+"বাস বদল":"";
+$("pcta").hidden=!has;if(has&&PHONE.matches){openPlan(false);plan.scrollTop=0}if(isOpen())placeMap(homePlace())}
+var sV=search;search=function(p){sV(p);try{after();renderPL()}catch(e){}};
+/* কার্ড চাপলে সেটাই বাছাই + ম্যাপে */
+$("res").addEventListener("click",function(e){var c=e.target.closest(".rc");if(!c||e.target.closest("button,a,summary,details"))return;
+[].forEach.call($("res").querySelectorAll(".rc"),function(x){x.classList.toggle("sel",x===c)});var mb=c.querySelector(".mapbtn");if(mb){mb.click();var r=routeBy(mb.getAttribute("data-mr"));if(r)$("eta").innerHTML=icn("clock")+"~"+minTxt(kmOf(r,+mb.getAttribute("data-i"),+mb.getAttribute("data-j")))}});
+$("ctab").onclick=function(){var c=$("res").querySelector(".rc.sel")||$("res").querySelector(".rc");if(!c)return;var d=c.querySelector("details");if(d)d.open=true;
+c.scrollIntoView({behavior:"smooth",block:"start"});c.classList.add("pulse");setTimeout(function(){c.classList.remove("pulse")},900)};
+$("pshare").onclick=function(){$("sh").click()};
+$("pnear").onclick=function(){$("loc").click()};
+$("pmap").onclick=function(){openSheet();if(LASTDRAW)drawRoute.apply(null,LASTDRAW);else setTimeout(function(){LM&&LM.invalidateSize()},60)};
+
+/* সেভ করা জায়গা: বাসা/অফিস কার্ড + সাম্প্রতিক তালিকা */
+var rsV=renderSaved;renderSaved=function(){var box=$("saved");if(!box)return;var H=ls("bus-home"),O=ls("bus-office"),R=(ls("bus-recent")||[]).slice(0,3);
+function card(k,lab,ic2,v){return '<div class="svc" data-k="'+k+'"><span class="svi">'+icn(ic2)+'</span><div><b>'+lab+'</b><small>'+(v?esc(v):'সেট করুন')+'</small></div>'+(v?'<button type="button" class="sved" data-edit="'+k+'" aria-label="'+lab+' বদলান">'+icn("edit")+'</button>':'')+'</div>'}
+var h='<div class="svg2">'+card("home","বাসা","home",H)+card("office","অফিস","brief",O)+'</div><div class="rlist">';
+if(H&&O)h+='<button type="button" data-trip="'+esc(H)+'~'+esc(O)+'"><i>'+icn("brief")+'</i><span>বাসা থেকে অফিস</span>'+icn("chev")+'</button><button type="button" data-trip="'+esc(O)+'~'+esc(H)+'"><i>'+icn("home")+'</i><span>অফিস থেকে বাসা</span>'+icn("chev")+'</button>';
+R.forEach(function(x){var p=x.split("~");h+='<button type="button" data-trip="'+esc(x)+'"><i>'+icn("clock")+'</i><span>'+esc(p[1])+'<small>'+esc(p[0])+' থেকে</small></span>'+icn("chev")+'</button>'});
+box.innerHTML=h+'</div>';try{renderPL()}catch(e){}};
+renderSaved();
+
+/* খোঁজার স্ক্রিনের তালিকা: সাম্প্রতিক / সেভ করা */
+var PLT="r";
+function row(icon,title,sub,attr){return '<button type="button" '+attr+'><i>'+icn(icon)+'</i><span><b>'+title+'</b><small>'+sub+'</small></span><em>'+icn("chev")+'</em></button>'}
+window.renderPL=function(){var p=$("plist");if(!p)return;var H=ls("bus-home"),O=ls("bus-office"),R=(ls("bus-recent")||[]).slice(0,6),h="";
+h+='<div class="pltab"><button type="button" data-pl="r"'+(PLT=="r"?' class="on"':'')+'>সাম্প্রতিক</button><button type="button" data-pl="s"'+(PLT=="s"?' class="on"':'')+'>সেভ করা</button></div>';
+if(PLT=="r"){R.forEach(function(t){var x=t.split("~");h+=row("clock",esc(x[1]),esc(x[0])+' থেকে','data-t="'+esc(t)+'"')});
+var pop=[].map.call(document.querySelectorAll("#chips button"),function(c){return c.textContent.split(" → ")}).filter(function(x){return x.length==2&&R.indexOf(x[0]+"~"+x[1])<0});
+if(pop.length)h+='<h4>জনপ্রিয়</h4>'+pop.map(function(x){return row("route",esc(x[1]),esc(x[0])+' থেকে','data-t="'+esc(x[0])+'~'+esc(x[1])+'"')}).join("")}
+else{h+=row("home","বাসা",H?esc(H):"সেট করা নেই",H?'data-to="'+esc(H)+'"':'data-set="home"')+row("brief","অফিস",O?esc(O):"সেট করা নেই",O?'data-to="'+esc(O)+'"':'data-set="office"')}
 p.innerHTML=h};
 $("plist").addEventListener("click",function(e){var b=e.target.closest("button");if(!b)return;
+if(b.hasAttribute("data-pl")){PLT=b.getAttribute("data-pl");renderPL();return}
+if(b.hasAttribute("data-set")){var k=b.getAttribute("data-set");closePlan();setTimeout(function(){var s=$("saved");s.scrollIntoView({block:"center"});var c=s.querySelector('.svc[data-k="'+k+'"]');if(c)c.click()},350);return}
 if(b.hasAttribute("data-t")){var x=b.getAttribute("data-t").split("~");FA.value=x[0];FB.value=x[1];search();return}
 var to=b.getAttribute("data-to");if(to){FB.value=to;if(FA.value.trim()&&FA.value!=to)search();else{FA.value="";FA.focus()}}});
-$("qp").addEventListener("click",function(e){var b=e.target.closest("button");if(!b)return;
-if(b.hasAttribute("data-qt")){var p=b.getAttribute("data-qt").split("~");FA.value=p[0];FB.value=p[1];search();return}
-var to=b.getAttribute("data-qto");if(!to){var c=document.querySelector('#saved .svc[data-k="'+b.getAttribute("data-k")+'"]');var s=$("saved");if(s)s.scrollIntoView({behavior:"smooth",block:"center"});if(c)setTimeout(function(){c.click()},350);return}
-FB.value=to;if(FA.value.trim()&&FA.value!=to)search();else{FA.value="";openPlan(true)}});
-if(typeof renderSaved=="function"){var rsV=renderSaved;renderSaved=function(){rsV();renderQP()}}
-renderQP();
-/* সার্ভিস আইকন */
-document.querySelector(".svcg").addEventListener("click",function(e){var b=e.target.closest("[data-svc]");if(!b)return;var k=b.getAttribute("data-svc");
+renderPL();
+
+/* হোমের কার্ড আর বাটন */
+document.addEventListener("click",function(e){var b=e.target.closest("[data-svc]");if(!b)return;var k=b.getAttribute("data-svc");e.preventDefault();
 if(k=="plan")openPlan(true);
-else if(k=="near"){FA.value="";FB.value="";$("res").innerHTML="";$("sh").hidden=true;$("pcta").hidden=true;document.body.classList.remove("hasres");drawRoute(null);openPlan(false);setTimeout(function(){$("loc").click()},80)}
-else if(k=="stu"){var s=$("stu");if(s)s.scrollIntoView({behavior:"smooth",block:"start"})}
-else if(k=="map"){if(PHONE.matches){openSheet();if(LASTDRAW)drawRoute.apply(null,LASTDRAW);else{setTimeout(function(){LM&&LM.invalidateSize()},60)}}}});
-/* ব্যানার ডট আর নিজে নিজে সরা */
-var bn=$("bnr"),dots=$("bdots")?$("bdots").children:[];if(bn&&dots.length){var cur=0;
-function setDot(i){for(var k=0;k<dots.length;k++)dots[k].classList.toggle("on",k==i);cur=i}
-bn.addEventListener("scroll",function(){var w=bn.children[0].offsetWidth+10;setDot(Math.min(dots.length-1,Math.round(bn.scrollLeft/w)))},{passive:true});
-var t=setInterval(function(){if(document.hidden||isOpen()||!bn.offsetParent)return;var n=(cur+1)%dots.length;bn.scrollTo({left:n*(bn.children[0].offsetWidth+10),behavior:"smooth"})},4500);
-bn.addEventListener("touchstart",function(){clearInterval(t)},{passive:true})}
-/* শেয়ার লিংক বা আগের সার্চ থাকলে যাত্রার স্ক্রিন খোলা */
-if(PHONE.matches&&FA.value.trim()&&FB.value.trim()&&$("res").querySelector(".rc")){document.body.classList.add("hasres");openPlan(false);$("pcta").hidden=!$("res").querySelector(".mapbtn")}
-PHONE.addEventListener&&PHONE.addEventListener("change",function(){if(!PHONE.matches)document.body.classList.remove("planning")});
+else if(k=="near"){if(!PHONE.matches){$("loc").click();$("loc").scrollIntoView({block:"center",behavior:"smooth"});return}FA.value="";FB.value="";$("res").innerHTML="";$("sh").hidden=true;$("pcta").hidden=true;setRes(false);drawRoute(null);openPlan(false);setTimeout(function(){$("loc").click()},80)}
+else if(k=="share"){var u=siteUrl(),t="ঢাকার যেকোনো দুই বাস স্টপের সরকারি ভাড়া, ছাত্র ভাড়া আর ম্যাপ:";
+if(navigator.share)navigator.share({title:"ঢাকা বাস ভাড়া",text:t,url:u}).catch(function(){});else if(navigator.clipboard)navigator.clipboard.writeText(t+" "+u).then(function(){toast("লিংক কপি হয়েছে")})}
+else if(k=="install"){var ib=$("inst");if(ib&&!ib.hidden)ib.click();else toast("ব্রাউজারের মেনু (⋮) থেকে \"Add to Home screen\" চাপুন")}});
+(function(){var s=$("slink");if(s)s.textContent=siteUrl().replace(/^https?:\/\//,"").replace(/\/$/,"");
+$("cpyb").onclick=function(){var u=siteUrl();if(navigator.clipboard)navigator.clipboard.writeText(u).then(function(){toast("লিংক কপি হয়েছে")},function(){toast(u)});else toast(u)}})();
+
+/* জেনে রাখুন: ফিল্টার, ডট আর নিজে সরা */
+(function(){var bn2=$("bnr"),dw=$("bdots"),f=$("bnf");if(!bn2)return;var cur=0;
+function vis(){return [].filter.call(bn2.children,function(x){return !x.hidden})}
+function dots(){var v=vis();dw.innerHTML=v.map(function(x,i){return '<i'+(i==cur?' class="on"':'')+'></i>'}).join("")}
+function setDot(i){cur=i;[].forEach.call(dw.children,function(d,k){d.classList.toggle("on",k==i)})}
+bn2.addEventListener("scroll",function(){var v=vis();if(!v.length)return;var w=v[0].offsetWidth+10;setDot(Math.min(v.length-1,Math.round(bn2.scrollLeft/w)))},{passive:true});
+f.addEventListener("click",function(e){var b=e.target.closest("button");if(!b)return;[].forEach.call(f.children,function(x){x.classList.toggle("on",x===b)});var c=b.getAttribute("data-f");
+[].forEach.call(bn2.children,function(x){x.hidden=!(c=="all"||x.getAttribute("data-c")==c)});cur=0;bn2.scrollLeft=0;dots()});
+dots();var t=setInterval(function(){var v=vis();if(document.hidden||isOpen()||!bn2.offsetParent||v.length<2)return;var n=(cur+1)%v.length;bn2.scrollTo({left:n*(v[0].offsetWidth+10),behavior:"smooth"})},4500);
+bn2.addEventListener("touchstart",function(){clearInterval(t)},{passive:true})})();
+
+/* শেয়ার লিংক বা আগের খোঁজা থাকলে */
+if(hasResult()){after()}
+PHONE.addEventListener&&PHONE.addEventListener("change",function(){if(!PHONE.matches){B.classList.remove("planning")}});
 })();
-/* ম্যাপের বাক্সের মাপ বদলালে আবার ঠিকমতো দেখানো */
-(function(){if(!window.ResizeObserver||!ensureMap())return;var fb=LM.fitBounds,last=null,tm=0;
-LM.fitBounds=function(b,o){last=[b,o];return fb.call(LM,b,o)};
-var ro=new ResizeObserver(function(){clearTimeout(tm);tm=setTimeout(function(){var el=$("lmap");if(!el||!el.offsetWidth||!el.offsetHeight)return;LM.invalidateSize(false);if(last)fb.call(LM,last[0],last[1])},60)});
-ro.observe($("lmap"))})();
+
+/* ---------- সুবিধা ---------- */
+(function(){if(TAB!="offers")return;
+var sg=document.querySelector(".segp");sg.addEventListener("click",function(e){var b=e.target.closest("button");if(!b)return;[].forEach.call(sg.children,function(x){x.classList.toggle("on",x===b);$(x.getAttribute("data-seg")).hidden=x!==b})});
+var f=$("olf");f.addEventListener("click",function(e){var b=e.target.closest("button");if(!b)return;[].forEach.call(f.children,function(x){x.classList.toggle("on",x===b)});var c=b.getAttribute("data-f");
+[].forEach.call($("ol").children,function(x){x.hidden=!(c=="all"||x.getAttribute("data-c")==c)})});
+if(location.hash=="#stats")sg.children[1].click()})();
+
+/* ---------- আমার যাত্রা ---------- */
+(function(){if(TAB!="activity")return;var F="all",STU=!!ls("bus-stu");
+function list(){var H=(ls("bus-hist")||[]).slice();var seenK={};H.forEach(function(x){seenK[x.a+"~"+x.b]=1});
+(ls("bus-recent")||[]).forEach(function(k){if(!seenK[k]){var p=k.split("~");H.push({a:p[0],b:p[1],t:0})}});return H}
+function link(a,b){return "index.html#"+encodeURIComponent(a)+"~"+encodeURIComponent(b)}
+function render(){var H=list(),hm=ls("bus-home"),of=ls("bus-office"),box=$("al");
+if(F=="week")H=H.filter(function(x){return x.t&&Date.now()-x.t<7*86400000});
+if(F=="saved")H=H.filter(function(x){return(x.a==hm||x.a==of)&&(x.b==hm||x.b==of)});
+if(!H.length){box.innerHTML='<div class="iempty">'+$("artx").innerHTML+'<b>'+(F=="all"?"এখনো কোনো যাত্রা নেই":"এখানে কিছু নেই")+'</b><p>'+(F=="saved"?"বাসা আর অফিস সেভ করে তাদের মধ্যে ভাড়া খুঁজুন।":"ভাড়া খুঁজলে সেটা এখানে জমা থাকবে, পরে এক চাপে আবার দেখতে পারবেন।")+'</p><a class="rbtn" href="index.html">ভাড়া খুঁজুন</a></div>';return}
+box.innerHTML=H.map(function(x,k){var fv=STU&&x.s?x.s:x.f;return '<div class="ac"><a class="ach" href="'+link(x.a,x.b)+'"><b>'+(x.t?bDate(x.t):"আগে খোঁজা")+'</b>'+(x.r?'<em>'+esc(x.r)+'</em>':'')+'<span>'+(fv?bn(fv)+'৳':'')+icn("chev")+'</span></a>'+
+(STU&&x.s?'<p class="up">'+icn("grad")+'ছাত্র ভাড়া দেখানো হচ্ছে · সাধারণ '+bn(x.f)+'৳</p>':x.km?'<p class="up">'+icn("ruler")+bn(x.km)+' কিমি · আনুমানিক ~'+minTxt(x.km)+'</p>':'')+
+'<div class="acb"><div class="acs"><span><i class="d1"></i>'+esc(x.a)+'</span><span><i class="d2"></i>'+esc(x.b)+'</span></div><span class="av">'+icn("bus")+'</span></div>'+
+'<div class="acf"><a href="'+link(x.b,x.a)+'">'+icn("ret")+'ফিরতি</a><a href="'+link(x.a,x.b)+'">'+icn("again")+'আবার খুঁজুন</a><button type="button" data-del="'+k+'">মুছুন</button></div></div>'}).join("")}
+$("af").addEventListener("click",function(e){var b=e.target.closest("button");if(!b)return;[].forEach.call($("af").children,function(x){x.classList.toggle("on",x===b)});F=b.getAttribute("data-f");render()});
+var sw=$("stog");function paint(){sw.classList.toggle("on",STU);sw.setAttribute("aria-checked",STU?"true":"false")}paint();
+sw.onclick=function(){STU=!STU;ls("bus-stu",STU);paint();render()};
+$("al").addEventListener("click",function(e){var d=e.target.closest("[data-del]");if(!d)return;var H=list(),x=H[+d.getAttribute("data-del")];if(!x)return;var k=x.a+"~"+x.b;
+ls("bus-hist",(ls("bus-hist")||[]).filter(function(y){return !(y.a==x.a&&y.b==x.b&&y.t==x.t)}));if(!x.t||!(ls("bus-hist")||[]).some(function(y){return y.a==x.a&&y.b==x.b}))ls("bus-recent",(ls("bus-recent")||[]).filter(function(y){return y!=k}));render();toast("মুছে ফেলা হয়েছে")});
+render()})();
+
+/* ---------- ইনবক্স ---------- */
+(function(){if(TAB!="inbox")return;var T="u",tb=$("ibt");
+function render(){var s=seen(),L=INBOX.filter(function(x){return x.tab==T}).sort(function(a,b){return b.t-a.t});
+$("ibe").hidden=!!L.length;$("ibl").innerHTML=L.map(function(x){var nw=s.indexOf(x.id)<0;return '<a class="ibx'+(nw?' new':'')+'" href="'+x.go+'"><span class="ibi">'+icn(x.tab=="u"?"msg":"bell")+'</span><div><b>'+x.h+'</b><p>'+x.b+'</p>'+(x.ban?'<div class="ibn '+x.ban+'"><span>'+x.bt+'</span></div>':'')+'<small>'+ago(x.t)+'</small></div></a>'}).join("");
+[].forEach.call(tb.children,function(b){var n=unread(b.getAttribute("data-ib")),i=b.querySelector(".nb");i.hidden=!n;i.textContent=bn(n)});
+var s2=seen();L.forEach(function(x){if(s2.indexOf(x.id)<0)s2.push(x.id)});setTimeout(function(){ls("bus-seen",s2);paintBadges()},1200)}
+tb.addEventListener("click",function(e){var b=e.target.closest("button");if(!b)return;[].forEach.call(tb.children,function(x){x.classList.toggle("on",x===b)});T=b.getAttribute("data-ib");render()});
+render()})();
